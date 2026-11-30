@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "agentlink",
+  "agent": "agentlink",
+  "repository": "reefbarman/agentlink",
+  "snapshot": "331f2e8a2dc8886e2951",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-11-30T15:27:51.245150+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/46450442831",
+      "sha": "064ef3406902e04e19187172d34dbc582f65e5f3"
+    }
+  },
+  "files": [
+    {
+      "commit": "65d61055a29ac59e60b775331a80b725c85d9bf1",
+      "path": "packages/core/src/systemPromptSections.ts",
+      "sha256": "3b3c8ffee4236c503299008299aee3919cac32d9f6b75a8fdcb73095980d9cfe",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/65d61055a29ac59e60b775331a80b725c85d9bf1/packages/core/src/systemPromptSections.ts",
+      "url": "https://github.com/reefbarman/agentlink/blob/65d61055a29ac59e60b775331a80b725c85d9bf1/packages/core/src/systemPromptSections.ts"
+    },
+    {
+      "commit": "65d61055a29ac59e60b775331a80b725c85d9bf1",
+      "path": "src/shared/toolRegistry.ts",
+      "sha256": "340e91168feeaa3d92638c612831bb653948a295734d75d7ae863eafc5aaab8f",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/65d61055a29ac59e60b775331a80b725c85d9bf1/src/shared/toolRegistry.ts",
+      "url": "https://github.com/reefbarman/agentlink/blob/65d61055a29ac59e60b775331a80b725c85d9bf1/src/shared/toolRegistry.ts"
+    },
+    {
+      "commit": "65d61055a29ac59e60b775331a80b725c85d9bf1",
+      "path": "src/tools/executeCommand.ts",
+      "sha256": "2108bdc6b227a554fe99acfe29a116a401f84547dce073c1442c0d91c24cb328",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/65d61055a29ac59e60b775331a80b725c85d9bf1/src/tools/executeCommand.ts",
+      "url": "https://github.com/reefbarman/agentlink/blob/65d61055a29ac59e60b775331a80b725c85d9bf1/src/tools/executeCommand.ts"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "inkos",
+  "agent": "inkos",
+  "repository": "Narcooo/inkos",
+  "snapshot": "533c843ab1e68086a040",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-11-30T15:27:48.875054+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/46450442831",
+      "sha": "064ef3406902e04e19187172d34dbc582f65e5f3"
+    }
+  },
+  "files": [
+    {
+      "commit": "21bc2d2a9cde9cdbb31a40b970cd96229d35cf71",
+      "path": "packages/core/src/harness/pi-tools.ts",
+      "sha256": "7b7a231bf53b8b42abdb1fdb40ef1957d0b88fc51552f40d63e2459d9e1dfac6",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/21bc2d2a9cde9cdbb31a40b970cd96229d35cf71/packages/core/src/harness/pi-tools.ts",
+      "url": "https://github.com/Narcooo/inkos/blob/21bc2d2a9cde9cdbb31a40b970cd96229d35cf71/packages/core/src/harness/pi-tools.ts"
+    },
+    {
+      "commit": "21bc2d2a9cde9cdbb31a40b970cd96229d35cf71",
+      "path": "packages/core/src/harness/system-prompt.ts",
+      "sha256": "23c917fea29869147af2b121d1accc557b925637fb58bb1259356dbe950fa053",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/21bc2d2a9cde9cdbb31a40b970cd96229d35cf71/packages/core/src/harness/system-prompt.ts",
+      "url": "https://github.com/Narcooo/inkos/blob/21bc2d2a9cde9cdbb31a40b970cd96229d35cf71/packages/core/src/harness/system-prompt.ts"
+    }
+  ]
+}

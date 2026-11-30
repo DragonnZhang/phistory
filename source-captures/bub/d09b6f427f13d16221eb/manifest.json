@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "bub",
+  "agent": "Bub",
+  "repository": "bubbuild/bub",
+  "snapshot": "d09b6f427f13d16221eb",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-11-30T15:27:40.057532+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/46450442831",
+      "sha": "064ef3406902e04e19187172d34dbc582f65e5f3"
+    }
+  },
+  "files": [
+    {
+      "commit": "22e6cdef88a15cc165463f3097efea35b968df15",
+      "path": "src/bub/builtin/hook_impl.py",
+      "sha256": "88b26edc985fb96b7b389408d037d5fe3a78e5d2a99f57227d25478fd2ba4807",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/22e6cdef88a15cc165463f3097efea35b968df15/src/bub/builtin/hook_impl.py",
+      "url": "https://github.com/bubbuild/bub/blob/22e6cdef88a15cc165463f3097efea35b968df15/src/bub/builtin/hook_impl.py"
+    },
+    {
+      "commit": "22e6cdef88a15cc165463f3097efea35b968df15",
+      "path": "src/bub/builtin/tools.py",
+      "sha256": "5f74d6d5b22ab8dc253b229b2ef3c2b86837110ecb60e747b5ba772597b51f4b",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/22e6cdef88a15cc165463f3097efea35b968df15/src/bub/builtin/tools.py",
+      "url": "https://github.com/bubbuild/bub/blob/22e6cdef88a15cc165463f3097efea35b968df15/src/bub/builtin/tools.py"
+    },
+    {
+      "commit": "22e6cdef88a15cc165463f3097efea35b968df15",
+      "path": "src/bub/core/codemode/__init__.py",
+      "sha256": "8276090e0d6a8fa119d8ee0c03332744a5e888380d535b283da9700d2a90b693",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/22e6cdef88a15cc165463f3097efea35b968df15/src/bub/core/codemode/__init__.py",
+      "url": "https://github.com/bubbuild/bub/blob/22e6cdef88a15cc165463f3097efea35b968df15/src/bub/core/codemode/__init__.py"
+    }
+  ]
+}

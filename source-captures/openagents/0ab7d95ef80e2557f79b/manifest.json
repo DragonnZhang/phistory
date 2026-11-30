@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "openagents",
+  "agent": "openagents",
+  "repository": "OpenAgentsInc/openagents",
+  "snapshot": "0ab7d95ef80e2557f79b",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-11-30T15:27:49.232429+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/46450442831",
+      "sha": "064ef3406902e04e19187172d34dbc582f65e5f3"
+    }
+  },
+  "files": [
+    {
+      "commit": "71f6e35daa953c1dc6ca39ea4c11035fc9cf2bf4",
+      "path": "coax/lib/microcoder/action.coax",
+      "sha256": "ca9b78b1201665e236053bd7531101ed32c89439b1bfc4762a9aeaaf39bfa9fa",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/71f6e35daa953c1dc6ca39ea4c11035fc9cf2bf4/coax/lib/microcoder/action.coax",
+      "url": "https://github.com/OpenAgentsInc/openagents/blob/71f6e35daa953c1dc6ca39ea4c11035fc9cf2bf4/coax/lib/microcoder/action.coax"
+    },
+    {
+      "commit": "71f6e35daa953c1dc6ca39ea4c11035fc9cf2bf4",
+      "path": "coax/lib/microcoder/loop.coax",
+      "sha256": "26adc1771eda67d4a988f227c115c859136012ad27cac68f61eb82b478830031",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/71f6e35daa953c1dc6ca39ea4c11035fc9cf2bf4/coax/lib/microcoder/loop.coax",
+      "url": "https://github.com/OpenAgentsInc/openagents/blob/71f6e35daa953c1dc6ca39ea4c11035fc9cf2bf4/coax/lib/microcoder/loop.coax"
+    },
+    {
+      "commit": "71f6e35daa953c1dc6ca39ea4c11035fc9cf2bf4",
+      "path": "coax/lib/microcoder/tools.coax",
+      "sha256": "945e94e26237b2a83c833d5b7db7cafabf90904ba971b23eac8f13e8cefacdd7",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/71f6e35daa953c1dc6ca39ea4c11035fc9cf2bf4/coax/lib/microcoder/tools.coax",
+      "url": "https://github.com/OpenAgentsInc/openagents/blob/71f6e35daa953c1dc6ca39ea4c11035fc9cf2bf4/coax/lib/microcoder/tools.coax"
+    }
+  ]
+}

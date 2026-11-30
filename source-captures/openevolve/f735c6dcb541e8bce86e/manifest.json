@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "openevolve",
+  "agent": "openevolve",
+  "repository": "algorithmicsuperintelligence/openevolve",
+  "snapshot": "f735c6dcb541e8bce86e",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-11-30T15:27:38.636242+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/46450442831",
+      "sha": "064ef3406902e04e19187172d34dbc582f65e5f3"
+    }
+  },
+  "files": [
+    {
+      "commit": "c888f9b4c8505d3694a1ca8907b5fcbeb1e1bdb7",
+      "path": "openevolve/prompt/sampler.py",
+      "sha256": "b93e4e3ae8eebdde084e346eab68fe3b6deaffe684a89ebba13e88af7b882f8d",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/c888f9b4c8505d3694a1ca8907b5fcbeb1e1bdb7/openevolve/prompt/sampler.py",
+      "url": "https://github.com/algorithmicsuperintelligence/openevolve/blob/c888f9b4c8505d3694a1ca8907b5fcbeb1e1bdb7/openevolve/prompt/sampler.py"
+    },
+    {
+      "commit": "c888f9b4c8505d3694a1ca8907b5fcbeb1e1bdb7",
+      "path": "openevolve/prompts/defaults/diff_user.txt",
+      "sha256": "3fcfc9592b4f019eb07085b0c02855a0218007df15e3e6adeb301deff4124be7",
+      "roles": [
+        "prompt",
+        "tools"
+      ],
+      "archive_path": "files/c888f9b4c8505d3694a1ca8907b5fcbeb1e1bdb7/openevolve/prompts/defaults/diff_user.txt",
+      "url": "https://github.com/algorithmicsuperintelligence/openevolve/blob/c888f9b4c8505d3694a1ca8907b5fcbeb1e1bdb7/openevolve/prompts/defaults/diff_user.txt"
+    },
+    {
+      "commit": "c888f9b4c8505d3694a1ca8907b5fcbeb1e1bdb7",
+      "path": "openevolve/prompts/defaults/system_message.txt",
+      "sha256": "d66ec30775d611aca71538742ff9201e8d1ce4cb3e5b076847aa2d8a32610e65",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/c888f9b4c8505d3694a1ca8907b5fcbeb1e1bdb7/openevolve/prompts/defaults/system_message.txt",
+      "url": "https://github.com/algorithmicsuperintelligence/openevolve/blob/c888f9b4c8505d3694a1ca8907b5fcbeb1e1bdb7/openevolve/prompts/defaults/system_message.txt"
+    }
+  ]
+}

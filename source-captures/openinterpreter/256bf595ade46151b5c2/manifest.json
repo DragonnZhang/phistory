@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "openinterpreter",
+  "agent": "openinterpreter",
+  "repository": "openinterpreter/openinterpreter",
+  "snapshot": "256bf595ade46151b5c2",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-11-30T15:27:49.547653+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/46450442831",
+      "sha": "064ef3406902e04e19187172d34dbc582f65e5f3"
+    }
+  },
+  "files": [
+    {
+      "commit": "c1723324cfd000481e3746b72d2d0143fab7ed25",
+      "path": "codex-rs/core/gpt-5.2-codex_prompt.md",
+      "sha256": "1b3dd697043a7f613c691a3721a450251626685b3e97ac3ad3d35ea62758a31e",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/c1723324cfd000481e3746b72d2d0143fab7ed25/codex-rs/core/gpt-5.2-codex_prompt.md",
+      "url": "https://github.com/openinterpreter/openinterpreter/blob/c1723324cfd000481e3746b72d2d0143fab7ed25/codex-rs/core/gpt-5.2-codex_prompt.md"
+    },
+    {
+      "commit": "c1723324cfd000481e3746b72d2d0143fab7ed25",
+      "path": "codex-rs/core/src/harness/minimal.rs",
+      "sha256": "4e2564f16580817186e4a1915fabfb45693597bfe5c04a8f734f0f1e63cfbf40",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/c1723324cfd000481e3746b72d2d0143fab7ed25/codex-rs/core/src/harness/minimal.rs",
+      "url": "https://github.com/openinterpreter/openinterpreter/blob/c1723324cfd000481e3746b72d2d0143fab7ed25/codex-rs/core/src/harness/minimal.rs"
+    },
+    {
+      "commit": "c1723324cfd000481e3746b72d2d0143fab7ed25",
+      "path": "codex-rs/core/src/tools/handlers/harness_aliases.rs",
+      "sha256": "0fc3b8c76806107e2305b348dd05be55b62dce9598cc9a114d7b9c7a85469435",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/c1723324cfd000481e3746b72d2d0143fab7ed25/codex-rs/core/src/tools/handlers/harness_aliases.rs",
+      "url": "https://github.com/openinterpreter/openinterpreter/blob/c1723324cfd000481e3746b72d2d0143fab7ed25/codex-rs/core/src/tools/handlers/harness_aliases.rs"
+    },
+    {
+      "commit": "c1723324cfd000481e3746b72d2d0143fab7ed25",
+      "path": "codex-rs/core/src/tools/spec_plan.rs",
+      "sha256": "ed4f11cb9bcc002df5f61422c9ade4eec49dec706129cbe754d55996fb2d0bfc",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/c1723324cfd000481e3746b72d2d0143fab7ed25/codex-rs/core/src/tools/spec_plan.rs",
+      "url": "https://github.com/openinterpreter/openinterpreter/blob/c1723324cfd000481e3746b72d2d0143fab7ed25/codex-rs/core/src/tools/spec_plan.rs"
+    }
+  ]
+}

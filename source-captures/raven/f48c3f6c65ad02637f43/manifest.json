@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "raven",
+  "agent": "Raven",
+  "repository": "EverMind-AI/Raven",
+  "snapshot": "f48c3f6c65ad02637f43",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-11-30T15:27:43.516140+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/46450442831",
+      "sha": "064ef3406902e04e19187172d34dbc582f65e5f3"
+    }
+  },
+  "files": [
+    {
+      "commit": "26e6cc644602750a723b8d80c106310cadd91e01",
+      "path": "agents/raven-code/plugins/code-flow/code_flow/tools/exec.py",
+      "sha256": "2696ff89cfd5e06e3af807380a42f4480e179a262a9ebcec7b686f932c514074",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/26e6cc644602750a723b8d80c106310cadd91e01/agents/raven-code/plugins/code-flow/code_flow/tools/exec.py",
+      "url": "https://github.com/EverMind-AI/Raven/blob/26e6cc644602750a723b8d80c106310cadd91e01/agents/raven-code/plugins/code-flow/code_flow/tools/exec.py"
+    },
+    {
+      "commit": "26e6cc644602750a723b8d80c106310cadd91e01",
+      "path": "agents/raven-code/plugins/code-flow/code_flow/tools/plugin.py",
+      "sha256": "a54b00701eb64d40bbd5ad5072d1cc1bdb903e50e0aa3b1ca8a4ef82a790e7f4",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/26e6cc644602750a723b8d80c106310cadd91e01/agents/raven-code/plugins/code-flow/code_flow/tools/plugin.py",
+      "url": "https://github.com/EverMind-AI/Raven/blob/26e6cc644602750a723b8d80c106310cadd91e01/agents/raven-code/plugins/code-flow/code_flow/tools/plugin.py"
+    },
+    {
+      "commit": "26e6cc644602750a723b8d80c106310cadd91e01",
+      "path": "agents/raven-code/plugins/code-flow/prompts/CODE_CONDUCT_default.md",
+      "sha256": "a62a5015a90ff849d879752c5eace92454b522756373f30c45e2777af1d545af",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/26e6cc644602750a723b8d80c106310cadd91e01/agents/raven-code/plugins/code-flow/prompts/CODE_CONDUCT_default.md",
+      "url": "https://github.com/EverMind-AI/Raven/blob/26e6cc644602750a723b8d80c106310cadd91e01/agents/raven-code/plugins/code-flow/prompts/CODE_CONDUCT_default.md"
+    },
+    {
+      "commit": "26e6cc644602750a723b8d80c106310cadd91e01",
+      "path": "agents/raven-code/plugins/code-flow/prompts/CODE_DISCIPLINE.md",
+      "sha256": "fe7c1f8dcbcf7e205a9755474021c2ffa317568f6847eb83a4967ba684f3e316",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/26e6cc644602750a723b8d80c106310cadd91e01/agents/raven-code/plugins/code-flow/prompts/CODE_DISCIPLINE.md",
+      "url": "https://github.com/EverMind-AI/Raven/blob/26e6cc644602750a723b8d80c106310cadd91e01/agents/raven-code/plugins/code-flow/prompts/CODE_DISCIPLINE.md"
+    },
+    {
+      "commit": "26e6cc644602750a723b8d80c106310cadd91e01",
+      "path": "raven/agent/loop/turn_path.py",
+      "sha256": "21ed3449ef123547f7a7c2713f5dd44ebca56e5f497c758c9b46a853045ab2d7",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/26e6cc644602750a723b8d80c106310cadd91e01/raven/agent/loop/turn_path.py",
+      "url": "https://github.com/EverMind-AI/Raven/blob/26e6cc644602750a723b8d80c106310cadd91e01/raven/agent/loop/turn_path.py"
+    },
+    {
+      "commit": "26e6cc644602750a723b8d80c106310cadd91e01",
+      "path": "raven/agent/loop/wiring.py",
+      "sha256": "07543f201565c43fe493cc6cc4c85c062203dcc72b84df371c06e4b18e62cffd",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/26e6cc644602750a723b8d80c106310cadd91e01/raven/agent/loop/wiring.py",
+      "url": "https://github.com/EverMind-AI/Raven/blob/26e6cc644602750a723b8d80c106310cadd91e01/raven/agent/loop/wiring.py"
+    },
+    {
+      "commit": "26e6cc644602750a723b8d80c106310cadd91e01",
+      "path": "raven/agent/subagent/backends/raven_loop.py",
+      "sha256": "d44c27486063c39c405fb02558035c22cb6dcbabfaf8dd2e0a46076f8570edcf",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/26e6cc644602750a723b8d80c106310cadd91e01/raven/agent/subagent/backends/raven_loop.py",
+      "url": "https://github.com/EverMind-AI/Raven/blob/26e6cc644602750a723b8d80c106310cadd91e01/raven/agent/subagent/backends/raven_loop.py"
+    },
+    {
+      "commit": "26e6cc644602750a723b8d80c106310cadd91e01",
+      "path": "raven/agent/tools/context_retrieve.py",
+      "sha256": "b52d3de52c622059e0ea2f3ec2836f31ea8a0a34195d8dfb03e36b7e657f1083",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/26e6cc644602750a723b8d80c106310cadd91e01/raven/agent/tools/context_retrieve.py",
+      "url": "https://github.com/EverMind-AI/Raven/blob/26e6cc644602750a723b8d80c106310cadd91e01/raven/agent/tools/context_retrieve.py"
+    },
+    {
+      "commit": "26e6cc644602750a723b8d80c106310cadd91e01",
+      "path": "raven/agent/tools/filesystem.py",
+      "sha256": "504d47a4f016f63565db630a18a175f83c3697760d4006e74e5c45c6ce35ddf7",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/26e6cc644602750a723b8d80c106310cadd91e01/raven/agent/tools/filesystem.py",
+      "url": "https://github.com/EverMind-AI/Raven/blob/26e6cc644602750a723b8d80c106310cadd91e01/raven/agent/tools/filesystem.py"
+    },
+    {
+      "commit": "26e6cc644602750a723b8d80c106310cadd91e01",
+      "path": "raven/agent/tools/registry.py",
+      "sha256": "2ac54ce7056a2dcc3dbe270f73539e30c0674bfbdac8ab28f24cdd50754be69b",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/26e6cc644602750a723b8d80c106310cadd91e01/raven/agent/tools/registry.py",
+      "url": "https://github.com/EverMind-AI/Raven/blob/26e6cc644602750a723b8d80c106310cadd91e01/raven/agent/tools/registry.py"
+    },
+    {
+      "commit": "26e6cc644602750a723b8d80c106310cadd91e01",
+      "path": "raven/agent/tools/shell.py",
+      "sha256": "e67a43fd8c7d0c5fefb8e069fb076d14929cbc30d6dc55b7384d34af06df60fe",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/26e6cc644602750a723b8d80c106310cadd91e01/raven/agent/tools/shell.py",
+      "url": "https://github.com/EverMind-AI/Raven/blob/26e6cc644602750a723b8d80c106310cadd91e01/raven/agent/tools/shell.py"
+    },
+    {
+      "commit": "26e6cc644602750a723b8d80c106310cadd91e01",
+      "path": "raven/agent/tools/tool_search.py",
+      "sha256": "64cbf3cc0ec8dae9a51a08600fdef6be8d168383890b88af887c34f607b3c3b1",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/26e6cc644602750a723b8d80c106310cadd91e01/raven/agent/tools/tool_search.py",
+      "url": "https://github.com/EverMind-AI/Raven/blob/26e6cc644602750a723b8d80c106310cadd91e01/raven/agent/tools/tool_search.py"
+    }
+  ]
+}

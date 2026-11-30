@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "prime-agent",
+  "agent": "Prime Agent",
+  "repository": "PrimeIntellect-ai/prime-agent",
+  "snapshot": "cbebbca0584b458ec17f",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-11-30T15:27:50.512037+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/46450442831",
+      "sha": "064ef3406902e04e19187172d34dbc582f65e5f3"
+    }
+  },
+  "files": [
+    {
+      "commit": "f0b1850746d2176ea150972c3ca2bbef51f7031c",
+      "path": "crates/pa-core/src/prompts/layers.rs",
+      "sha256": "1c52702395ed59de2086d77ee207a23b7c909923da1d582922a7a695fe5c25d1",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/f0b1850746d2176ea150972c3ca2bbef51f7031c/crates/pa-core/src/prompts/layers.rs",
+      "url": "https://github.com/PrimeIntellect-ai/prime-agent/blob/f0b1850746d2176ea150972c3ca2bbef51f7031c/crates/pa-core/src/prompts/layers.rs"
+    },
+    {
+      "commit": "f0b1850746d2176ea150972c3ca2bbef51f7031c",
+      "path": "crates/pa-core/src/prompts/layers/bash-over-subprocess.md",
+      "sha256": "57dc725fb844f8fedd6e3bbb7cbc0d07ade54dff46467eb9cf0a7676ea6bfcc0",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/f0b1850746d2176ea150972c3ca2bbef51f7031c/crates/pa-core/src/prompts/layers/bash-over-subprocess.md",
+      "url": "https://github.com/PrimeIntellect-ai/prime-agent/blob/f0b1850746d2176ea150972c3ca2bbef51f7031c/crates/pa-core/src/prompts/layers/bash-over-subprocess.md"
+    },
+    {
+      "commit": "f0b1850746d2176ea150972c3ca2bbef51f7031c",
+      "path": "crates/pa-core/src/prompts/layers/core.md",
+      "sha256": "cfb5d4ca597cd2c99a9f07cddbe6724820d9562d8d05523aec78887a1f46cea8",
+      "roles": [
+        "prompt",
+        "tools"
+      ],
+      "archive_path": "files/f0b1850746d2176ea150972c3ca2bbef51f7031c/crates/pa-core/src/prompts/layers/core.md",
+      "url": "https://github.com/PrimeIntellect-ai/prime-agent/blob/f0b1850746d2176ea150972c3ca2bbef51f7031c/crates/pa-core/src/prompts/layers/core.md"
+    },
+    {
+      "commit": "f0b1850746d2176ea150972c3ca2bbef51f7031c",
+      "path": "crates/pa-core/src/prompts/layers/model_prompts.toml",
+      "sha256": "d71ca2223e7f24347166bf851dc80d2edc2c90c09046b6250b9c7ea38abfaa9e",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/f0b1850746d2176ea150972c3ca2bbef51f7031c/crates/pa-core/src/prompts/layers/model_prompts.toml",
+      "url": "https://github.com/PrimeIntellect-ai/prime-agent/blob/f0b1850746d2176ea150972c3ca2bbef51f7031c/crates/pa-core/src/prompts/layers/model_prompts.toml"
+    },
+    {
+      "commit": "f0b1850746d2176ea150972c3ca2bbef51f7031c",
+      "path": "crates/pa-core/src/prompts/layers/opinionated.md",
+      "sha256": "abbaee40052f08ddc566f071721ca4b3ea3450f390b84e8e0838efd881eb936c",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/f0b1850746d2176ea150972c3ca2bbef51f7031c/crates/pa-core/src/prompts/layers/opinionated.md",
+      "url": "https://github.com/PrimeIntellect-ai/prime-agent/blob/f0b1850746d2176ea150972c3ca2bbef51f7031c/crates/pa-core/src/prompts/layers/opinionated.md"
+    },
+    {
+      "commit": "f0b1850746d2176ea150972c3ca2bbef51f7031c",
+      "path": "crates/pa-core/src/prompts/layers/usage.md",
+      "sha256": "8e7a57828d03fa17fb8654017d0013e7674f331d2466b04468cbb7456665a607",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/f0b1850746d2176ea150972c3ca2bbef51f7031c/crates/pa-core/src/prompts/layers/usage.md",
+      "url": "https://github.com/PrimeIntellect-ai/prime-agent/blob/f0b1850746d2176ea150972c3ca2bbef51f7031c/crates/pa-core/src/prompts/layers/usage.md"
+    },
+    {
+      "commit": "f0b1850746d2176ea150972c3ca2bbef51f7031c",
+      "path": "crates/pa-core/src/prompts/model_prompts.rs",
+      "sha256": "96f18257013dbc22f638203e6eaef658249129ca960044d1943891953c8a746f",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/f0b1850746d2176ea150972c3ca2bbef51f7031c/crates/pa-core/src/prompts/model_prompts.rs",
+      "url": "https://github.com/PrimeIntellect-ai/prime-agent/blob/f0b1850746d2176ea150972c3ca2bbef51f7031c/crates/pa-core/src/prompts/model_prompts.rs"
+    },
+    {
+      "commit": "f0b1850746d2176ea150972c3ca2bbef51f7031c",
+      "path": "crates/pa-core/src/prompts/system_prompt.rs",
+      "sha256": "4a39c5a22f32e0ab75e76ab22952a01811509881f2ab721b3ee5c5840d3f3234",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/f0b1850746d2176ea150972c3ca2bbef51f7031c/crates/pa-core/src/prompts/system_prompt.rs",
+      "url": "https://github.com/PrimeIntellect-ai/prime-agent/blob/f0b1850746d2176ea150972c3ca2bbef51f7031c/crates/pa-core/src/prompts/system_prompt.rs"
+    },
+    {
+      "commit": "f0b1850746d2176ea150972c3ca2bbef51f7031c",
+      "path": "crates/pa-core/src/tools/ipython.rs",
+      "sha256": "5b927135f859a4d98b3ac4bfc92c07504847d4b8253495cefe8502396f8016a3",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/f0b1850746d2176ea150972c3ca2bbef51f7031c/crates/pa-core/src/tools/ipython.rs",
+      "url": "https://github.com/PrimeIntellect-ai/prime-agent/blob/f0b1850746d2176ea150972c3ca2bbef51f7031c/crates/pa-core/src/tools/ipython.rs"
+    }
+  ]
+}
