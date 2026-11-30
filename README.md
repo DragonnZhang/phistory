@@ -11,7 +11,7 @@ The default diff includes the main request's prompts, all message roles, and too
 
 [Harness source archive](sources.html) preserves prompt templates, assembly code, and tool declarations for additional projects from the 95-agent survey. Source files have their own provenance and are kept separate from runtime request captures.
 
-> Checks for new releases daily. Archive last updated: **2026-11-29 11:21 UTC**.
+> Checks for new releases daily. Archive last updated: **2026-11-30 03:02 UTC**.
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -92,7 +92,7 @@ uv run phistory render-site
 
 ## Capture Status
 
-Last capture update: 2026-11-29 11:21 UTC
+Last capture update: 2026-11-30 03:02 UTC
 
 | Agent | Latest | Versions | Snapshots | Last Captured |
 | --- | --- | ---: | ---: | --- |
@@ -103,7 +103,7 @@ Last capture update: 2026-11-29 11:21 UTC
 | Grok Build | [1.0.92 - 2026-11-20](captures/grok/1.0.92/variants/default/prompt.md) | 149 | 149 | 2026-11-21 10:08 UTC |
 | MiniMax Code | [3.1.19 - 2026-11-24](captures/minimax-code/3.1.19/variants/default/prompt.md) | 57 | 57 | 2026-11-25 11:40 UTC |
 | Kimi Code | [2.8.1 - 2026-11-26](captures/kimi-code/2.8.1/variants/default/prompt.md) | 99 | 99 | 2026-11-27 11:20 UTC |
-| Qwen Code | [0.29.0 - 2026-11-28](captures/qwen-code/0.29.0/variants/default/prompt.md) | 161 | 161 | 2026-11-28 10:48 UTC |
+| Qwen Code | [0.29.1 - 2026-11-29](captures/qwen-code/0.29.1/variants/default/prompt.md) | 162 | 162 | 2026-11-30 03:02 UTC |
 | Qoder CLI | [1.1.101 - 2026-11-28](captures/qoder/1.1.101/variants/default/prompt.md) | 211 | 211 | 2026-11-29 11:21 UTC |
 | MiMo Code | [0.1.17 - 2026-11-13](captures/mimo/0.1.17/variants/default/prompt.md) | 17 | 17 | 2026-11-13 09:55 UTC |
 | OpenClaw | [2026.11.12 - 2026-11-29](captures/openclaw/2026.11.12/variants/default/prompt.md) | 102 | 102 | 2026-11-29 10:56 UTC |
