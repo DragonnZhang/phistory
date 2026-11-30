@@ -1,0 +1,537 @@
+stdout:
+[claude-tap] 'python' is not a built-in client; running in generic forward-proxy mode with native HTTP protocol detection
+[claude-tap] python target: https://api.openai.com  (from --target)  protocols: anthropic,openai,gemini,ollama,passthrough
+[claude-tap] warning: 
+[claude-tap] capture-only: exporting prompt without calling upstream
+[claude-tap] v0.2.0 listening on http://127.0.0.1:41711
+[claude-tap] trace: /home/runner/work/phistory/phistory/captures/dyad/d772303296e7040db596314890dacad49f41cbc6/variants/native-electron-basic-agent/.tap/2026-11-30/trace_122529.jsonl
+
+[claude-tap] launching python: python -c 
+import os
+from pathlib import Path
+source = Path(os.environ["PHISTORY_SOURCE_ROOT"])
+os.chdir(source)
+os.execvp("dbus-run-session", ["dbus-run-session", "--", "xvfb-run", "--auto-servernum", "node", os.environ["PHISTORY_ELECTRON_DRIVER"], str(source), os.environ["PHISTORY_ELECTRON_PROFILE"], "http://127.0.0.1:" + os.environ["PHISTORY_TAP_PORT"] + "/v1", "Reply with one short sentence."])
+
+12:25:33.043 › ===== Dyad started | pid 18004 | 1.25.0-beta.1 | linux x64 | electron 40.0.0 | node 24.11.1 =====
+12:25:33.075 (process_manager) › Starting app garbage collection (interval: 60s, idle timeout: 10 minutes)
+12:25:33.079 (chat_handlers) › Registered chat IPC handlers
+12:25:33.082 (vercel_handlers) › Registered Vercel IPC handlers
+12:25:33.082 (cloudflare_handlers) › Registered Cloudflare IPC handlers
+12:25:33.083 › Registered debug IPC handlers
+12:25:33.084 (window-handlers) › Registering window control handlers
+12:25:33.085 (upload_handlers) › Registered upload IPC handlers
+12:25:33.086 (release_note_handlers) › Registered release note IPC handlers
+12:25:33.086 (import-handlers) › Registered import IPC handlers
+12:25:33.088 (mcp_handlers) › Registered MCP IPC handlers
+12:25:33.089 (terminal_handlers) › Registered terminal IPC handlers
+12:25:33.089 (tests_handlers) › Registered tests IPC handlers
+12:25:33.089 (recording_handlers) › Registered recording IPC handlers
+12:25:33.090 (coolify_handlers) › Registered Coolify IPC handlers
+12:25:33.765 › Startup executable paths {
+  pid: 18004,
+  node: '/opt/hostedtoolcache/node/24.22.3/x64/bin/node',
+  npm: '/opt/hostedtoolcache/node/24.22.3/x64/bin/npm',
+  pnpm: null,
+  managedPnpmBinDir: '/tmp/phistory-home-udxweb_i/dyad/electron-user-data/managed-tools/pnpm/node_modules/.bin',
+  managedPnpmInstallDir: '/tmp/phistory-home-udxweb_i/dyad/electron-user-data/managed-tools/pnpm'
+}
+
+DevTools listening on ws://127.0.0.1:36157/devtools/browser/0ad1277e-e95c-44d9-b37c-efae04ff7239
+12:25:33.777 (backup_manager) › Initializing backup system...
+12:25:33.777 (backup_manager) › Backup system paths - UserData: /tmp/phistory-home-udxweb_i/dyad/electron-user-data, Backups: /tmp/phistory-home-udxweb_i/dyad/electron-user-data/backups
+12:25:33.785 (backup_manager) › No previous version file found
+12:25:33.785 (backup_manager) › No previous version found, skipping backup
+12:25:33.786 (db) › Initializing database at: /tmp/phistory-home-udxweb_i/dyad/electron-user-data/sqlite.db
+12:25:33.847 (db) › Running migrations from: /tmp/phistory-home-udxweb_i/source/out/dyad-linux-x64/resources/app.asar/drizzle
+12:25:33.885 (ai_messages_cleanup) › Cleaned up old ai_messages_json entries
+12:25:33.886 (media_cleanup) › Cleaned up 0 old media files
+12:25:33.926 (linux_protocol) › update-desktop-database failed: Error: spawn update-desktop-database ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:286:19)
+    at onErrorNT (node:internal/child_process:484:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+12:25:33.960 (linux_protocol) › Registered x-scheme-handler/dyad handler at /tmp/phistory-home-udxweb_i/.local/share/applications/dyad-url-handler.desktop
+12:25:34.147 (main) › Crash dumps directory: /tmp/phistory-home-udxweb_i/dyad/electron-user-data/Crashpad
+12:25:34.147 (performance-monitor) › Starting performance monitoring
+12:25:34.150 (performance-monitor) › Performance: Memory=549MB, All Processes=704MB, CPU=initializing, System Memory=11.48%, System CPU=initializing
+12:25:34.213 (app_lifecycle) › window:created {
+  sequence: 1,
+  elapsedMs: 1062,
+  isAppQuitting: false,
+  hasCreatedInitialWindow: false,
+  mainWindowId: 1,
+  productWindowCount: 1,
+  windows: [
+    {
+      id: 1,
+      destroyed: false,
+      visible: true,
+      focused: true,
+      webContentsDestroyed: false
+    }
+  ],
+  windowId: 1,
+  windowSessionId: '00000000-0000-4000-8000-000000000001'
+}
+12:25:34.219 (main) › Auto-update enabled= true
+12:25:34.220 (main) › Auto-update release channel= stable
+12:25:34.221 (main) › Electron's autoUpdater does not support the 'linux' platform. Ref: https://www.electronjs.org/docs/latest/api/auto-updater#platform-notices
+12:25:34.223 (git_utils) › Added safe directory: /tmp/phistory-home-udxweb_i/dyad-apps/*
+12:25:34.520 (language_model_handlers) › IPC: create-custom-language-model-provider called with args: [{"id":"phistory","name":"Phistory","apiBaseUrl":"http://127.0.0.1:41711/v1"}]
+12:25:34.522 (language_model_handlers) › IPC: create-custom-language-model-provider returned: {"id":"phistory","name":"Phistory","apiBaseUrl":"http://127.0.0.1:41711/v1","type":"custom"}...
+12:25:34.527 (language_model_handlers) › IPC: create-custom-language-model called with args: [{"providerId":"custom::phistory","apiName":"gpt-4.1","displayName":"gpt-4.1","contextWindow":131072,"maxOutputTokens":32768}]
+12:25:34.528 (remote_language_model_catalog) › Cold start catalog request; waiting for initial remote fetch
+12:25:34.528 (remote_language_model_catalog) › Fetching remote language model catalog {
+  catalogUrl: 'https://api.dyad.sh/v1/language-model-catalog',
+  timeoutMs: 5000
+}
+12:25:34.566 (remote_language_model_catalog) › Loaded remote language model catalog {
+  catalogUrl: 'https://api.dyad.sh/v1/language-model-catalog',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5,
+  aliasCount: 9,
+  themeGenerationOptionCount: 3
+}
+12:25:34.567 (remote_language_model_catalog) › Initialized language model catalog after cold start fetch {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5,
+  aliasCount: 9
+}
+12:25:34.567 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:34.568 (language_model_handlers) › IPC: create-custom-language-model returned: 1...
+12:25:34.599 (import-handlers) › IPC: import-app called with args: [{"path":"/tmp/phistory-home-udxweb_i/dyad/app","appName":"Phistory","skipCopy":true}]
+12:25:34.620 (git_utils) › Created default .gitattributes in /tmp/phistory-home-udxweb_i/dyad/app
+12:25:34.705 (import-handlers) › IPC: import-app returned: {"appId":1,"chatId":1}...
+12:25:34.709 (main) › Product window renderer failed to load: Error: ERR_ABORTED (-3) loading 'file:///tmp/phistory-home-udxweb_i/source/out/dyad-linux-x64/resources/app.asar/.vite/renderer/main_window/index.html'
+    at rejectAndCleanup (node:electron/js2c/browser_init:2:83298)
+    at WebContents.navigationListener (node:electron/js2c/browser_init:2:83578)
+    at WebContents.emit (node:events:520:35)
+12:25:35.537 (pro_handlers) › IPC: get-user-budget called with args: [null]
+12:25:35.538 (pro_handlers) › Attempting to fetch user budget information.
+12:25:35.538 (pro_handlers) › LLM Gateway API key (Dyad Pro) is not configured.
+12:25:35.539 (pro_handlers) › IPC: get-user-budget returned: null...
+12:25:35.621 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.621 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:35.681 (pro_handlers) › [get-subscription-status] Handling request
+12:25:35.683 (language_model_handlers) › IPC: get-language-models-by-providers called with args: [null]
+12:25:35.683 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.684 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:35.685 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.685 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.685 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.686 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.686 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.686 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.686 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.687 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.687 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.687 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.687 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.687 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:35.688 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:35.688 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:35.688 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:35.688 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:35.688 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:35.689 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:35.689 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:35.689 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:35.689 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:35.689 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:35.692 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.692 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.692 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.692 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.693 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.693 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.693 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.694 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.694 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.694 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.694 (language_model_helpers) › Loading cloud models from builtin catalog {
+  providerId: 'openai',
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  hasProviderModels: true
+}
+12:25:35.695 (language_model_helpers) › Loading cloud models from builtin catalog {
+  providerId: 'anthropic',
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  hasProviderModels: true
+}
+12:25:35.695 (language_model_helpers) › Loading cloud models from builtin catalog {
+  providerId: 'google',
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  hasProviderModels: true
+}
+12:25:35.695 (language_model_helpers) › Loading cloud models from builtin catalog {
+  providerId: 'vertex',
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  hasProviderModels: true
+}
+12:25:35.695 (language_model_helpers) › Loading cloud models from builtin catalog {
+  providerId: 'openrouter',
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  hasProviderModels: true
+}
+12:25:35.695 (language_model_helpers) › Loading cloud models from builtin catalog {
+  providerId: 'auto',
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  hasProviderModels: true
+}
+12:25:35.695 (language_model_helpers) › Loading cloud models from builtin catalog {
+  providerId: 'azure',
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  hasProviderModels: false
+}
+12:25:35.696 (language_model_helpers) › Loading cloud models from builtin catalog {
+  providerId: 'xai',
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  hasProviderModels: false
+}
+12:25:35.696 (language_model_helpers) › Loading cloud models from builtin catalog {
+  providerId: 'bedrock',
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  hasProviderModels: false
+}
+12:25:35.696 (language_model_helpers) › Loading cloud models from builtin catalog {
+  providerId: 'minimax',
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  hasProviderModels: false
+}
+12:25:35.697 (language_model_handlers) › IPC: get-language-models-by-providers returned: {"openai":[{"apiName":"gpt-6.2-sol","displayName":"GPT 6.2 Sol","description":"Efficient reasoning f...
+12:25:35.697 (language_model_handlers) › IPC: get-language-model-providers called with args: [null]
+12:25:35.698 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:35.698 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:35.698 (language_model_handlers) › IPC: get-language-model-providers returned: [{"id":"openai","name":"OpenAI","websiteUrl":"https://platform.openai.com/api-keys","gatewayPrefix":...
+12:25:35.799 (themes_handlers) › IPC: get-themes called with args: [null]
+12:25:35.799 (themes_handlers) › IPC: get-themes returned: [{"id":"default","name":"Default Theme","description":"Balanced design system emphasizing aesthetics...
+12:25:35.799 (themes_handlers) › IPC: get-custom-themes called with args: [null]
+12:25:35.800 (themes_handlers) › IPC: get-custom-themes returned: []...
+12:25:37.040 (app_upgrade_handlers) › IPC: get-app-upgrades called with args: [{"appId":1}]
+12:25:37.042 (app_upgrade_handlers) › IPC: get-app-upgrades returned: [{"id":"component-tagger","title":"Enable select component to edit","description":"Installs the Dyad...
+12:25:37.257 (themes_handlers) › IPC: get-app-theme called with args: [{"appId":1}]
+12:25:37.257 (themes_handlers) › IPC: get-app-theme returned: null...
+12:25:37.261 (proposal_handlers) › IPC: get-proposal called with args: [{"chatId":1}]
+12:25:37.262 (proposal_handlers) › IPC: get-proposal called for chatId: 1
+12:25:37.264 (proposal_handlers) › IPC: get-proposal returned: null...
+12:25:37.264 (token_count_handlers) › IPC: chat:count-tokens called with args: [{"chatId":1,"input":""}]
+12:25:37.267 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:37.267 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:37.270 (node_handlers) › handling ipc: nodejs-status for platform: linux and arch: x64
+12:25:37.283 (runShellCommand) › Running command: node --version
+12:25:37.294 (app_handlers) › App 1 selected for preview
+12:25:37.294 (system_prompt) › Error reading AI_RULES.md, fallback to default AI rules: Error: ENOENT: no such file or directory, open '/tmp/phistory-home-udxweb_i/dyad/app/AI_RULES.md'
+12:25:37.322 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:37.323 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:37.323 (token_count_handlers) › IPC: chat:count-tokens returned: {"estimatedTotalTokens":13314,"actualMaxTokens":null,"messageHistoryTokens":0,"codebaseTokens":0,"me...
+12:25:37.327 (runShellCommand) › Command "node --version" succeeded with code 0: v24.22.3
+12:25:37.327 (runShellCommand) › Running command: command -v node
+12:25:37.342 (runShellCommand) › Command "command -v node" succeeded with code 0: /opt/hostedtoolcache/node/24.22.3/x64/bin/node
+12:25:37.362 (node_handlers) › pnpm not found; installing Dyad-managed pnpm in the background.
+12:25:37.428 (app_handlers) › No app selected for preview
+12:25:37.429 (app_handlers) › App 1 selected for preview
+12:25:37.493 (app_runtime_service) › Starting app 1 in path /tmp/phistory-home-udxweb_i/dyad/app
+12:25:37.851 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:37.851 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:37.853 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:37.854 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:37.860 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:37.860 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:37.888 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:37.888 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:37.905 (chat_stream_handlers) › isDeepContextEnabled: undefined
+12:25:37.906 (chat_stream_handlers) › Extracted codebase information from /tmp/phistory-home-udxweb_i/dyad/app
+12:25:37.906 (chat_stream_handlers) › codebaseInfo: length 0 estimated tokens 0
+12:25:37.907 (system_prompt) › Error reading AI_RULES.md, fallback to default AI rules: Error: ENOENT: no such file or directory, open '/tmp/phistory-home-udxweb_i/dyad/app/AI_RULES.md'
+12:25:37.907 (chat_stream_handlers) › Theme for app 1: none, prompt length: 0 chars
+12:25:37.934 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:37.934 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:37.936 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:37.936 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:38.017 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:38.018 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:38.018 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:38.020 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:38.096 (local_agent_handler) › Total tokens used: null Input tokens: null Cached input tokens: null Cache hit ratio: 0
+12:25:38.185 (pro_handlers) › IPC: get-user-budget called with args: [null]
+12:25:38.186 (pro_handlers) › Attempting to fetch user budget information.
+12:25:38.187 (pro_handlers) › LLM Gateway API key (Dyad Pro) is not configured.
+12:25:38.187 (pro_handlers) › IPC: get-user-budget returned: null...
+12:25:38.222 (free_agent_quota_handlers) › Server time fetched: 2026-11-30T12:25:38.000Z
+12:25:38.222 (free_agent_quota_handlers) › Free agent quota status: 1/20 used, exceeded: false
+12:25:38.262 (proposal_handlers) › IPC: get-proposal called with args: [{"chatId":1}]
+12:25:38.264 (proposal_handlers) › IPC: get-proposal called for chatId: 1
+12:25:38.265 (proposal_handlers) › IPC: get-proposal returned: null...
+12:25:38.266 (token_count_handlers) › IPC: chat:count-tokens called with args: [{"chatId":1,"input":""}]
+12:25:38.268 (remote_language_model_catalog) › Returning cached language model catalog {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  expiresAt: '2026-11-30T13:05:29.390Z'
+}
+12:25:38.269 (language_model_helpers) › Loaded builtin catalog for provider list {
+  source: 'remote',
+  version: '2026-11-30T12:05:29.390Z',
+  providerCount: 5
+}
+12:25:38.287 (system_prompt) › Error reading AI_RULES.md, fallback to default AI rules: Error: ENOENT: no such file or directory, open '/tmp/phistory-home-udxweb_i/dyad/app/AI_RULES.md'
+[18088:1130/122538.308716:ERROR:ui/gfx/x/connection.cc:66] X connection error received.
+[18004:1130/122538.311970:FATAL:dbus/bus.cc:1246] D-Bus connection was disconnected. Aborting.
+
+[claude-tap] python exited with code -2
+exported prompt snapshot to /home/runner/work/phistory/phistory/captures/dyad/d772303296e7040db596314890dacad49f41cbc6/variants/native-electron-basic-agent/prompt.md
+
+[claude-tap] summary:
+  api_calls:    1
+  trace:        /home/runner/work/phistory/phistory/captures/dyad/d772303296e7040db596314890dacad49f41cbc6/variants/native-electron-basic-agent/.tap/2026-11-30/trace_122529.jsonl
+  log:          /home/runner/work/phistory/phistory/captures/dyad/d772303296e7040db596314890dacad49f41cbc6/variants/native-electron-basic-agent/.tap/2026-11-30/trace_122529.log
+  view:         /home/runner/work/phistory/phistory/captures/dyad/d772303296e7040db596314890dacad49f41cbc6/variants/native-electron-basic-agent/.tap/2026-11-30/trace_122529.html
+  prompt:       /home/runner/work/phistory/phistory/captures/dyad/d772303296e7040db596314890dacad49f41cbc6/variants/native-electron-basic-agent/prompt.md
+
+stderr:
