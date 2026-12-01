@@ -1,0 +1,42 @@
+stdout:
+[claude-tap] 'pr-agent' is not a built-in client; running in generic forward-proxy mode with native HTTP protocol detection
+[claude-tap] pr-agent target: https://api.anthropic.com  (default)  protocols: anthropic,openai,gemini,ollama,passthrough
+[claude-tap] capture-only: exporting prompt without calling upstream
+[claude-tap] v0.2.0 forward proxy on http://127.0.0.1:42281
+[claude-tap] CA cert: /tmp/phistory-home-g28guh6g/.local/share/claude-tap/ca.pem
+[claude-tap] trace: /home/runner/work/phistory/phistory/captures/pr-agent/0.51.0/variants/plain-diff-review/.tap/2026-12-01/trace_202425.jsonl
+
+[claude-tap] launching pr-agent: pr-agent --diff-file /tmp/phistory-home-g28guh6g/input.diff --output /tmp/phistory-home-g28guh6g/review.md --json-output /tmp/phistory-home-g28guh6g/review.json review
+[claude-tap] HTTPS_PROXY=http://127.0.0.1:42281
+[claude-tap] NODE_EXTRA_CA_CERTS=/tmp/phistory-home-g28guh6g/.local/share/claude-tap/ca.pem
+[32m2026-12-01 20:24:27.583 +00:00[0m | [33m[1mWARNING [0m | [36mpr_agent.custom_merge_loader[0m:[36mload[0m:[36m67[0m - [33m[1mSettings file not found: /home/runner/work/phistory/phistory/.phistory-cache/installs/pr-agent/0.51.0/lib/python3.12/site-packages/pr_agent/settings/.secrets.toml. Skipping it.[0m
+[32m2026-12-01 20:24:27.583 +00:00[0m | [33m[1mWARNING [0m | [36mpr_agent.custom_merge_loader[0m:[36mload[0m:[36m67[0m - [33m[1mSettings file not found: /home/runner/work/phistory/phistory/.phistory-cache/installs/pr-agent/0.51.0/lib/python3.12/site-packages/pr_agent/settings_prod/.secrets.toml. Skipping it.[0m
+[32m2026-12-01 20:24:27.750 +00:00[0m | [1mINFO    [0m | [36mpr_agent.git_providers.plain_diff_provider[0m:[36mget_diff_files[0m:[36m89[0m - [1mNo repository root (.git) found; running in patch-only mode (working-tree enrichment disabled).[0m
+[32m2026-12-01 20:24:27.905 +00:00[0m | [33m[1mWARNING [0m | [36mpr_agent.algo.repo_context[0m:[36m_provider_supports_repo_context[0m:[36m160[0m - [33m[1mrepo_context_files is configured, but PlainDiffGitProvider does not support repository file fetching; skipping repo context[0m
+[32m2026-12-01 20:24:27.907 +00:00[0m | [1mINFO    [0m | [36mpr_agent.commands.pr_reviewer[0m:[36m_run_review[0m:[36m891[0m - [1mReviewing PR: local_diff ...[0m
+[32m2026-12-01 20:24:28.116 +00:00[0m | [1mINFO    [0m | [36mpr_agent.algo.pr_processing[0m:[36mget_pr_diff[0m:[36m279[0m - [1mPR main language: Python[0m
+[32m2026-12-01 20:24:28.116 +00:00[0m | [1mINFO    [0m | [36mpr_agent.algo.pr_processing[0m:[36mget_pr_diff[0m:[36m301[0m - [1mTokens: 1702, total tokens under limit: 256000, returning full diff.[0m
+[32m2026-12-01 20:24:28.129 +00:00[0m | [1mINFO    [0m | [36mpr_agent.algo.ai_handlers.litellm_ai_handler[0m:[36m_chat_completion_with_retry[0m:[36m3433[0m - [1mUsing reasoning_effort='medium' for GPT-6 model[0m
+[32m2026-12-01 20:24:28.310 +00:00[0m | [33m[1mWARNING [0m | [36mpr_agent.algo.pr_processing[0m:[36mretry_with_fallback_models[0m:[36m1002[0m - [33m[1mFailed to generate prediction with gpt-6.1-sol[0m
+[32m2026-12-01 20:24:28.324 +00:00[0m | [1mINFO    [0m | [36mpr_agent.algo.pr_processing[0m:[36mget_pr_diff[0m:[36m279[0m - [1mPR main language: Python[0m
+[32m2026-12-01 20:24:28.324 +00:00[0m | [1mINFO    [0m | [36mpr_agent.algo.pr_processing[0m:[36mget_pr_diff[0m:[36m301[0m - [1mTokens: 1702, total tokens under limit: 256000, returning full diff.[0m
+[32m2026-12-01 20:24:28.341 +00:00[0m | [1mINFO    [0m | [36mpr_agent.algo.ai_handlers.litellm_ai_handler[0m:[36m_chat_completion_with_retry[0m:[36m3433[0m - [1mUsing reasoning_effort='medium' for GPT-6 model[0m
+[32m2026-12-01 20:24:28.347 +00:00[0m | [33m[1mWARNING [0m | [36mpr_agent.algo.pr_processing[0m:[36mretry_with_fallback_models[0m:[36m1002[0m - [33m[1mFailed to generate prediction with gpt-6-luna[0m
+[32m2026-12-01 20:24:28.348 +00:00[0m | [31m[1mERROR   [0m | [36mpr_agent.commands.pr_reviewer[0m:[36m_run_review[0m:[36m1109[0m - [31m[1mFailed to review PR: Failed to generate prediction with any model of ['gpt-6.1-sol', 'gpt-6-luna']. Attempts: gpt-6.1-sol: FallbackEligibleError: model response did not contain a non-empty review mapping; gpt-6-luna: FallbackEligibleError: model response did not contain a non-empty review mapping[0m
+Failed to review PR
+[32m2026-12-01 20:24:28.349 +00:00[0m | [33m[1mWARNING [0m | [36mpr_agent.cli[0m:[36mrun[0m:[36m381[0m - [33m[1mCommand reported success but recorded a failure; exiting with an error[0m
+
+[claude-tap] pr-agent exited with code 1
+exported prompt snapshot to /home/runner/work/phistory/phistory/captures/pr-agent/0.51.0/variants/plain-diff-review/prompt.md
+
+[claude-tap] summary:
+  api_calls:    3
+  trace:        /home/runner/work/phistory/phistory/captures/pr-agent/0.51.0/variants/plain-diff-review/.tap/2026-12-01/trace_202425.jsonl
+  log:          /home/runner/work/phistory/phistory/captures/pr-agent/0.51.0/variants/plain-diff-review/.tap/2026-12-01/trace_202425.log
+  view:         /home/runner/work/phistory/phistory/captures/pr-agent/0.51.0/variants/plain-diff-review/.tap/2026-12-01/trace_202425.html
+  prompt:       /home/runner/work/phistory/phistory/captures/pr-agent/0.51.0/variants/plain-diff-review/prompt.md
+
+stderr:
+[claude-tap] warning: 
+20:24:26 - LiteLLM:WARNING: get_model_cost_map.py:158 - LiteLLM: Fetched model cost map has only 7 models (minimum=50). This may indicate a corrupted upstream file. Falling back to local backup.
+20:24:26 - LiteLLM:WARNING: get_model_cost_map.py:809 - LiteLLM: Fetched model cost map failed integrity check. Using local backup instead. url=https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json

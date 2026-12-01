@@ -1,0 +1,25 @@
+stdout:
+[claude-tap] 'prime-agent' is not a built-in client; running in generic forward-proxy mode with native HTTP protocol detection
+[claude-tap] prime-agent target: https://api.anthropic.com  (default)  protocols: anthropic,openai,gemini,ollama,passthrough
+[claude-tap] capture-only: exporting prompt without calling upstream
+[claude-tap] v0.2.0 forward proxy on http://127.0.0.1:43573
+[claude-tap] CA cert: /tmp/phistory-home-lhy6l4b8/.local/share/claude-tap/ca.pem
+[claude-tap] trace: /home/runner/work/phistory/phistory/captures/prime-agent/v0.10.7/variants/default/.tap/2026-12-01/trace_200645.jsonl
+
+[claude-tap] launching prime-agent: prime-agent --print --no-session Reply with one short sentence.
+[claude-tap] HTTPS_PROXY=http://127.0.0.1:43573
+[claude-tap] NODE_EXTRA_CA_CERTS=/tmp/phistory-home-lhy6l4b8/.local/share/claude-tap/ca.pem
+captured
+
+[claude-tap] prime-agent exited with code 0
+exported prompt snapshot to /home/runner/work/phistory/phistory/captures/prime-agent/v0.10.7/variants/default/prompt.md
+
+[claude-tap] summary:
+  api_calls:    1
+  trace:        /home/runner/work/phistory/phistory/captures/prime-agent/v0.10.7/variants/default/.tap/2026-12-01/trace_200645.jsonl
+  log:          /home/runner/work/phistory/phistory/captures/prime-agent/v0.10.7/variants/default/.tap/2026-12-01/trace_200645.log
+  view:         /home/runner/work/phistory/phistory/captures/prime-agent/v0.10.7/variants/default/.tap/2026-12-01/trace_200645.html
+  prompt:       /home/runner/work/phistory/phistory/captures/prime-agent/v0.10.7/variants/default/prompt.md
+
+stderr:
+[claude-tap] warning: 

@@ -1,0 +1,52 @@
+{
+  "agent_id": "minimax-code",
+  "agent": "MiniMax Code",
+  "package": "MiniMax Code desktop app",
+  "version": "3.1.21",
+  "variant": {
+    "id": "default",
+    "label": "Default",
+    "dimensions": {}
+  },
+  "requested": {},
+  "observed": {
+    "model": "minimax-code-capture",
+    "tool_count": 22
+  },
+  "published_at": "2026-12-01T14:21:44.776Z",
+  "tarball_url": "https://file.cdn.minimax.io/public/minimax-agent-prod/release/MiniMax%20Code-3.1.21-arm64-mac.zip",
+  "binary_version": "MiniMax Code 3.1.21",
+  "captured_at": "2026-12-01T19:56:21.463079+00:00",
+  "capture_host": {
+    "platform": "Linux",
+    "architecture": "x86_64",
+    "runner": "github-actions",
+    "workflow": "Capture prompts",
+    "run_id": "46730545139",
+    "run_attempt": "1",
+    "job": "capture",
+    "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/46730545139"
+  },
+  "tap_client": "minimax-code",
+  "target": "claude-tap capture-only",
+  "client_exit_code": 0,
+  "client_log": "client.log",
+  "duration_seconds": 13.486,
+  "command": [
+    "python",
+    "-m",
+    "claude_tap",
+    "run",
+    "minimax-code",
+    "--export-prompt",
+    "prompt.md",
+    "--no-live",
+    "--no-open",
+    "--no-update-check",
+    "--output-dir",
+    ".tap",
+    "--mode",
+    "reverse",
+    "--"
+  ]
+}
