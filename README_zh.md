@@ -10,7 +10,7 @@ Phistory 追踪 Claude Code、Codex、Qwen Code、Qoder CLI、DeepSeek Harness�
 
 [Harness 源码归档](sources.html)保存 95 项调研中新增项目的提示词模板、装配代码与工具声明，保留完整原文件和来源，单独展示，不与真实请求捕获混用。
 
-> 每天自动检查新版本，归档最近更新于 **2026-12-01 20:24 UTC**。
+> 每天自动检查新版本，归档最近更新于 **2026-12-02 04:37 UTC**。
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -92,18 +92,18 @@ uv run phistory render-site
 
 ## 抓取状态
 
-最近抓取更新：2026-12-01 20:24 UTC
+最近抓取更新：2026-12-02 04:37 UTC
 
 | Agent | 最新版本 | 版本数 | 快照数 | 最近抓取 |
 | --- | --- | ---: | ---: | --- |
-| Claude Code | [2.1.333 - 2026-11-30](captures/claude-code/2.1.333/variants/default/prompt.md) | 479 | 3962 | 2026-12-01 19:55 UTC |
-| Codex CLI | [0.172.0 - 2026-11-24](captures/codex/0.172.0/variants/default/prompt.md) | 117 | 599 | 2026-11-24 04:29 UTC |
+| Claude Code | [2.1.334 - 2026-12-01](captures/claude-code/2.1.334/variants/default/prompt.md) | 480 | 3978 | 2026-12-02 04:36 UTC |
+| Codex CLI | [0.173.0 - 2026-12-02](captures/codex/0.173.0/variants/default/prompt.md) | 118 | 612 | 2026-12-02 04:37 UTC |
 | DeepSeek Harness | [0.2.2-rc.5 - 2026-11-18](captures/dsh/0.2.2-rc.5/variants/default/prompt.md) | 18 | 99 | 2026-11-19 10:47 UTC |
 | Antigravity CLI | [1.5.21 - 2026-12-01](captures/antigravity/1.5.21/variants/default/prompt.md) | 96 | 96 | 2026-12-01 19:56 UTC |
 | Grok Build | [1.0.97 - 2026-11-30](captures/grok/1.0.97/variants/default/prompt.md) | 150 | 150 | 2026-12-01 19:56 UTC |
 | MiniMax Code | [3.1.21 - 2026-12-01](captures/minimax-code/3.1.21/variants/default/prompt.md) | 58 | 58 | 2026-12-01 19:56 UTC |
 | Kimi Code | [2.8.1 - 2026-11-26](captures/kimi-code/2.8.1/variants/default/prompt.md) | 99 | 99 | 2026-11-27 11:20 UTC |
-| Qwen Code | [0.29.1 - 2026-11-29](captures/qwen-code/0.29.1/variants/default/prompt.md) | 162 | 162 | 2026-11-30 03:02 UTC |
+| Qwen Code | [0.29.2 - 2026-12-02](captures/qwen-code/0.29.2/variants/default/prompt.md) | 163 | 163 | 2026-12-02 04:37 UTC |
 | Qoder CLI | [1.1.103 - 2026-12-01](captures/qoder/1.1.103/variants/default/prompt.md) | 213 | 213 | 2026-12-01 20:24 UTC |
 | MiMo Code | [0.1.17 - 2026-11-13](captures/mimo/0.1.17/variants/default/prompt.md) | 17 | 17 | 2026-11-13 09:55 UTC |
 | OpenClaw | [2026.11.13 - 2026-12-01](captures/openclaw/2026.11.13/variants/default/prompt.md) | 103 | 103 | 2026-12-01 19:57 UTC |

@@ -1,25 +1,25 @@
 {
   "description": "Phistory automatically archives versioned system prompt snapshots from agent CLIs like Claude Code, Codex, Qwen Code, Qoder CLI, DeepSeek Harness, Antigravity, Grok Build, MiniMax Code, Kimi Code, MiMo Code, OpenClaw, Hermes, Kimi CLI, opencode, Pi, and Oh My Pi.",
   "site": "https://phistory.cc/",
-  "updated_at": "2026-12-01T20:24:47.053921Z",
+  "updated_at": "2026-12-02T04:37:49.250559Z",
   "agents": [
     {
       "agent_id": "claude-code",
       "agent": "Claude Code",
-      "latest_version": "2.1.333",
-      "latest_published_at": "2026-11-30T19:04:51.467Z",
-      "latest_captured_at": "2026-12-01T19:55:40.145836+00:00",
-      "versions": 479,
-      "snapshots": 3962
+      "latest_version": "2.1.334",
+      "latest_published_at": "2026-12-01T18:55:49.579Z",
+      "latest_captured_at": "2026-12-02T04:36:53.526437+00:00",
+      "versions": 480,
+      "snapshots": 3978
     },
     {
       "agent_id": "codex",
       "agent": "Codex CLI",
-      "latest_version": "0.172.0",
-      "latest_published_at": "2026-11-24T00:09:39.503Z",
-      "latest_captured_at": "2026-11-24T04:29:27.734287+00:00",
-      "versions": 117,
-      "snapshots": 599
+      "latest_version": "0.173.0",
+      "latest_published_at": "2026-12-02T02:23:00.683Z",
+      "latest_captured_at": "2026-12-02T04:37:16.265450+00:00",
+      "versions": 118,
+      "snapshots": 612
     },
     {
       "agent_id": "dsh",
@@ -69,11 +69,11 @@
     {
       "agent_id": "qwen-code",
       "agent": "Qwen Code",
-      "latest_version": "0.29.1",
-      "latest_published_at": "2026-11-29T18:07:27.703Z",
-      "latest_captured_at": "2026-11-30T03:02:00.875688+00:00",
-      "versions": 162,
-      "snapshots": 162
+      "latest_version": "0.29.2",
+      "latest_published_at": "2026-12-02T00:19:03.663Z",
+      "latest_captured_at": "2026-12-02T04:37:49.250559+00:00",
+      "versions": 163,
+      "snapshots": 163
     },
     {
       "agent_id": "qoder",
@@ -824,6 +824,341 @@
     }
   ],
   "captures": [
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.334",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "model": "claude-opus-5-5",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-01T18:55:49.579Z",
+      "captured_at": "2026-12-02T04:36:53.526437+00:00",
+      "prompt": "captures/claude-code/2.1.334/variants/default/prompt.md",
+      "trace": "captures/claude-code/2.1.334/variants/default/trace.jsonl",
+      "meta": "captures/claude-code/2.1.334/variants/default/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.334",
+      "variant_id": "official-sonnet-5-5",
+      "variant_label": "Official API · Sonnet 5.5",
+      "variant_dimensions": {
+        "api": "official",
+        "model": "claude-sonnet-5-5"
+      },
+      "observed": {
+        "model": "claude-sonnet-5-5",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-01T18:55:49.579Z",
+      "captured_at": "2026-12-02T04:37:04.490691+00:00",
+      "prompt": "captures/claude-code/2.1.334/variants/official-sonnet-5-5/prompt.md",
+      "trace": "captures/claude-code/2.1.334/variants/official-sonnet-5-5/trace.jsonl",
+      "meta": "captures/claude-code/2.1.334/variants/official-sonnet-5-5/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.334",
+      "variant_id": "official-opus-5-5",
+      "variant_label": "Official API · Opus 5.5",
+      "variant_dimensions": {
+        "api": "official",
+        "model": "claude-opus-5-5[1m]"
+      },
+      "observed": {
+        "model": "claude-opus-5-5",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-01T18:55:49.579Z",
+      "captured_at": "2026-12-02T04:37:00.038465+00:00",
+      "prompt": "captures/claude-code/2.1.334/variants/official-opus-5-5/prompt.md",
+      "trace": "captures/claude-code/2.1.334/variants/official-opus-5-5/trace.jsonl",
+      "meta": "captures/claude-code/2.1.334/variants/official-opus-5-5/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.334",
+      "variant_id": "official-opus-4-8",
+      "variant_label": "Official API · Opus 4.8",
+      "variant_dimensions": {
+        "api": "official",
+        "model": "claude-opus-4-8[1m]"
+      },
+      "observed": {
+        "model": "claude-opus-4-8",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-01T18:55:49.579Z",
+      "captured_at": "2026-12-02T04:37:01.993808+00:00",
+      "prompt": "captures/claude-code/2.1.334/variants/official-opus-4-8/prompt.md",
+      "trace": "captures/claude-code/2.1.334/variants/official-opus-4-8/trace.jsonl",
+      "meta": "captures/claude-code/2.1.334/variants/official-opus-4-8/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.334",
+      "variant_id": "official-opus-4-7",
+      "variant_label": "Official API · Opus 4.7",
+      "variant_dimensions": {
+        "api": "official",
+        "model": "claude-opus-4-7[1m]"
+      },
+      "observed": {
+        "model": "claude-opus-4-7",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-01T18:55:49.579Z",
+      "captured_at": "2026-12-02T04:37:03.430556+00:00",
+      "prompt": "captures/claude-code/2.1.334/variants/official-opus-4-7/prompt.md",
+      "trace": "captures/claude-code/2.1.334/variants/official-opus-4-7/trace.jsonl",
+      "meta": "captures/claude-code/2.1.334/variants/official-opus-4-7/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.334",
+      "variant_id": "official-opus",
+      "variant_label": "Official API · Opus 5",
+      "variant_dimensions": {
+        "api": "official",
+        "model": "claude-opus-5[1m]"
+      },
+      "observed": {
+        "model": "claude-opus-5",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-01T18:55:49.579Z",
+      "captured_at": "2026-12-02T04:37:01.043126+00:00",
+      "prompt": "captures/claude-code/2.1.334/variants/official-opus/prompt.md",
+      "trace": "captures/claude-code/2.1.334/variants/official-opus/trace.jsonl",
+      "meta": "captures/claude-code/2.1.334/variants/official-opus/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.334",
+      "variant_id": "official-mythos-5-2",
+      "variant_label": "Official API · Mythos 5.2 (verification required)",
+      "variant_dimensions": {
+        "api": "official",
+        "model": "claude-mythos-5-2",
+        "availability": "verification-required"
+      },
+      "observed": {
+        "model": "claude-mythos-5-2",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-01T18:55:49.579Z",
+      "captured_at": "2026-12-02T04:37:08.542684+00:00",
+      "prompt": "captures/claude-code/2.1.334/variants/official-mythos-5-2/prompt.md",
+      "trace": "captures/claude-code/2.1.334/variants/official-mythos-5-2/trace.jsonl",
+      "meta": "captures/claude-code/2.1.334/variants/official-mythos-5-2/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.334",
+      "variant_id": "official-mythos-5-1",
+      "variant_label": "Official API · Mythos 5.1 (verification required)",
+      "variant_dimensions": {
+        "api": "official",
+        "model": "claude-mythos-5-1",
+        "availability": "verification-required"
+      },
+      "observed": {
+        "model": "claude-mythos-5-1",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-01T18:55:49.579Z",
+      "captured_at": "2026-12-02T04:37:09.564858+00:00",
+      "prompt": "captures/claude-code/2.1.334/variants/official-mythos-5-1/prompt.md",
+      "trace": "captures/claude-code/2.1.334/variants/official-mythos-5-1/trace.jsonl",
+      "meta": "captures/claude-code/2.1.334/variants/official-mythos-5-1/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.334",
+      "variant_id": "official-mythos",
+      "variant_label": "Official API · Mythos 5 (verification required)",
+      "variant_dimensions": {
+        "api": "official",
+        "model": "claude-mythos-5",
+        "availability": "verification-required"
+      },
+      "observed": {
+        "model": "claude-mythos-5",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-01T18:55:49.579Z",
+      "captured_at": "2026-12-02T04:37:10.504027+00:00",
+      "prompt": "captures/claude-code/2.1.334/variants/official-mythos/prompt.md",
+      "trace": "captures/claude-code/2.1.334/variants/official-mythos/trace.jsonl",
+      "meta": "captures/claude-code/2.1.334/variants/official-mythos/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.334",
+      "variant_id": "official-haiku-5-5",
+      "variant_label": "Official API · Haiku 5.5",
+      "variant_dimensions": {
+        "api": "official",
+        "model": "claude-haiku-5-5"
+      },
+      "observed": {
+        "model": "claude-haiku-5-5",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-01T18:55:49.579Z",
+      "captured_at": "2026-12-02T04:37:06.561959+00:00",
+      "prompt": "captures/claude-code/2.1.334/variants/official-haiku-5-5/prompt.md",
+      "trace": "captures/claude-code/2.1.334/variants/official-haiku-5-5/trace.jsonl",
+      "meta": "captures/claude-code/2.1.334/variants/official-haiku-5-5/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.334",
+      "variant_id": "official-haiku",
+      "variant_label": "Official API · Haiku 4.5",
+      "variant_dimensions": {
+        "api": "official",
+        "model": "claude-haiku-4-5"
+      },
+      "observed": {
+        "model": "claude-haiku-4-5",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-01T18:55:49.579Z",
+      "captured_at": "2026-12-02T04:37:07.556449+00:00",
+      "prompt": "captures/claude-code/2.1.334/variants/official-haiku/prompt.md",
+      "trace": "captures/claude-code/2.1.334/variants/official-haiku/trace.jsonl",
+      "meta": "captures/claude-code/2.1.334/variants/official-haiku/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.334",
+      "variant_id": "official-fable-5-2",
+      "variant_label": "Official API · Fable 5.2",
+      "variant_dimensions": {
+        "api": "official",
+        "model": "claude-fable-5-2"
+      },
+      "observed": {
+        "model": "claude-fable-5-2",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-01T18:55:49.579Z",
+      "captured_at": "2026-12-02T04:36:56.980109+00:00",
+      "prompt": "captures/claude-code/2.1.334/variants/official-fable-5-2/prompt.md",
+      "trace": "captures/claude-code/2.1.334/variants/official-fable-5-2/trace.jsonl",
+      "meta": "captures/claude-code/2.1.334/variants/official-fable-5-2/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.334",
+      "variant_id": "official-fable-5-1",
+      "variant_label": "Official API · Fable 5.1",
+      "variant_dimensions": {
+        "api": "official",
+        "model": "claude-fable-5-1"
+      },
+      "observed": {
+        "model": "claude-fable-5-1",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-01T18:55:49.579Z",
+      "captured_at": "2026-12-02T04:36:57.971209+00:00",
+      "prompt": "captures/claude-code/2.1.334/variants/official-fable-5-1/prompt.md",
+      "trace": "captures/claude-code/2.1.334/variants/official-fable-5-1/trace.jsonl",
+      "meta": "captures/claude-code/2.1.334/variants/official-fable-5-1/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.334",
+      "variant_id": "official-fable",
+      "variant_label": "Official API · Fable 5",
+      "variant_dimensions": {
+        "api": "official",
+        "model": "claude-fable-5"
+      },
+      "observed": {
+        "model": "claude-fable-5",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-01T18:55:49.579Z",
+      "captured_at": "2026-12-02T04:36:59.025949+00:00",
+      "prompt": "captures/claude-code/2.1.334/variants/official-fable/prompt.md",
+      "trace": "captures/claude-code/2.1.334/variants/official-fable/trace.jsonl",
+      "meta": "captures/claude-code/2.1.334/variants/official-fable/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.334",
+      "variant_id": "official",
+      "variant_label": "Official API · Sonnet 5",
+      "variant_dimensions": {
+        "api": "official",
+        "model": "claude-sonnet-5"
+      },
+      "observed": {
+        "model": "claude-sonnet-5",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-01T18:55:49.579Z",
+      "captured_at": "2026-12-02T04:37:05.567866+00:00",
+      "prompt": "captures/claude-code/2.1.334/variants/official/prompt.md",
+      "trace": "captures/claude-code/2.1.334/variants/official/trace.jsonl",
+      "meta": "captures/claude-code/2.1.334/variants/official/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.334",
+      "variant_id": "non-official",
+      "variant_label": "Non-official API",
+      "variant_dimensions": {
+        "api": "non-official"
+      },
+      "observed": {
+        "model": "claude-opus-5-5",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-01T18:55:49.579Z",
+      "captured_at": "2026-12-02T04:36:55.836227+00:00",
+      "prompt": "captures/claude-code/2.1.334/variants/non-official/prompt.md",
+      "trace": "captures/claude-code/2.1.334/variants/non-official/trace.jsonl",
+      "meta": "captures/claude-code/2.1.334/variants/non-official/meta.json"
+    },
     {
       "agent_id": "claude-code",
       "agent": "Claude Code",
@@ -83374,6 +83709,265 @@
     {
       "agent_id": "codex",
       "agent": "Codex CLI",
+      "version": "0.173.0",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "model": "gpt-6.2-sol",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-02T02:23:00.683Z",
+      "captured_at": "2026-12-02T04:37:16.265450+00:00",
+      "prompt": "captures/codex/0.173.0/variants/default/prompt.md",
+      "trace": "captures/codex/0.173.0/variants/default/trace.jsonl",
+      "meta": "captures/codex/0.173.0/variants/default/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.173.0",
+      "variant_id": "non-official",
+      "variant_label": "Non-official · Qwen3 Coder Plus",
+      "variant_dimensions": {
+        "model": "qwen3-coder-plus",
+        "model_family": "non-official"
+      },
+      "observed": {
+        "model": "qwen3-coder-plus",
+        "tool_count": 17
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-02T02:23:00.683Z",
+      "captured_at": "2026-12-02T04:37:18.046421+00:00",
+      "prompt": "captures/codex/0.173.0/variants/non-official/prompt.md",
+      "trace": "captures/codex/0.173.0/variants/non-official/trace.jsonl",
+      "meta": "captures/codex/0.173.0/variants/non-official/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.173.0",
+      "variant_id": "gpt-6.2-sol",
+      "variant_label": "GPT-6.2 Sol",
+      "variant_dimensions": {
+        "model": "gpt-6.2-sol"
+      },
+      "observed": {
+        "model": "gpt-6.2-sol",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-02T02:23:00.683Z",
+      "captured_at": "2026-12-02T04:37:21.874023+00:00",
+      "prompt": "captures/codex/0.173.0/variants/gpt-6.2-sol/prompt.md",
+      "trace": "captures/codex/0.173.0/variants/gpt-6.2-sol/trace.jsonl",
+      "meta": "captures/codex/0.173.0/variants/gpt-6.2-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.173.0",
+      "variant_id": "gpt-6.2-astra",
+      "variant_label": "GPT-6.2 Astra",
+      "variant_dimensions": {
+        "model": "gpt-6.2-astra"
+      },
+      "observed": {
+        "model": "gpt-6.2-astra",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-02T02:23:00.683Z",
+      "captured_at": "2026-12-02T04:37:19.925820+00:00",
+      "prompt": "captures/codex/0.173.0/variants/gpt-6.2-astra/prompt.md",
+      "trace": "captures/codex/0.173.0/variants/gpt-6.2-astra/trace.jsonl",
+      "meta": "captures/codex/0.173.0/variants/gpt-6.2-astra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.173.0",
+      "variant_id": "gpt-6.1-terra",
+      "variant_label": "GPT-6.1 Terra",
+      "variant_dimensions": {
+        "model": "gpt-6.1-terra"
+      },
+      "observed": {
+        "model": "gpt-6.1-terra",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-02T02:23:00.683Z",
+      "captured_at": "2026-12-02T04:37:26.365004+00:00",
+      "prompt": "captures/codex/0.173.0/variants/gpt-6.1-terra/prompt.md",
+      "trace": "captures/codex/0.173.0/variants/gpt-6.1-terra/trace.jsonl",
+      "meta": "captures/codex/0.173.0/variants/gpt-6.1-terra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.173.0",
+      "variant_id": "gpt-6.1-sol",
+      "variant_label": "GPT-6.1 Sol",
+      "variant_dimensions": {
+        "model": "gpt-6.1-sol"
+      },
+      "observed": {
+        "model": "gpt-6.1-sol",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-02T02:23:00.683Z",
+      "captured_at": "2026-12-02T04:37:23.882623+00:00",
+      "prompt": "captures/codex/0.173.0/variants/gpt-6.1-sol/prompt.md",
+      "trace": "captures/codex/0.173.0/variants/gpt-6.1-sol/trace.jsonl",
+      "meta": "captures/codex/0.173.0/variants/gpt-6.1-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.173.0",
+      "variant_id": "gpt-6-sol",
+      "variant_label": "GPT-6 Sol",
+      "variant_dimensions": {
+        "model": "gpt-6-sol"
+      },
+      "observed": {
+        "model": "gpt-6-sol",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-02T02:23:00.683Z",
+      "captured_at": "2026-12-02T04:37:30.267946+00:00",
+      "prompt": "captures/codex/0.173.0/variants/gpt-6-sol/prompt.md",
+      "trace": "captures/codex/0.173.0/variants/gpt-6-sol/trace.jsonl",
+      "meta": "captures/codex/0.173.0/variants/gpt-6-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.173.0",
+      "variant_id": "gpt-6-luna",
+      "variant_label": "GPT-6 Luna",
+      "variant_dimensions": {
+        "model": "gpt-6-luna"
+      },
+      "observed": {
+        "model": "gpt-6-luna",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-02T02:23:00.683Z",
+      "captured_at": "2026-12-02T04:37:32.180889+00:00",
+      "prompt": "captures/codex/0.173.0/variants/gpt-6-luna/prompt.md",
+      "trace": "captures/codex/0.173.0/variants/gpt-6-luna/trace.jsonl",
+      "meta": "captures/codex/0.173.0/variants/gpt-6-luna/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.173.0",
+      "variant_id": "gpt-6-astra",
+      "variant_label": "GPT-6 Astra",
+      "variant_dimensions": {
+        "model": "gpt-6-astra"
+      },
+      "observed": {
+        "model": "gpt-6-astra",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-02T02:23:00.683Z",
+      "captured_at": "2026-12-02T04:37:28.352464+00:00",
+      "prompt": "captures/codex/0.173.0/variants/gpt-6-astra/prompt.md",
+      "trace": "captures/codex/0.173.0/variants/gpt-6-astra/trace.jsonl",
+      "meta": "captures/codex/0.173.0/variants/gpt-6-astra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.173.0",
+      "variant_id": "gpt-5.6-terra",
+      "variant_label": "GPT-5.6 Terra",
+      "variant_dimensions": {
+        "model": "gpt-5.6-terra"
+      },
+      "observed": {
+        "model": "gpt-5.6-terra",
+        "tool_count": 9
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-02T02:23:00.683Z",
+      "captured_at": "2026-12-02T04:37:36.002876+00:00",
+      "prompt": "captures/codex/0.173.0/variants/gpt-5.6-terra/prompt.md",
+      "trace": "captures/codex/0.173.0/variants/gpt-5.6-terra/trace.jsonl",
+      "meta": "captures/codex/0.173.0/variants/gpt-5.6-terra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.173.0",
+      "variant_id": "gpt-5.6-sol",
+      "variant_label": "GPT-5.6 Sol",
+      "variant_dimensions": {
+        "model": "gpt-5.6-sol"
+      },
+      "observed": {
+        "model": "gpt-5.6-sol",
+        "tool_count": 9
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-02T02:23:00.683Z",
+      "captured_at": "2026-12-02T04:37:34.085023+00:00",
+      "prompt": "captures/codex/0.173.0/variants/gpt-5.6-sol/prompt.md",
+      "trace": "captures/codex/0.173.0/variants/gpt-5.6-sol/trace.jsonl",
+      "meta": "captures/codex/0.173.0/variants/gpt-5.6-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.173.0",
+      "variant_id": "gpt-5.6-luna",
+      "variant_label": "GPT-5.6 Luna",
+      "variant_dimensions": {
+        "model": "gpt-5.6-luna"
+      },
+      "observed": {
+        "model": "gpt-5.6-luna",
+        "tool_count": 3
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-02T02:23:00.683Z",
+      "captured_at": "2026-12-02T04:37:37.985455+00:00",
+      "prompt": "captures/codex/0.173.0/variants/gpt-5.6-luna/prompt.md",
+      "trace": "captures/codex/0.173.0/variants/gpt-5.6-luna/trace.jsonl",
+      "meta": "captures/codex/0.173.0/variants/gpt-5.6-luna/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.173.0",
+      "variant_id": "gpt-5.5",
+      "variant_label": "GPT-5.5",
+      "variant_dimensions": {
+        "model": "gpt-5.5"
+      },
+      "observed": {
+        "model": "gpt-5.5",
+        "tool_count": 14
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-02T02:23:00.683Z",
+      "captured_at": "2026-12-02T04:37:39.869298+00:00",
+      "prompt": "captures/codex/0.173.0/variants/gpt-5.5/prompt.md",
+      "trace": "captures/codex/0.173.0/variants/gpt-5.5/trace.jsonl",
+      "meta": "captures/codex/0.173.0/variants/gpt-5.5/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
       "version": "0.172.0",
       "variant_id": "default",
       "variant_label": "Default",
@@ -104412,6 +105006,24 @@
       "prompt": "captures/kimi-code/0.1.1/variants/default/prompt.md",
       "trace": "captures/kimi-code/0.1.1/variants/default/trace.jsonl",
       "meta": "captures/kimi-code/0.1.1/variants/default/meta.json"
+    },
+    {
+      "agent_id": "qwen-code",
+      "agent": "Qwen Code",
+      "version": "0.29.2",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "model": "qwen3.8-max",
+        "tool_count": 10
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-02T00:19:03.663Z",
+      "captured_at": "2026-12-02T04:37:49.250559+00:00",
+      "prompt": "captures/qwen-code/0.29.2/variants/default/prompt.md",
+      "trace": "captures/qwen-code/0.29.2/variants/default/trace.jsonl",
+      "meta": "captures/qwen-code/0.29.2/variants/default/meta.json"
     },
     {
       "agent_id": "qwen-code",
