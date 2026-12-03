@@ -1,0 +1,71 @@
+stdout:
+[claude-tap] 'openevolve-run' is not a built-in client; running in generic forward-proxy mode with native HTTP protocol detection
+[claude-tap] openevolve-run target: https://api.anthropic.com  (default)  protocols: anthropic,openai,gemini,ollama,passthrough
+[claude-tap] capture-only: exporting prompt without calling upstream
+[claude-tap] v0.2.0 forward proxy on http://127.0.0.1:34513
+[claude-tap] CA cert: /tmp/phistory-home-cxgguff_/.local/share/claude-tap/ca.pem
+[claude-tap] trace: /home/runner/work/phistory/phistory/captures/openevolve/bb0a035c80c420e37d90df49610a1dd6939f8c0d/variants/function-minimization/.tap/2026-12-03/trace_012745.jsonl
+
+[claude-tap] launching openevolve-run: openevolve-run /home/runner/work/phistory/phistory/.phistory-cache/installs/openevolve/bb0a035c80c420e37d90df49610a1dd6939f8c0d/source/openevolve-bb0a035c80c420e37d90df49610a1dd6939f8c0d/examples/function_minimization/initial_program.py /home/runner/work/phistory/phistory/.phistory-cache/installs/openevolve/bb0a035c80c420e37d90df49610a1dd6939f8c0d/source/openevolve-bb0a035c80c420e37d90df49610a1dd6939f8c0d/examples/function_minimization/evaluator.py --config /home/runner/work/phistory/phistory/.phistory-cache/installs/openevolve/bb0a035c80c420e37d90df49610a1dd6939f8c0d/source/openevolve-bb0a035c80c420e37d90df49610a1dd6939f8c0d/examples/function_minimization/config.yaml --iterations 1 --output /tmp/phistory-home-cxgguff_/evolution
+[claude-tap] HTTPS_PROXY=http://127.0.0.1:34513
+[claude-tap] NODE_EXTRA_CA_CERTS=/tmp/phistory-home-cxgguff_/.local/share/claude-tap/ca.pem
+
+Evolution failed: 0/1 iterations produced a candidate program. Last error: No valid diffs found in response
+
+[claude-tap] openevolve-run exited with code 1
+exported prompt snapshot to /home/runner/work/phistory/phistory/captures/openevolve/bb0a035c80c420e37d90df49610a1dd6939f8c0d/variants/function-minimization/prompt.md
+
+[claude-tap] summary:
+  api_calls:    1
+  trace:        /home/runner/work/phistory/phistory/captures/openevolve/bb0a035c80c420e37d90df49610a1dd6939f8c0d/variants/function-minimization/.tap/2026-12-03/trace_012745.jsonl
+  log:          /home/runner/work/phistory/phistory/captures/openevolve/bb0a035c80c420e37d90df49610a1dd6939f8c0d/variants/function-minimization/.tap/2026-12-03/trace_012745.log
+  view:         /home/runner/work/phistory/phistory/captures/openevolve/bb0a035c80c420e37d90df49610a1dd6939f8c0d/variants/function-minimization/.tap/2026-12-03/trace_012745.html
+  prompt:       /home/runner/work/phistory/phistory/captures/openevolve/bb0a035c80c420e37d90df49610a1dd6939f8c0d/variants/function-minimization/prompt.md
+
+stderr:
+[claude-tap] warning: 
+2026-12-03 01:27:45,607 - INFO - Logging to /tmp/phistory-home-cxgguff_/evolution/logs/openevolve_20261203_012745.log
+2026-12-03 01:27:45,618 - INFO - Set random seed to 42 for reproducibility
+2026-12-03 01:27:45,676 - INFO - Initialized OpenAI LLM with model: gemini-2.5-flash-lite
+2026-12-03 01:27:45,677 - INFO - Initialized OpenAI LLM with model: gemini-2.5-flash
+2026-12-03 01:27:45,677 - INFO - Initialized LLM ensemble with models: gemini-2.5-flash-lite (weight: 0.80), gemini-2.5-flash (weight: 0.20)
+2026-12-03 01:27:45,678 - INFO - Initialized LLM ensemble with models: gemini-2.5-flash-lite (weight: 0.80), gemini-2.5-flash (weight: 0.20)
+2026-12-03 01:27:45,680 - INFO - Initialized prompt sampler
+2026-12-03 01:27:45,680 - INFO - Set custom templates: system=evaluator_system_message, user=None
+2026-12-03 01:27:45,680 - INFO - Initialized program database with 0 programs
+2026-12-03 01:27:45,683 - INFO - Successfully loaded evaluation function from /home/runner/work/phistory/phistory/.phistory-cache/installs/openevolve/bb0a035c80c420e37d90df49610a1dd6939f8c0d/source/openevolve-bb0a035c80c420e37d90df49610a1dd6939f8c0d/examples/function_minimization/evaluator.py
+2026-12-03 01:27:45,683 - INFO - Initialized evaluator with /home/runner/work/phistory/phistory/.phistory-cache/installs/openevolve/bb0a035c80c420e37d90df49610a1dd6939f8c0d/source/openevolve-bb0a035c80c420e37d90df49610a1dd6939f8c0d/examples/function_minimization/evaluator.py
+2026-12-03 01:27:45,683 - INFO - Initialized OpenEvolve with /home/runner/work/phistory/phistory/.phistory-cache/installs/openevolve/bb0a035c80c420e37d90df49610a1dd6939f8c0d/source/openevolve-bb0a035c80c420e37d90df49610a1dd6939f8c0d/examples/function_minimization/initial_program.py
+2026-12-03 01:27:45,683 - INFO - Adding initial program to database
+2026-12-03 01:27:45,688 - INFO - Evaluated program 223c2c8d-3001-4ea2-b8fb-3e4139d6f4cf in 0.01s: runs_successfully=1.0000, value_score=0.9418, distance_score=0.7566, combined_score=1.2148
+2026-12-03 01:27:45,688 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 5, 'diversity': 0}
+2026-12-03 01:27:45,689 - INFO - Stored artifacts for initial program
+2026-12-03 01:27:45,689 - INFO - Initialized process parallel controller with 3 workers
+2026-12-03 01:27:45,689 - INFO - Set max None tasks per child
+2026-12-03 01:27:45,690 - INFO - Started process pool with 3 processes
+2026-12-03 01:27:45,690 - INFO - Using island-based evolution with 3 islands
+2026-12-03 01:27:45,690 - INFO - Island Status:
+2026-12-03 01:27:45,690 - INFO -  * Island 0: 1 programs, best=1.2148, avg=1.2148, diversity=0.00, gen=0 (best: 223c2c8d-3001-4ea2-b8fb-3e4139d6f4cf)
+2026-12-03 01:27:45,690 - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-12-03 01:27:45,690 - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-12-03 01:27:45,690 - INFO - Starting process-based evolution from iteration 1 for 1 iterations (total: 2)
+2026-12-03 01:27:45,697 - INFO - Early stopping disabled
+2026-12-03 01:27:45,701 - INFO - Initialized LLM ensemble with models: gemini-2.5-flash-lite (weight: 0.80), gemini-2.5-flash (weight: 0.20)
+2026-12-03 01:27:45,704 - INFO - Initialized LLM ensemble with models: gemini-2.5-flash-lite (weight: 0.80), gemini-2.5-flash (weight: 0.20)
+2026-12-03 01:27:45,704 - INFO - Set custom templates: system=evaluator_system_message, user=None
+2026-12-03 01:27:45,705 - INFO - Successfully loaded evaluation function from /home/runner/work/phistory/phistory/.phistory-cache/installs/openevolve/bb0a035c80c420e37d90df49610a1dd6939f8c0d/source/openevolve-bb0a035c80c420e37d90df49610a1dd6939f8c0d/examples/function_minimization/evaluator.py
+2026-12-03 01:27:45,705 - INFO - Initialized evaluator with /home/runner/work/phistory/phistory/.phistory-cache/installs/openevolve/bb0a035c80c420e37d90df49610a1dd6939f8c0d/source/openevolve-bb0a035c80c420e37d90df49610a1dd6939f8c0d/examples/function_minimization/evaluator.py
+2026-12-03 01:27:45,707 - INFO - Sampled model: gemini-2.5-flash-lite
+2026-12-03 01:27:45,707 - WARNING - Skipping seed parameter as Google AI Studio endpoint doesn't support it. Reproducibility may be limited.
+2026-12-03 01:27:45,813 - INFO - LLM Token Usage (gemini-2.5-flash-lite): prompt_tokens=0, completion_tokens=0, total_tokens=0
+2026-12-03 01:27:45,820 - WARNING - Iteration 1 error [diff]: No valid diffs found in response | tokens: 0 (prompt: 0, completion: 0)
+2026-12-03 01:27:45,820 - INFO - ✅ Evolution completed - Maximum iterations reached
+2026-12-03 01:27:45,820 - ERROR - ❌ None of the 1 iterations produced a candidate program. Last error: No valid diffs found in response
+2026-12-03 01:27:45,820 - INFO - 📊 Total LLM Token Usage (1 calls): total_tokens=0 (prompt_tokens=0, completion_tokens=0)
+2026-12-03 01:27:45,821 - INFO - Received signal 15, initiating graceful shutdown...
+2026-12-03 01:27:45,821 - INFO - Graceful shutdown requested...
+2026-12-03 01:27:45,821 - INFO - Received signal 15, initiating graceful shutdown...
+2026-12-03 01:27:45,821 - INFO - Graceful shutdown requested...
+2026-12-03 01:27:45,822 - INFO - Received signal 15, initiating graceful shutdown...
+2026-12-03 01:27:45,822 - INFO - Graceful shutdown requested...
+2026-12-03 01:27:45,827 - INFO - Stopped process pool

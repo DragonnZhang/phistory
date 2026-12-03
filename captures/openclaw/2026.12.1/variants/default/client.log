@@ -1,0 +1,807 @@
+stdout:
+[claude-tap] OpenClaw target: http://127.0.0.1:9/v1  (from OpenClaw config)  protocols: anthropic,openai,gemini,passthrough
+[claude-tap] capture-only: exporting prompt without calling upstream
+[claude-tap] v0.2.0 listening on http://127.0.0.1:41445
+[claude-tap] trace: /home/runner/work/phistory/phistory/captures/openclaw/2026.12.1/variants/default/.tap/2026-12-03/trace_010218.jsonl
+
+[claude-tap] launching OpenClaw: openclaw agent --local --agent main --message Reply with one short sentence. --json --timeout 20
+[claude-tap] OPENCLAW_CONFIG_PATH=/tmp/tmp_x62arz1.openclaw.json
+{
+  "payloads": [
+    {
+      "text": "captured",
+      "mediaUrl": null
+    }
+  ],
+  "meta": {
+    "durationMs": 1667,
+    "agentMeta": {
+      "sessionId": "90b3c01f-942f-4f3d-9217-4272e9a79ea3",
+      "sessionFile": "agent:main:main",
+      "provider": "phistory",
+      "model": "phistory-dummy",
+      "contextTokens": 128000,
+      "contextTokensSource": "resolved",
+      "agentHarnessId": "openclaw",
+      "credentialSource": {
+        "kind": "direct",
+        "evidence": "provider-config",
+        "authorization": "declared"
+      },
+      "usage": {
+        "usageReport": {
+          "state": "available"
+        },
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0
+      },
+      "contextBudgetStatus": {
+        "schemaVersion": 1,
+        "source": "pre-prompt-estimate",
+        "updatedAt": 1796259747942,
+        "provider": "phistory",
+        "model": "phistory-dummy",
+        "route": "fits",
+        "shouldCompact": false,
+        "estimatedPromptTokens": 17204,
+        "contextTokenBudget": 128000,
+        "promptBudgetBeforeReserve": 108000,
+        "reserveTokens": 20000,
+        "effectiveReserveTokens": 20000,
+        "remainingPromptBudgetTokens": 90796,
+        "overflowTokens": 0,
+        "toolResultReducibleChars": 0,
+        "messageCount": 0,
+        "unwindowedMessageCount": 0,
+        "sessionId": "90b3c01f-942f-4f3d-9217-4272e9a79ea3"
+      },
+      "codeModeEngaged": false,
+      "assistantTurns": 1,
+      "bridgeCalls": {
+        "search": 0,
+        "describe": 0,
+        "call": 0
+      },
+      "terminalReceipt": {
+        "runId": "3af97187-3d79-452d-b20f-5f1d12951c02",
+        "sessionId": "90b3c01f-942f-4f3d-9217-4272e9a79ea3",
+        "turnId": "3af97187-3d79-452d-b20f-5f1d12951c02",
+        "requested": {
+          "provider": "phistory",
+          "model": "phistory-dummy"
+        },
+        "effective": {
+          "provider": "phistory",
+          "model": "phistory-dummy",
+          "responseModel": "phistory-dummy"
+        },
+        "successfulToolNames": [],
+        "rerouted": false,
+        "terminalDisposition": "visible"
+      }
+    },
+    "aborted": false,
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1796259747410,
+      "sessionId": "90b3c01f-942f-4f3d-9217-4272e9a79ea3",
+      "sessionKey": "agent:main:main",
+      "provider": "phistory",
+      "model": "phistory-dummy",
+      "workspaceDir": "/tmp/phistory-home-dycsjqgr/.openclaw/workspace",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 31762,
+        "hash": "cf9b37359e4b4402dd1f10807ea3ceace6a0472d0474792364abec8132893631",
+        "projectContextChars": 581,
+        "nonProjectContextChars": 31181
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/tmp/phistory-home-dycsjqgr/.openclaw/workspace/AGENTS.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/phistory-home-dycsjqgr/.openclaw/workspace"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 80,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/tmp/phistory-home-dycsjqgr/.openclaw/workspace/SOUL.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/phistory-home-dycsjqgr/.openclaw/workspace"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 78,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/tmp/phistory-home-dycsjqgr/.openclaw/workspace/IDENTITY.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/phistory-home-dycsjqgr/.openclaw/workspace"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 82,
+          "truncated": false
+        },
+        {
+          "name": "BOOTSTRAP.md",
+          "path": "/tmp/phistory-home-dycsjqgr/.openclaw/workspace/BOOTSTRAP.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/phistory-home-dycsjqgr/.openclaw/workspace"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 3643,
+        "hash": "b7de6567721c7ab3bb17ecb651829c2fe71ffab118db0bba1f69d97ecf7525bc",
+        "entries": [
+          {
+            "name": "add-model-provider",
+            "blockChars": 129
+          },
+          {
+            "name": "browser-automation",
+            "blockChars": 183
+          },
+          {
+            "name": "canvas",
+            "blockChars": 114
+          },
+          {
+            "name": "clawhub",
+            "blockChars": 173
+          },
+          {
+            "name": "cloud-image-bake",
+            "blockChars": 117
+          },
+          {
+            "name": "configure-channel",
+            "blockChars": 118
+          },
+          {
+            "name": "control-ui",
+            "blockChars": 186
+          },
+          {
+            "name": "create-blobster",
+            "blockChars": 133
+          },
+          {
+            "name": "create-template",
+            "blockChars": 235
+          },
+          {
+            "name": "creative-project",
+            "blockChars": 255
+          },
+          {
+            "name": "diagnose-gateway",
+            "blockChars": 111
+          },
+          {
+            "name": "diagram-maker",
+            "blockChars": 109
+          },
+          {
+            "name": "gh-issues",
+            "blockChars": 136
+          },
+          {
+            "name": "github",
+            "blockChars": 110
+          },
+          {
+            "name": "healthcheck",
+            "blockChars": 123
+          },
+          {
+            "name": "meme-maker",
+            "blockChars": 97
+          },
+          {
+            "name": "node-connect",
+            "blockChars": 179
+          },
+          {
+            "name": "node-inspect-debugger",
+            "blockChars": 112
+          },
+          {
+            "name": "notion",
+            "blockChars": 122
+          },
+          {
+            "name": "openai-whisper-api",
+            "blockChars": 113
+          },
+          {
+            "name": "python-debugpy",
+            "blockChars": 107
+          },
+          {
+            "name": "skill-creator",
+            "blockChars": 127
+          },
+          {
+            "name": "spike",
+            "blockChars": 102
+          },
+          {
+            "name": "tmux",
+            "blockChars": 121
+          },
+          {
+            "name": "visualize",
+            "blockChars": 129
+          },
+          {
+            "name": "weather",
+            "blockChars": 138
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 11262,
+        "entries": [
+          {
+            "name": "ls",
+            "summaryChars": 192,
+            "summaryHash": "90bdd7a772f66ad236d45f18e28ee873b8c795fe219804f2c19074a867423e20",
+            "schemaChars": 254,
+            "schemaHash": "ebe8d6a85b7011ec7e0d43a759b3b53b1ce96e682f54a64312b10e89260e9af9",
+            "propertiesCount": 3,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "read",
+            "summaryChars": 204,
+            "summaryHash": "9af395636d50f5922d62e70b91f9e16bcc5227d2976cb07f64f61a76d51a875a",
+            "schemaChars": 481,
+            "schemaHash": "b1b9b637dfe1dfade40f50c37cf840a298f1992b534cb9425b7470233a6b0cbb",
+            "propertiesCount": 5,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "edit",
+            "summaryChars": 130,
+            "summaryHash": "4149500b1f6501ec6450e4c048bdb6844764dd4a888a10846726cbbc7256152e",
+            "schemaChars": 501,
+            "schemaHash": "adf3140833ca927b84c66c989d6833fdcbd9de011dd2ffc59f9a2c4d3c25f127",
+            "propertiesCount": 2,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "write",
+            "summaryChars": 49,
+            "summaryHash": "f9ce3d8ac929a51498c03331b97c59bfaa2bb4d25580a5ddf0102e6a8e173aec",
+            "schemaChars": 191,
+            "schemaHash": "b61d2da23febf5fbda55e391526f36d283e9e9fb7f1a1dbadcf5c618a0632287",
+            "propertiesCount": 2,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "apply_patch",
+            "summaryChars": 71,
+            "summaryHash": "5c1173efe93d080a386a23216bc3e58db2e0033eb3ddea697eb2439938b7cae4",
+            "schemaChars": 153,
+            "schemaHash": "05521268363ff4f191472c90d69ef08a503ba9acf1d2febc50b3ee68db32ab65",
+            "propertiesCount": 1,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "exec",
+            "summaryChars": 1508,
+            "summaryHash": "4873fe23d89abef6948e4e45b0122038d572f267ff0805fb14d88c58cd888aff",
+            "schemaChars": 2007,
+            "schemaHash": "8c4711b1f3c321abe5757cd2b3439c833f461e235e99100fb744ed10a229ba80",
+            "propertiesCount": 14,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "process",
+            "summaryChars": 858,
+            "summaryHash": "6e7908736e1134f50f31d87d0700942bb5280a352906d9b62327135c80d63983",
+            "schemaChars": 1164,
+            "schemaHash": "6cf3281369349e15ea532e644c8ec7f94c96fa6a4e3287272c8cfe90b0960516",
+            "propertiesCount": 12,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "message",
+            "summaryChars": 64,
+            "summaryHash": "c76c94110d6313f5f35415528841472d4003682533cb3a07c48a9001bb63baae",
+            "schemaChars": 2672,
+            "schemaHash": "2cb7ed6a5cfb23b1991b0f9f2dd46b14e1cf9160ebf23e86d6f3eadcf4acdde1",
+            "propertiesCount": 31,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "session_project",
+            "summaryChars": 462,
+            "summaryHash": "c038a4e22d5f4a00b401b986bb3034b545b684cfb0a40869ccb11f60ba38c1f8",
+            "schemaChars": 220,
+            "schemaHash": "3f7885a1c18b0328a5010fbb5188259c9f2f56350c854577084fe8f3b4ddd998",
+            "propertiesCount": 3,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "openclaw",
+            "summaryChars": 1352,
+            "summaryHash": "9c5fc21173fc33d6d1fe955bf803586652a4e7734627ece5a933f54b693a0410",
+            "schemaChars": 312,
+            "schemaHash": "133bbea117e2dbc56676670bc17097060061fad91e7db752621b638cf850c73f",
+            "propertiesCount": 3,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "agents_wait",
+            "summaryChars": 202,
+            "summaryHash": "eedf035982c7c4b9b386ed87e932630b03bc6f07fcdf94709b287665c77c168d",
+            "schemaChars": 400,
+            "schemaHash": "2bd3b8d28debbb1012112e731288dc09fddca281521b24bb31684cf4f9936bec",
+            "propertiesCount": 3,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "sessions_yield",
+            "summaryChars": 670,
+            "summaryHash": "7775d4bb7692b88eb863b0a8266815d4c5b95eb4cc37a031d09aec9f3a589fd0",
+            "schemaChars": 682,
+            "schemaHash": "cae7db7a0eacaa3c871725f74919a90b8422bd09a808d96d1dd2aa20ec7f3f88",
+            "propertiesCount": 3,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "subagents",
+            "summaryChars": 159,
+            "summaryHash": "3a6c28bad09ee88cf3a09610ab7c234e5cbcf2b542ff6fe01a361b15baf6f927",
+            "schemaChars": 410,
+            "schemaHash": "ebca1dd5b1f3605ee2de9f2fd2b830195594fe0f04459ac3b014566b92cba590",
+            "propertiesCount": 5,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "tool_search",
+            "summaryChars": 619,
+            "summaryHash": "93425456cfb96e4a260904e96b82136b2b53d37a805cc45c7ed8c39b7db94c40",
+            "schemaChars": 1139,
+            "schemaHash": "0a78304973631f66103ff3f0c767433fdc00fb89d629bd5b12d1ada29940d382",
+            "propertiesCount": 3,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "tool_describe",
+            "summaryChars": 195,
+            "summaryHash": "315941ec801884bbab10e2c383a26d4ae3f0777c5afb566a550305f900669ca7",
+            "schemaChars": 466,
+            "schemaHash": "9462d46519dcafaf21e875401fe5fce3fa5fec8bcd201aaf004017fcb8f0343f",
+            "propertiesCount": 2,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "dispatch_action",
+            "summaryChars": 224,
+            "summaryHash": "c59e06cc8e4a0ff016e69f0a753bb59dd09106ef05e44006bed6a5687eb2c48b",
+            "schemaChars": 210,
+            "schemaHash": "f48bfb0705c11b32ccbdfd456b791ce458604b1f51b1e31f61bc2d7b25ae07b9",
+            "propertiesCount": 2,
+            "source": "openclaw",
+            "sourceName": "core"
+          }
+        ],
+        "deferred": {
+          "entries": [
+            {
+              "name": "browser",
+              "source": "openclaw",
+              "sourceName": "browser",
+              "schemaChars": 4941
+            },
+            {
+              "name": "canvas",
+              "source": "openclaw",
+              "sourceName": "canvas",
+              "schemaChars": 398
+            },
+            {
+              "name": "agents_list",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 33
+            },
+            {
+              "name": "ask_user",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 2666
+            },
+            {
+              "name": "automations",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 12249
+            },
+            {
+              "name": "conversations_list",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 182
+            },
+            {
+              "name": "conversations_send",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 212
+            },
+            {
+              "name": "conversations_turn",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 274
+            },
+            {
+              "name": "create_goal",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 306
+            },
+            {
+              "name": "dashboard",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 2581
+            },
+            {
+              "name": "gateway",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 979
+            },
+            {
+              "name": "get_goal",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 33
+            },
+            {
+              "name": "image_generate",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 2924
+            },
+            {
+              "name": "mobile_ui",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 2042
+            },
+            {
+              "name": "nodes",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 2977
+            },
+            {
+              "name": "pdf",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 472
+            },
+            {
+              "name": "plugins",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 947
+            },
+            {
+              "name": "portal",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 543
+            },
+            {
+              "name": "presence",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 1053
+            },
+            {
+              "name": "progress_card",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 401
+            },
+            {
+              "name": "secrets",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 1211
+            },
+            {
+              "name": "session_status",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 356
+            },
+            {
+              "name": "sessions",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 4987
+            },
+            {
+              "name": "sessions_create",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 819
+            },
+            {
+              "name": "sessions_history",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 927
+            },
+            {
+              "name": "sessions_list",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 1327
+            },
+            {
+              "name": "sessions_search",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 526
+            },
+            {
+              "name": "sessions_send",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 649
+            },
+            {
+              "name": "sessions_spawn",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 7555
+            },
+            {
+              "name": "skills_read",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 138
+            },
+            {
+              "name": "skills_search",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 162
+            },
+            {
+              "name": "terminal",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 419
+            },
+            {
+              "name": "theme",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 4957
+            },
+            {
+              "name": "transcripts",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 1099
+            },
+            {
+              "name": "tts",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 264
+            },
+            {
+              "name": "update_goal",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 207
+            },
+            {
+              "name": "view_image",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 386
+            },
+            {
+              "name": "web_fetch",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 317
+            },
+            {
+              "name": "deep_research",
+              "source": "openclaw",
+              "sourceName": "deep-research",
+              "schemaChars": 1771
+            },
+            {
+              "name": "dir_fetch",
+              "source": "openclaw",
+              "sourceName": "file-transfer",
+              "schemaChars": 639
+            },
+            {
+              "name": "dir_list",
+              "source": "openclaw",
+              "sourceName": "file-transfer",
+              "schemaChars": 724
+            },
+            {
+              "name": "file_fetch",
+              "source": "openclaw",
+              "sourceName": "file-transfer",
+              "schemaChars": 609
+            },
+            {
+              "name": "file_write",
+              "source": "openclaw",
+              "sourceName": "file-transfer",
+              "schemaChars": 1028
+            },
+            {
+              "name": "github_read",
+              "source": "openclaw",
+              "sourceName": "github",
+              "schemaChars": 321
+            },
+            {
+              "name": "github_search",
+              "source": "openclaw",
+              "sourceName": "github",
+              "schemaChars": 587
+            },
+            {
+              "name": "intent",
+              "source": "openclaw",
+              "sourceName": "memory-core",
+              "schemaChars": 641
+            },
+            {
+              "name": "memory_get",
+              "source": "openclaw",
+              "sourceName": "memory-core",
+              "schemaChars": 241
+            },
+            {
+              "name": "memory_search",
+              "source": "openclaw",
+              "sourceName": "memory-core",
+              "schemaChars": 250
+            },
+            {
+              "name": "node_inference",
+              "source": "openclaw",
+              "sourceName": "ollama",
+              "schemaChars": 646
+            },
+            {
+              "name": "skill_workshop",
+              "source": "openclaw",
+              "sourceName": "skill-workshop",
+              "schemaChars": 1062
+            },
+            {
+              "name": "talk_voice",
+              "source": "openclaw",
+              "sourceName": "talk-voice",
+              "schemaChars": 212
+            }
+          ],
+          "schemaChars": 71250
+        }
+      },
+      "currentTurn": {
+        "promptChars": 30,
+        "runtimeContextChars": 429,
+        "modelOnlyPromptChars": 0
+      }
+    },
+    "finalPromptText": "Reply with one short sentence.",
+    "finalAssistantVisibleText": "captured",
+    "finalAssistantRawText": "captured",
+    "replayInvalid": false,
+    "livenessState": "working",
+    "stopReason": "stop",
+    "completion": {
+      "stopReason": "stop",
+      "finishReason": "stop"
+    },
+    "terminalReply": {
+      "disposition": "visible",
+      "text": "captured"
+    },
+    "terminalReplyExpectation": "result-required",
+    "executionTrace": {
+      "winnerProvider": "phistory",
+      "winnerModel": "phistory-dummy",
+      "attempts": [
+        {
+          "provider": "phistory",
+          "model": "phistory-dummy",
+          "result": "success",
+          "stage": "assistant"
+        }
+      ],
+      "fallbackUsed": false,
+      "runner": "embedded"
+    },
+    "requestShaping": {
+      "thinking": "off"
+    },
+    "finalAssistantMessageRawText": "captured"
+  }
+}
+
+[claude-tap] OpenClaw exited with code 0
+exported prompt snapshot to /home/runner/work/phistory/phistory/captures/openclaw/2026.12.1/variants/default/prompt.md
+
+[claude-tap] summary:
+  api_calls:    1
+  trace:        /home/runner/work/phistory/phistory/captures/openclaw/2026.12.1/variants/default/.tap/2026-12-03/trace_010218.jsonl
+  log:          /home/runner/work/phistory/phistory/captures/openclaw/2026.12.1/variants/default/.tap/2026-12-03/trace_010218.log
+  view:         /home/runner/work/phistory/phistory/captures/openclaw/2026.12.1/variants/default/.tap/2026-12-03/trace_010218.html
+  prompt:       /home/runner/work/phistory/phistory/captures/openclaw/2026.12.1/variants/default/prompt.md
+
+stderr:
+npm notice run npx
+npm notice run 'node' /home/runner/work/phistory/phistory/.phistory-cache/installs/openclaw/2026.12.1/node_modules/openclaw/openclaw.mjs agent --local --agent main --message Reply with one short sentence. --json --timeout 20
+[agents/agent-command] [agent] run 3af97187-3d79-452d-b20f-5f1d12951c02 ended with stopReason=stop
+[state/agent-db] agent database clean-close receipt: written; agent=main

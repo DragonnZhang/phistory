@@ -1,0 +1,26 @@
+stdout:
+[claude-tap] 'rpi' is not a built-in client; running in generic forward-proxy mode with native HTTP protocol detection
+[claude-tap] rpi target: https://api.anthropic.com  (default)  protocols: anthropic,openai,gemini,ollama,passthrough
+[claude-tap] capture-only: exporting prompt without calling upstream
+[claude-tap] v0.2.0 forward proxy on http://127.0.0.1:34781
+[claude-tap] CA cert: /tmp/phistory-home-n19n97wm/.local/share/claude-tap/ca.pem
+[claude-tap] trace: /home/runner/work/phistory/phistory/captures/pi-rust/0.36.0/variants/default/.tap/2026-12-03/trace_010346.jsonl
+
+[claude-tap] launching rpi: rpi -p Reply with one short sentence. --no-session
+[claude-tap] HTTPS_PROXY=http://127.0.0.1:34781
+[claude-tap] NODE_EXTRA_CA_CERTS=/tmp/phistory-home-n19n97wm/.local/share/claude-tap/ca.pem
+captured
+
+[claude-tap] rpi exited with code 0
+exported prompt snapshot to /home/runner/work/phistory/phistory/captures/pi-rust/0.36.0/variants/default/prompt.md
+
+[claude-tap] summary:
+  api_calls:    1
+  trace:        /home/runner/work/phistory/phistory/captures/pi-rust/0.36.0/variants/default/.tap/2026-12-03/trace_010346.jsonl
+  log:          /home/runner/work/phistory/phistory/captures/pi-rust/0.36.0/variants/default/.tap/2026-12-03/trace_010346.log
+  view:         /home/runner/work/phistory/phistory/captures/pi-rust/0.36.0/variants/default/.tap/2026-12-03/trace_010346.html
+  prompt:       /home/runner/work/phistory/phistory/captures/pi-rust/0.36.0/variants/default/prompt.md
+
+stderr:
+[claude-tap] warning: 
+warning: extension: extensions dir /tmp/phistory-work-x_azb679/.rpi/extensions unreadable: No such file or directory (os error 2)

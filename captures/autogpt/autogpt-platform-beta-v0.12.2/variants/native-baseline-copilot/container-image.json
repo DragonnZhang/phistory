@@ -1,0 +1,15 @@
+{
+  "requested_image": "significantgravitas/autogpt:v0.12.2",
+  "image_id": "sha256:14e6ea93fc688fbad55af67b004518bfa5d032adf0002b3185d6e60f314448b4",
+  "repo_digests": [
+    "significantgravitas/autogpt@sha256:14e6ea93fc688fbad55af67b004518bfa5d032adf0002b3185d6e60f314448b4"
+  ],
+  "labels": {
+    "org.opencontainers.image.description": "Single-node AutoGPT Platform distribution",
+    "org.opencontainers.image.licenses": "LicenseRef-PolyForm-Shield-1.0.0 AND SSPL-1.0",
+    "org.opencontainers.image.revision": "835eab3dfedacd392c73bd48cbdee6ef4187d926",
+    "org.opencontainers.image.source": "https://github.com/Significant-Gravitas/AutoGPT",
+    "org.opencontainers.image.title": "AutoGPT Platform single-container",
+    "org.opencontainers.image.version": "sha-835eab3dfedacd392c73bd48cbdee6ef4187d926"
+  }
+}
