@@ -10,7 +10,7 @@ Phistory 追踪 Claude Code、Codex、Qwen Code、Qoder CLI、DeepSeek Harness�
 
 [Harness 源码归档](sources.html)保存 95 项调研中新增项目的提示词模板、装配代码与工具声明，保留完整原文件和来源，单独展示，不与真实请求捕获混用。
 
-> 每天自动检查新版本，归档最近更新于 **2026-12-04 03:55 UTC**。
+> 每天自动检查新版本，归档最近更新于 **2026-12-04 04:30 UTC**。
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -92,7 +92,7 @@ uv run phistory render-site
 
 ## 抓取状态
 
-最近抓取更新：2026-12-04 03:55 UTC
+最近抓取更新：2026-12-04 04:30 UTC
 
 | Agent | 最新版本 | 版本数 | 快照数 | 最近抓取 |
 | --- | --- | ---: | ---: | --- |
@@ -103,7 +103,7 @@ uv run phistory render-site
 | Grok Build | [1.0.100 - 2026-12-02](captures/grok/1.0.100/variants/default/prompt.md) | 151 | 151 | 2026-12-03 01:01 UTC |
 | MiniMax Code | [3.1.23 - 2026-12-03](captures/minimax-code/3.1.23/variants/default/prompt.md) | 59 | 59 | 2026-12-04 03:34 UTC |
 | Kimi Code | [2.9.0 - 2026-12-03](captures/kimi-code/2.9.0/variants/default/prompt.md) | 100 | 100 | 2026-12-04 03:34 UTC |
-| Qwen Code | [0.29.4 - 2026-12-04](captures/qwen-code/0.29.4/variants/default/prompt.md) | 164 | 164 | 2026-12-04 03:34 UTC |
+| Qwen Code | [0.29.4 - 2026-12-04](captures/qwen-code/0.29.4/variants/default/prompt.md) | 165 | 165 | 2026-12-04 03:34 UTC |
 | Qoder CLI | [1.1.105 - 2026-12-03](captures/qoder/1.1.105/variants/default/prompt.md) | 215 | 215 | 2026-12-04 03:55 UTC |
 | MiMo Code | [0.1.17 - 2026-11-13](captures/mimo/0.1.17/variants/default/prompt.md) | 17 | 17 | 2026-11-13 09:55 UTC |
 | OpenClaw | [2026.12.2 - 2026-12-03](captures/openclaw/2026.12.2/variants/default/prompt.md) | 105 | 105 | 2026-12-04 03:35 UTC |
