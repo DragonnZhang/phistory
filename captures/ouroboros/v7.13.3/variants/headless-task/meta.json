@@ -1,0 +1,75 @@
+{
+  "agent_id": "ouroboros",
+  "agent": "Ouroboros",
+  "package": "razzant/ouroboros",
+  "python_runtime": "3.12",
+  "version": "v7.13.3",
+  "variant": {
+    "id": "headless-task",
+    "label": "Native managed headless task",
+    "dimensions": {
+      "entry": "native server and CLI run task",
+      "models": "native main/light/fallback",
+      "task_timeout": "60 seconds"
+    }
+  },
+  "requested": {
+    "entry": "native server and CLI run task",
+    "models": "native main/light/fallback",
+    "task_timeout": "60 seconds"
+  },
+  "observed": {
+    "model": "google/gemini-4-hydrogen",
+    "tool_count": 45
+  },
+  "capture_selection": {
+    "minimum_tools": 0,
+    "required_system_text": [
+      "# I Am Ouroboros"
+    ],
+    "required_user_text": [
+      "Reply with one short sentence.",
+      "[HEADLESS_WORKSPACE]"
+    ],
+    "required_tool_name_fragments": []
+  },
+  "published_at": "2026-12-06T03:16:38Z",
+  "tarball_url": "https://github.com/razzant/ouroboros/releases/tag/v7.13.3",
+  "binary_version": "v7.13.3",
+  "captured_at": "2026-12-06T11:34:54.348786+00:00",
+  "capture_host": {
+    "platform": "Linux",
+    "architecture": "x86_64",
+    "runner": "github-actions",
+    "workflow": "Capture prompts",
+    "run_id": "47640166093",
+    "run_attempt": "1",
+    "job": "capture",
+    "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/47640166093"
+  },
+  "tap_client": "python",
+  "target": "claude-tap capture-only",
+  "client_exit_code": 0,
+  "client_log": "client.log",
+  "duration_seconds": 90.048,
+  "command": [
+    "python",
+    "-m",
+    "claude_tap",
+    "run",
+    "python",
+    "--no-yolo",
+    "--export-prompt",
+    "prompt.md",
+    "--no-live",
+    "--no-open",
+    "--no-update-check",
+    "--output-dir",
+    ".tap",
+    "--mode",
+    "forward",
+    "--",
+    "-c",
+    "\nimport os\nos.environ[\"OUROBOROS_EXTRA_CA_BUNDLE\"] = os.environ[\"SSL_CERT_FILE\"]\nos.execvp(\"ouroboros\", [\"ouroboros\", \"server\", \"--host\", \"127.0.0.1\", \"--port\", os.environ[\"PHISTORY_SERVER_PORT\"], \"--no-ui\"])\n"
+  ]
+}
