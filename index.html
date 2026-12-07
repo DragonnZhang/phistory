@@ -2259,7 +2259,8 @@ function normalizeDiffText(text) {
     .replace(/[ \t]*<total_tokens>[^]*?<\/total_tokens>[ \t]*(?:\n|$)/gi, '')
     .replace(/(?:\/(?:private\/)?tmp\/|\/(?:private\/)?var\/folders\/[^/\s]+\/[^/\s]+\/T\/|\.\.\/)phistory-(home|work)-[A-Za-z0-9_-]+(?=\/|$|[\s`"'<>])/g,
       (_, kind) => kind === 'home' ? '$PHISTORY_HOME' : '$PHISTORY_WORKSPACE')
-    .replace(/(?:\/[A-Za-z0-9_.-]+)+\/\.phistory-cache\/installs\/[a-z0-9-]+\/[^/\s`"'<>\\]+/g, () => '$PHISTORY_INSTALL')
+    .replace(/(?:(?:\/[A-Za-z0-9_.-]+)+\/\.phistory-cache|(?<![\w./-])\/(?:private\/)?tmp\/phistory-(?:(?:backfill-smoke|selected-smoke|smoke|diagnostic)-)?cache)\/installs\/[a-z0-9-]+\/[^/\s`"'<>\\]+/g,
+      () => '$PHISTORY_INSTALL')
     .replace(/(\$PHISTORY_HOME\/\.claude\/projects\/)-tmp-phistory-work-[^/\s`]+/g, (_, prefix) => prefix + '$PHISTORY_PROJECT')
     .replace(/(\$PHISTORY_HOME\/\.qwen\/projects\/)[A-Za-z0-9_-]+/g, (_, prefix) => prefix + '$PHISTORY_PROJECT')
     .replace(/(\$PHISTORY_HOME\/\.gemini\/antigravity-cli\/brain\/)[0-9a-f-]{36}/g, (_, prefix) => prefix + '$PHISTORY_CONVERSATION')

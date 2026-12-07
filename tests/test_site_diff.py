@@ -268,8 +268,14 @@ OS Version: Linux 6.17
         assert.equal(normalizeDiffText(normalizeDiffText(old)), normalizeDiffText(old));
         const make = text => ({ system: text, messages: [{ role: 'system', content: text }, { role: 'user', content: text }] });
         assert.equal(requestDiffMarkdown(make(old)), requestDiffMarkdown(make(changed)));
+        for (const cache of ['phistory-cache', 'phistory-backfill-smoke-cache', 'phistory-selected-smoke-cache', 'phistory-smoke-cache', 'phistory-diagnostic-cache']) {
+          const smoke = changed.replace('/home/runner/.phistory-cache', '/tmp/' + cache);
+          assert.equal(requestDiffMarkdown(make(old)), requestDiffMarkdown(make(smoke)), cache);
+        }
         const meaningful = 'Knowledge cutoff: June 2026. Model: claude-opus-5-5.\nUse API version 2026-10-06; timeout 1800000 ms.\nRead /project/src/main.py.';
         assert.equal(normalizeDiffText(meaningful), meaningful);
+        const projectPath = '/project/tmp/phistory-cache/installs/openclaw/2026.12.4/node_modules/openclaw/docs';
+        assert.equal(normalizeDiffText(projectPath), projectPath);
         assert.notEqual(normalizeDiffText(old), normalizeDiffText(old.replace('model-one', 'model-two')));
         assert.notEqual(requestDiffMarkdown(make(old)), requestDiffMarkdown(make(old.replace('/review/', '/security-review/'))));
         """
