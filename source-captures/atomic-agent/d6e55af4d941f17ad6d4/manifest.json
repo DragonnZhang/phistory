@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "atomic-agent",
+  "agent": "atomic-agent",
+  "repository": "AtomicBot-ai/atomic-agent",
+  "snapshot": "d6e55af4d941f17ad6d4",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-07T15:21:49.292274+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/47852936045",
+      "sha": "cf32bee62502affd16ca5719af28c77895cec3d1"
+    }
+  },
+  "files": [
+    {
+      "commit": "4557b66ebc9795f47041322a4cbf31c23e278185",
+      "path": "src/prompt/default-tool-descriptors-a.ts",
+      "sha256": "10ce8024ba50481e70ccce82b7041893bf07abc359285ab8cee1ff7f135e6f9e",
+      "roles": [
+        "prompt",
+        "tools"
+      ],
+      "archive_path": "files/4557b66ebc9795f47041322a4cbf31c23e278185/src/prompt/default-tool-descriptors-a.ts",
+      "url": "https://github.com/AtomicBot-ai/atomic-agent/blob/4557b66ebc9795f47041322a4cbf31c23e278185/src/prompt/default-tool-descriptors-a.ts"
+    },
+    {
+      "commit": "4557b66ebc9795f47041322a4cbf31c23e278185",
+      "path": "src/prompt/default-tool-descriptors-b.ts",
+      "sha256": "dec16f1deddc81c91fce79b30889693353ec1a2633ef9efd4caa4bf53267c5ac",
+      "roles": [
+        "prompt",
+        "tools"
+      ],
+      "archive_path": "files/4557b66ebc9795f47041322a4cbf31c23e278185/src/prompt/default-tool-descriptors-b.ts",
+      "url": "https://github.com/AtomicBot-ai/atomic-agent/blob/4557b66ebc9795f47041322a4cbf31c23e278185/src/prompt/default-tool-descriptors-b.ts"
+    },
+    {
+      "commit": "4557b66ebc9795f47041322a4cbf31c23e278185",
+      "path": "src/prompt/stable-prefix.ts",
+      "sha256": "b925cba391edd210e64a3664712eed14d8f25904cdb305b9776f586eb2dc59e6",
+      "roles": [
+        "prompt",
+        "tools"
+      ],
+      "archive_path": "files/4557b66ebc9795f47041322a4cbf31c23e278185/src/prompt/stable-prefix.ts",
+      "url": "https://github.com/AtomicBot-ai/atomic-agent/blob/4557b66ebc9795f47041322a4cbf31c23e278185/src/prompt/stable-prefix.ts"
+    },
+    {
+      "commit": "4557b66ebc9795f47041322a4cbf31c23e278185",
+      "path": "src/tools/os/shell/shell-result.ts",
+      "sha256": "8a50dfd85af5fb7ada55d628c11201c575c2e712301b22c06d8d04179ae5ea1e",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/4557b66ebc9795f47041322a4cbf31c23e278185/src/tools/os/shell/shell-result.ts",
+      "url": "https://github.com/AtomicBot-ai/atomic-agent/blob/4557b66ebc9795f47041322a4cbf31c23e278185/src/tools/os/shell/shell-result.ts"
+    }
+  ]
+}

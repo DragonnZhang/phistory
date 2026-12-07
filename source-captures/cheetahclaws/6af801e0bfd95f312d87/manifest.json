@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "cheetahclaws",
+  "agent": "cheetahclaws",
+  "repository": "SAIL-Research-Lab/cheetahclaws",
+  "snapshot": "6af801e0bfd95f312d87",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-07T15:22:01.747384+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/47852936045",
+      "sha": "cf32bee62502affd16ca5719af28c77895cec3d1"
+    }
+  },
+  "files": [
+    {
+      "commit": "4810d3271b786a094ee8ab10995fc0a73450ebe7",
+      "path": "cheetahclaws/agent_templates/auto_coder.md",
+      "sha256": "d7ff87f55a342d094a0eb8ae8e8c5d65e48f95ee9b5379593e1fe5dd7923ecae",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/4810d3271b786a094ee8ab10995fc0a73450ebe7/cheetahclaws/agent_templates/auto_coder.md",
+      "url": "https://github.com/SAIL-Research-Lab/cheetahclaws/blob/4810d3271b786a094ee8ab10995fc0a73450ebe7/cheetahclaws/agent_templates/auto_coder.md"
+    },
+    {
+      "commit": "4810d3271b786a094ee8ab10995fc0a73450ebe7",
+      "path": "cheetahclaws/tools/__init__.py",
+      "sha256": "64a9d30811932bc624ab779688856bca0089d1a460323c464b3db356ba859ca6",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/4810d3271b786a094ee8ab10995fc0a73450ebe7/cheetahclaws/tools/__init__.py",
+      "url": "https://github.com/SAIL-Research-Lab/cheetahclaws/blob/4810d3271b786a094ee8ab10995fc0a73450ebe7/cheetahclaws/tools/__init__.py"
+    }
+  ]
+}

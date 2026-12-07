@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "agent-s",
+  "agent": "Agent-S",
+  "repository": "simular-ai/Agent-S",
+  "snapshot": "eb9744cd9db1cd4256ae",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-07T15:22:02.352405+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/47852936045",
+      "sha": "cf32bee62502affd16ca5719af28c77895cec3d1"
+    }
+  },
+  "files": [
+    {
+      "commit": "c96af5056417b68776f5e3f2e5b176c28475cc0c",
+      "path": "agent_s4/README.md",
+      "sha256": "ef8ef5c83b7b30d8e0cf9d8e734d1916faf977a1cb998ebcdf9af63c1c253a01",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/c96af5056417b68776f5e3f2e5b176c28475cc0c/agent_s4/README.md",
+      "url": "https://github.com/simular-ai/Agent-S/blob/c96af5056417b68776f5e3f2e5b176c28475cc0c/agent_s4/README.md"
+    },
+    {
+      "commit": "c96af5056417b68776f5e3f2e5b176c28475cc0c",
+      "path": "gui_agents/s3/README.md",
+      "sha256": "fa546fee60bc6431fe98d820fdd4b293bb4b1cdc28a4a1b782643f6f3b90b1f7",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/c96af5056417b68776f5e3f2e5b176c28475cc0c/gui_agents/s3/README.md",
+      "url": "https://github.com/simular-ai/Agent-S/blob/c96af5056417b68776f5e3f2e5b176c28475cc0c/gui_agents/s3/README.md"
+    },
+    {
+      "commit": "c96af5056417b68776f5e3f2e5b176c28475cc0c",
+      "path": "gui_agents/s3/memory/procedural_memory.py",
+      "sha256": "d4cc3aca3ffb390636706e22ff651e02e5db178e06d3e6f21327bd43f6f58575",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/c96af5056417b68776f5e3f2e5b176c28475cc0c/gui_agents/s3/memory/procedural_memory.py",
+      "url": "https://github.com/simular-ai/Agent-S/blob/c96af5056417b68776f5e3f2e5b176c28475cc0c/gui_agents/s3/memory/procedural_memory.py"
+    }
+  ]
+}

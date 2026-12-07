@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "letta-code",
+  "agent": "letta-code",
+  "repository": "letta-ai/letta-code",
+  "snapshot": "66a8be6eb315af405501",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-07T15:21:55.877942+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/47852936045",
+      "sha": "cf32bee62502affd16ca5719af28c77895cec3d1"
+    }
+  },
+  "files": [
+    {
+      "commit": "8b7ff17a438ebe3559b9464dc4999dc0f0d0c78b",
+      "path": "src/agent/prompts/letta_local_memfs.md",
+      "sha256": "3d4a4eb4193639e8c358adcb5cb11d2ab2d7451c67dc2d4f884cfd7b14cf1e9a",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/8b7ff17a438ebe3559b9464dc4999dc0f0d0c78b/src/agent/prompts/letta_local_memfs.md",
+      "url": "https://github.com/letta-ai/letta-code/blob/8b7ff17a438ebe3559b9464dc4999dc0f0d0c78b/src/agent/prompts/letta_local_memfs.md"
+    },
+    {
+      "commit": "8b7ff17a438ebe3559b9464dc4999dc0f0d0c78b",
+      "path": "src/tools/impl/bash.ts",
+      "sha256": "ca1ca714440cab0bb0486d62bff7216bb2d975ed304c590dd3cf2cca66fa8da4",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/8b7ff17a438ebe3559b9464dc4999dc0f0d0c78b/src/tools/impl/bash.ts",
+      "url": "https://github.com/letta-ai/letta-code/blob/8b7ff17a438ebe3559b9464dc4999dc0f0d0c78b/src/tools/impl/bash.ts"
+    },
+    {
+      "commit": "8b7ff17a438ebe3559b9464dc4999dc0f0d0c78b",
+      "path": "src/tools/impl/code-mode.ts",
+      "sha256": "c39e83b8c68a88a3cd63115f965d8a071fd2f5f82107675c67f104ede8c1a2d7",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/8b7ff17a438ebe3559b9464dc4999dc0f0d0c78b/src/tools/impl/code-mode.ts",
+      "url": "https://github.com/letta-ai/letta-code/blob/8b7ff17a438ebe3559b9464dc4999dc0f0d0c78b/src/tools/impl/code-mode.ts"
+    },
+    {
+      "commit": "8b7ff17a438ebe3559b9464dc4999dc0f0d0c78b",
+      "path": "src/tools/impl/truncation.ts",
+      "sha256": "3100a8643ece93f4f7f4bfd0830c7d52f4ca3bccc2e851c31606f372da877fdc",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/8b7ff17a438ebe3559b9464dc4999dc0f0d0c78b/src/tools/impl/truncation.ts",
+      "url": "https://github.com/letta-ai/letta-code/blob/8b7ff17a438ebe3559b9464dc4999dc0f0d0c78b/src/tools/impl/truncation.ts"
+    },
+    {
+      "commit": "8b7ff17a438ebe3559b9464dc4999dc0f0d0c78b",
+      "path": "src/tools/toolset-catalog.ts",
+      "sha256": "7f660eb2a19d5abe3cd589f9a45ca780d6bdf16b54b0d6abbb77826f7ec19680",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/8b7ff17a438ebe3559b9464dc4999dc0f0d0c78b/src/tools/toolset-catalog.ts",
+      "url": "https://github.com/letta-ai/letta-code/blob/8b7ff17a438ebe3559b9464dc4999dc0f0d0c78b/src/tools/toolset-catalog.ts"
+    },
+    {
+      "commit": "8b7ff17a438ebe3559b9464dc4999dc0f0d0c78b",
+      "path": "src/tools/workflow/workflow-engine.ts",
+      "sha256": "10b727a8cd6a60324b798cd8ba5541f613ad48924cb693751e005c271cc145b9",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/8b7ff17a438ebe3559b9464dc4999dc0f0d0c78b/src/tools/workflow/workflow-engine.ts",
+      "url": "https://github.com/letta-ai/letta-code/blob/8b7ff17a438ebe3559b9464dc4999dc0f0d0c78b/src/tools/workflow/workflow-engine.ts"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "librechat",
+  "agent": "LibreChat",
+  "repository": "LibreChat-AI/LibreChat",
+  "snapshot": "72e9ed52bdf0593d4436",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-07T15:21:55.883642+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/47852936045",
+      "sha": "cf32bee62502affd16ca5719af28c77895cec3d1"
+    }
+  },
+  "files": [
+    {
+      "commit": "7b580c48848bfefd26d5777eb8cd1ca87f8ac9d9",
+      "path": "packages/api/src/agents/initialize.ts",
+      "sha256": "2b7de11bb0584a205c84ba080374d7dc0667d24c571d9952333cbc257060fce3",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/7b580c48848bfefd26d5777eb8cd1ca87f8ac9d9/packages/api/src/agents/initialize.ts",
+      "url": "https://github.com/LibreChat-AI/LibreChat/blob/7b580c48848bfefd26d5777eb8cd1ca87f8ac9d9/packages/api/src/agents/initialize.ts"
+    },
+    {
+      "commit": "7b580c48848bfefd26d5777eb8cd1ca87f8ac9d9",
+      "path": "packages/api/src/agents/ptc.ts",
+      "sha256": "dc192c7762d10396ed6ef777899416021d95c73fb33e31bcf199cfd07e7ae42a",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/7b580c48848bfefd26d5777eb8cd1ca87f8ac9d9/packages/api/src/agents/ptc.ts",
+      "url": "https://github.com/LibreChat-AI/LibreChat/blob/7b580c48848bfefd26d5777eb8cd1ca87f8ac9d9/packages/api/src/agents/ptc.ts"
+    },
+    {
+      "commit": "7b580c48848bfefd26d5777eb8cd1ca87f8ac9d9",
+      "path": "packages/api/src/agents/run.ts",
+      "sha256": "3f281b3b4aaa505080b98071807f0968e0abb91736c99048d5345756fd97a269",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/7b580c48848bfefd26d5777eb8cd1ca87f8ac9d9/packages/api/src/agents/run.ts",
+      "url": "https://github.com/LibreChat-AI/LibreChat/blob/7b580c48848bfefd26d5777eb8cd1ca87f8ac9d9/packages/api/src/agents/run.ts"
+    },
+    {
+      "commit": "7b580c48848bfefd26d5777eb8cd1ca87f8ac9d9",
+      "path": "packages/api/src/agents/tools.ts",
+      "sha256": "c4c893e6497897560b024b36db206a8f6a38309b8e487d9b2e725de96abd00d5",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/7b580c48848bfefd26d5777eb8cd1ca87f8ac9d9/packages/api/src/agents/tools.ts",
+      "url": "https://github.com/LibreChat-AI/LibreChat/blob/7b580c48848bfefd26d5777eb8cd1ca87f8ac9d9/packages/api/src/agents/tools.ts"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "mirix",
+  "agent": "MIRIX",
+  "repository": "Mirix-AI/MIRIX",
+  "snapshot": "c9a69483a31ca58e0c4c",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-07T15:21:57.857159+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/47852936045",
+      "sha": "cf32bee62502affd16ca5719af28c77895cec3d1"
+    }
+  },
+  "files": [
+    {
+      "commit": "a952e91dce03b9605d6834db49e5c846e52383f3",
+      "path": "mirix/agent/agent.py",
+      "sha256": "926dc5ad8db1c6859f47d44aeb3cb331f7d575d708dc074205209399f386ec6c",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/a952e91dce03b9605d6834db49e5c846e52383f3/mirix/agent/agent.py",
+      "url": "https://github.com/Mirix-AI/MIRIX/blob/a952e91dce03b9605d6834db49e5c846e52383f3/mirix/agent/agent.py"
+    },
+    {
+      "commit": "a952e91dce03b9605d6834db49e5c846e52383f3",
+      "path": "mirix/prompts/system/base/episodic_memory_agent.txt",
+      "sha256": "e10b752621421df62a639089df74ba5411ae24dcd373fcaa933d97ad864130de",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/a952e91dce03b9605d6834db49e5c846e52383f3/mirix/prompts/system/base/episodic_memory_agent.txt",
+      "url": "https://github.com/Mirix-AI/MIRIX/blob/a952e91dce03b9605d6834db49e5c846e52383f3/mirix/prompts/system/base/episodic_memory_agent.txt"
+    }
+  ]
+}

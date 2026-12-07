@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "autoref",
+  "agent": "AutoRef",
+  "repository": "KuOnoda/AutoRef",
+  "snapshot": "ad1eaeac6a6afd4b546e",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-07T15:21:55.199776+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/47852936045",
+      "sha": "cf32bee62502affd16ca5719af28c77895cec3d1"
+    }
+  },
+  "files": [
+    {
+      "commit": "6a6bb6a533b0b638f196f2bceb6f71ed6a74f063",
+      "path": "autoref/search/loop.py",
+      "sha256": "12a2e5e823d28ee79bbb031a64ce7b087acbb94b5ca30ea0c99ff9036d1be817",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/6a6bb6a533b0b638f196f2bceb6f71ed6a74f063/autoref/search/loop.py",
+      "url": "https://github.com/KuOnoda/AutoRef/blob/6a6bb6a533b0b638f196f2bceb6f71ed6a74f063/autoref/search/loop.py"
+    },
+    {
+      "commit": "6a6bb6a533b0b638f196f2bceb6f71ed6a74f063",
+      "path": "harnesses/autoref_harness.py",
+      "sha256": "d235e7edb87bf532f34a556a173c81bff6885eabe43597d8e6b67e90bf453e25",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/6a6bb6a533b0b638f196f2bceb6f71ed6a74f063/harnesses/autoref_harness.py",
+      "url": "https://github.com/KuOnoda/AutoRef/blob/6a6bb6a533b0b638f196f2bceb6f71ed6a74f063/harnesses/autoref_harness.py"
+    }
+  ]
+}

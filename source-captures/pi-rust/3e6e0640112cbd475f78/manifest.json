@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "pi-rust",
+  "agent": "pi-rust",
+  "repository": "bigfish1913/pi-rust",
+  "snapshot": "3e6e0640112cbd475f78",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-07T15:21:49.310564+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/47852936045",
+      "sha": "cf32bee62502affd16ca5719af28c77895cec3d1"
+    }
+  },
+  "files": [
+    {
+      "commit": "f7e64526ef353d4d29813abe4cd6c3e046d66757",
+      "path": "crates/rpi-cli/src/session.rs",
+      "sha256": "a946a15b848c6d56f86a1ce997de32df87b54c0006cae60a31cddf1d5ab11774",
+      "roles": [
+        "prompt",
+        "tools"
+      ],
+      "archive_path": "files/f7e64526ef353d4d29813abe4cd6c3e046d66757/crates/rpi-cli/src/session.rs",
+      "url": "https://github.com/bigfish1913/pi-rust/blob/f7e64526ef353d4d29813abe4cd6c3e046d66757/crates/rpi-cli/src/session.rs"
+    },
+    {
+      "commit": "f7e64526ef353d4d29813abe4cd6c3e046d66757",
+      "path": "crates/rpi-tools/src/tools/bash.rs",
+      "sha256": "22a5db0297407cb1070adbc77062e57df72234959f1138bcea20472664c27534",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/f7e64526ef353d4d29813abe4cd6c3e046d66757/crates/rpi-tools/src/tools/bash.rs",
+      "url": "https://github.com/bigfish1913/pi-rust/blob/f7e64526ef353d4d29813abe4cd6c3e046d66757/crates/rpi-tools/src/tools/bash.rs"
+    }
+  ]
+}

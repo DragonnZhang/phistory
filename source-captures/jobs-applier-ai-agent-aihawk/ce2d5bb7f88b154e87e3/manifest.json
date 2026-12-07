@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "jobs-applier-ai-agent-aihawk",
+  "agent": "Jobs_Applier_AI_Agent_AIHawk",
+  "repository": "feder-cr/Jobs_Applier_AI_Agent_AIHawk",
+  "snapshot": "ce2d5bb7f88b154e87e3",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-07T15:21:52.508539+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/47852936045",
+      "sha": "cf32bee62502affd16ca5719af28c77895cec3d1"
+    }
+  },
+  "files": [
+    {
+      "commit": "2e7599c35bde81936ceb70ee4c2a1a18675d2006",
+      "path": "src/aihawk/apply.py",
+      "sha256": "260b103bf3617ddb966e246edcebaa4e88440addf1ae6bad0c00d986f2757a55",
+      "roles": [
+        "prompt",
+        "tools"
+      ],
+      "archive_path": "files/2e7599c35bde81936ceb70ee4c2a1a18675d2006/src/aihawk/apply.py",
+      "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk/blob/2e7599c35bde81936ceb70ee4c2a1a18675d2006/src/aihawk/apply.py"
+    }
+  ]
+}

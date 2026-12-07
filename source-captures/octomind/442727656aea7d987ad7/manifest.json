@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "octomind",
+  "agent": "octomind",
+  "repository": "Muvon/octomind",
+  "snapshot": "442727656aea7d987ad7",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-07T15:21:58.389557+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/47852936045",
+      "sha": "cf32bee62502affd16ca5719af28c77895cec3d1"
+    }
+  },
+  "files": [
+    {
+      "commit": "af4f0032091b2e54a8dc226abc9f62c21f6d780c",
+      "path": "config-templates/default.toml",
+      "sha256": "fa6ce15215079aa21e68da54c74f384ee07722d1d8fe12c3d373602900a57e07",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/af4f0032091b2e54a8dc226abc9f62c21f6d780c/config-templates/default.toml",
+      "url": "https://github.com/Muvon/octomind/blob/af4f0032091b2e54a8dc226abc9f62c21f6d780c/config-templates/default.toml"
+    },
+    {
+      "commit": "af4f0032091b2e54a8dc226abc9f62c21f6d780c",
+      "path": "src/mcp/runtime/capability.rs",
+      "sha256": "203a3bce1994a781dc81318de4028e731e4125bdc73cfbd44656bbfc014e7bb0",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/af4f0032091b2e54a8dc226abc9f62c21f6d780c/src/mcp/runtime/capability.rs",
+      "url": "https://github.com/Muvon/octomind/blob/af4f0032091b2e54a8dc226abc9f62c21f6d780c/src/mcp/runtime/capability.rs"
+    },
+    {
+      "commit": "af4f0032091b2e54a8dc226abc9f62c21f6d780c",
+      "path": "src/providers.rs",
+      "sha256": "979c0cbefe5e3d21d1fa1085d7fa4a6de8633061f9e00088290469c84e1d61a4",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/af4f0032091b2e54a8dc226abc9f62c21f6d780c/src/providers.rs",
+      "url": "https://github.com/Muvon/octomind/blob/af4f0032091b2e54a8dc226abc9f62c21f6d780c/src/providers.rs"
+    },
+    {
+      "commit": "af4f0032091b2e54a8dc226abc9f62c21f6d780c",
+      "path": "src/session/chat/response/tool_result_processor.rs",
+      "sha256": "a32dc076b945fe4e80f30aa89fc11b708447f7cfed31e5724134e34a88fe3459",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/af4f0032091b2e54a8dc226abc9f62c21f6d780c/src/session/chat/response/tool_result_processor.rs",
+      "url": "https://github.com/Muvon/octomind/blob/af4f0032091b2e54a8dc226abc9f62c21f6d780c/src/session/chat/response/tool_result_processor.rs"
+    },
+    {
+      "commit": "af4f0032091b2e54a8dc226abc9f62c21f6d780c",
+      "path": "src/session/prompt.rs",
+      "sha256": "8ed6175446a9a5b13371f22192264f855f875d6092dbdf1954e39a7a785c5cd2",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/af4f0032091b2e54a8dc226abc9f62c21f6d780c/src/session/prompt.rs",
+      "url": "https://github.com/Muvon/octomind/blob/af4f0032091b2e54a8dc226abc9f62c21f6d780c/src/session/prompt.rs"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "gemini-cli",
+  "agent": "gemini-cli",
+  "repository": "google-gemini/gemini-cli",
+  "snapshot": "d6a49e7e1d4b30305290",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-07T15:21:53.607364+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/47852936045",
+      "sha": "cf32bee62502affd16ca5719af28c77895cec3d1"
+    }
+  },
+  "files": [
+    {
+      "commit": "8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6",
+      "path": "packages/core/src/config/config.ts",
+      "sha256": "b98029ab2671d6a1cbffceb23958f1de4cb5c3bab228c1dc024e6efc0bf652d3",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6/packages/core/src/config/config.ts",
+      "url": "https://github.com/google-gemini/gemini-cli/blob/8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6/packages/core/src/config/config.ts"
+    },
+    {
+      "commit": "8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6",
+      "path": "packages/core/src/prompts/snippets.ts",
+      "sha256": "b2cccbd0cf68e33d057f33938e457fe3c781cc7e65c593f7a3974d70c5c68fe7",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6/packages/core/src/prompts/snippets.ts",
+      "url": "https://github.com/google-gemini/gemini-cli/blob/8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6/packages/core/src/prompts/snippets.ts"
+    },
+    {
+      "commit": "8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6",
+      "path": "packages/core/src/scheduler/tool-executor.ts",
+      "sha256": "93b377450f08526301d18630831d1eb079676c60d712f3aa783428d9cf0afc18",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6/packages/core/src/scheduler/tool-executor.ts",
+      "url": "https://github.com/google-gemini/gemini-cli/blob/8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6/packages/core/src/scheduler/tool-executor.ts"
+    },
+    {
+      "commit": "8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6",
+      "path": "packages/core/src/tools/exit-plan-mode.ts",
+      "sha256": "1e1589584223a824c817a24be784cf84922fc67785c544ec99e10dfe1e889435",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6/packages/core/src/tools/exit-plan-mode.ts",
+      "url": "https://github.com/google-gemini/gemini-cli/blob/8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6/packages/core/src/tools/exit-plan-mode.ts"
+    }
+  ]
+}
