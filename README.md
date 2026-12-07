@@ -11,7 +11,7 @@ The default diff includes the main request's prompts, all message roles, and too
 
 [Harness source archive](sources.html) preserves prompt templates, assembly code, and tool declarations for additional projects from the 95-agent survey. Source files have their own provenance and are kept separate from runtime request captures.
 
-> Checks for new releases daily. Archive last updated: **2026-12-06 11:35 UTC**.
+> Checks for new releases daily. Archive last updated: **2026-12-07 09:09 UTC**.
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -92,7 +92,7 @@ uv run phistory render-site
 
 ## Capture Status
 
-Last capture update: 2026-12-06 11:35 UTC
+Last capture update: 2026-12-07 09:09 UTC
 
 | Agent | Latest | Versions | Snapshots | Last Captured |
 | --- | --- | ---: | ---: | --- |
@@ -103,10 +103,10 @@ Last capture update: 2026-12-06 11:35 UTC
 | Grok Build | [1.0.104 - 2026-12-04](captures/grok/1.0.104/variants/default/prompt.md) | 152 | 152 | 2026-12-05 11:07 UTC |
 | MiniMax Code | [3.1.24 - 2026-12-05](captures/minimax-code/3.1.24/variants/default/prompt.md) | 60 | 60 | 2026-12-06 10:48 UTC |
 | Kimi Code | [2.9.0 - 2026-12-03](captures/kimi-code/2.9.0/variants/default/prompt.md) | 100 | 100 | 2026-12-04 03:34 UTC |
-| Qwen Code | [0.29.4 - 2026-12-04](captures/qwen-code/0.29.4/variants/default/prompt.md) | 165 | 165 | 2026-12-04 03:34 UTC |
+| Qwen Code | [0.29.5 - 2026-12-06](captures/qwen-code/0.29.5/variants/default/prompt.md) | 166 | 166 | 2026-12-07 09:08 UTC |
 | Qoder CLI | [1.1.106 - 2026-12-04](captures/qoder/1.1.106/variants/default/prompt.md) | 216 | 216 | 2026-12-05 11:28 UTC |
 | MiMo Code | [0.1.17 - 2026-11-13](captures/mimo/0.1.17/variants/default/prompt.md) | 17 | 17 | 2026-11-13 09:55 UTC |
-| OpenClaw | [2026.12.3 - 2026-12-05](captures/openclaw/2026.12.3/variants/default/prompt.md) | 106 | 106 | 2026-12-05 11:08 UTC |
+| OpenClaw | [2026.12.4 - 2026-12-07](captures/openclaw/2026.12.4/variants/default/prompt.md) | 107 | 107 | 2026-12-07 09:09 UTC |
 | Hermes Agent | [v0.23.6 - 2026-12-02](captures/hermes/v0.23.6/variants/default/prompt.md) | 51 | 51 | 2026-12-03 01:03 UTC |
 | Kimi CLI | [1.51.0 - 2026-09-21](captures/kimi/1.51.0/variants/default/prompt.md) | 23 | 23 | 2026-09-22 07:56 UTC |
 | opencode | [1.19.6 - 2026-11-17](captures/opencode/1.19.6/variants/default/prompt.md) | 125 | 125 | 2026-11-17 11:03 UTC |
