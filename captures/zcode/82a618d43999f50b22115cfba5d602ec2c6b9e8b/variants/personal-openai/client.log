@@ -1,0 +1,46 @@
+stdout:
+[claude-tap] 'python' is not a built-in client; running in generic forward-proxy mode with native HTTP protocol detection
+[claude-tap] python target: https://api.anthropic.com  (default)  protocols: anthropic,openai,gemini,ollama,passthrough
+[claude-tap] capture-only: exporting prompt without calling upstream
+[claude-tap] v0.2.0 forward proxy on http://127.0.0.1:40513
+[claude-tap] CA cert: /tmp/phistory-home-u9zy18at/.local/share/claude-tap/ca.pem
+[claude-tap] trace: /home/runner/work/phistory/phistory/captures/zcode/82a618d43999f50b22115cfba5d602ec2c6b9e8b/variants/personal-openai/.tap/2026-12-07/trace_123032.jsonl
+
+[claude-tap] launching python: python -c 
+import os
+from pathlib import Path
+os.environ["ZCODE_HTTP_PROXY"] = os.environ["HTTP_PROXY"]
+os.environ["ZCODE_AGENT_CA_CERT"] = os.environ["SSL_CERT_FILE"]
+path = Path(os.environ["PHISTORY_SOURCE_ROOT"]) / "apps/zcode-cli/packages/cli/dist/zcode.cjs"
+os.execvp("node", ["node", str(path), "--prompt", "Reply with one short sentence.", "--cwd", str(Path.cwd()), "--json"])
+
+[claude-tap] HTTPS_PROXY=http://127.0.0.1:40513
+[claude-tap] NODE_EXTRA_CA_CERTS=/tmp/phistory-home-u9zy18at/.local/share/claude-tap/ca.pem
+{
+  "sessionId": "sess_5b378b6a-c7c4-427d-bb0c-4e399afe4d3f",
+  "traceId": "2c71349d-f114-4283-9b87-4e99c59669e7",
+  "turnId": "turn_68f417b2-42ad-446d-9477-6f3e9fa3831b",
+  "response": "captured",
+  "eventCount": 11,
+  "projection": {
+    "status": "idle",
+    "turnCount": 1,
+    "totalTokenCount": 0,
+    "contextUsed": 0,
+    "contextWindow": 200000
+  }
+}
+
+[claude-tap] python exited with code 0
+exported prompt snapshot to /home/runner/work/phistory/phistory/captures/zcode/82a618d43999f50b22115cfba5d602ec2c6b9e8b/variants/personal-openai/prompt.md
+
+[claude-tap] summary:
+  api_calls:    2
+  trace:        /home/runner/work/phistory/phistory/captures/zcode/82a618d43999f50b22115cfba5d602ec2c6b9e8b/variants/personal-openai/.tap/2026-12-07/trace_123032.jsonl
+  log:          /home/runner/work/phistory/phistory/captures/zcode/82a618d43999f50b22115cfba5d602ec2c6b9e8b/variants/personal-openai/.tap/2026-12-07/trace_123032.log
+  view:         /home/runner/work/phistory/phistory/captures/zcode/82a618d43999f50b22115cfba5d602ec2c6b9e8b/variants/personal-openai/.tap/2026-12-07/trace_123032.html
+  prompt:       /home/runner/work/phistory/phistory/captures/zcode/82a618d43999f50b22115cfba5d602ec2c6b9e8b/variants/personal-openai/prompt.md
+
+stderr:
+[claude-tap] warning: 
+ZCode Built-in 刷新失败: ZCode Built-in client-config: invalid schema at code (invalid_value)

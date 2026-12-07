@@ -1,0 +1,47 @@
+stdout:
+[claude-tap] Gemini CLI target: https://generativelanguage.googleapis.com  (auto: GEMINI_API_KEY env var)  protocols: gemini
+[claude-tap] capture-only: exporting prompt without calling upstream
+[claude-tap] v0.2.0 forward proxy on http://127.0.0.1:43513
+[claude-tap] CA cert: /tmp/phistory-home-2jbcx8q0/.local/share/claude-tap/ca.pem
+[claude-tap] trace: /home/runner/work/phistory/phistory/captures/gemini-cli/0.72.1/variants/default/.tap/2026-12-07/trace_120129.jsonl
+
+[claude-tap] launching Gemini CLI: gemini -p Reply with one short sentence.
+[claude-tap] HTTPS_PROXY=http://127.0.0.1:43513
+[claude-tap] NODE_EXTRA_CA_CERTS=/tmp/phistory-home-2jbcx8q0/.local/share/claude-tap/ca.pem
+captured
+
+[claude-tap] Gemini CLI exited with code 0
+exported prompt snapshot to /home/runner/work/phistory/phistory/captures/gemini-cli/0.72.1/variants/default/prompt.md
+
+[claude-tap] summary:
+  api_calls:    3
+  trace:        /home/runner/work/phistory/phistory/captures/gemini-cli/0.72.1/variants/default/.tap/2026-12-07/trace_120129.jsonl
+  log:          /home/runner/work/phistory/phistory/captures/gemini-cli/0.72.1/variants/default/.tap/2026-12-07/trace_120129.log
+  view:         /home/runner/work/phistory/phistory/captures/gemini-cli/0.72.1/variants/default/.tap/2026-12-07/trace_120129.html
+  prompt:       /home/runner/work/phistory/phistory/captures/gemini-cli/0.72.1/variants/default/prompt.md
+
+stderr:
+Warning: 256-color support not detected. Using a terminal with at least 256-color support is recommended for a better visual experience.
+[STARTUP] Phase 'cleanup_ops' was started but never ended. Skipping metrics.
+[STARTUP] Cannot measure phase 'cleanup_ops': start mark 'startup:cleanup_ops:start' not found (likely cleared by reset).
+API returned invalid content after all retries. Full report available at: /tmp/gemini-client-error-generateJson-invalid-content-2026-12-07T12-01-48-688Z.json Error: Retry attempts exhausted
+    at retryWithBackoff (file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/chunk-57FPKB5U.js:331110:9)
+    at async BaseLlmClient._generateWithRetry (file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/chunk-57FPKB5U.js:331282:14)
+    at async BaseLlmClient.generateJson (file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/chunk-57FPKB5U.js:331160:20)
+    at async NumericalClassifierStrategy.route (file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/chunk-57FPKB5U.js:381739:28)
+    at async CompositeStrategy.route (file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/chunk-57FPKB5U.js:381812:26)
+    at async ModelRouterService.route (file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/chunk-57FPKB5U.js:381976:18)
+    at async GeminiClient.processTurn (file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/chunk-57FPKB5U.js:368864:24)
+    at async GeminiClient.sendMessageStream (file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/chunk-57FPKB5U.js:368983:14)
+    at async file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/gemini-EF53STFQ.js:14389:26
+    at async main (file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/gemini-EF53STFQ.js:19884:5)
+[Routing] NumericalClassifierStrategy failed: Error: Failed to generate content: Retry attempts exhausted
+    at BaseLlmClient._generateWithRetry (file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/chunk-57FPKB5U.js:331317:13)
+    at async BaseLlmClient.generateJson (file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/chunk-57FPKB5U.js:331160:20)
+    at async NumericalClassifierStrategy.route (file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/chunk-57FPKB5U.js:381739:28)
+    at async CompositeStrategy.route (file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/chunk-57FPKB5U.js:381812:26)
+    at async ModelRouterService.route (file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/chunk-57FPKB5U.js:381976:18)
+    at async GeminiClient.processTurn (file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/chunk-57FPKB5U.js:368864:24)
+    at async GeminiClient.sendMessageStream (file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/chunk-57FPKB5U.js:368983:14)
+    at async file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/gemini-EF53STFQ.js:14389:26
+    at async main (file:///home/runner/work/phistory/phistory/.phistory-cache/installs/gemini-cli/0.72.1/node_modules/@google/gemini-cli/bundle/gemini-EF53STFQ.js:19884:5)
