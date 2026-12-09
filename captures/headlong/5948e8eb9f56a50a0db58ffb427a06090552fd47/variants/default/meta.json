@@ -1,0 +1,78 @@
+{
+  "agent_id": "headlong",
+  "agent": "Headlong",
+  "package": "laude-institute/headlong",
+  "source_runtime": {
+    "project": ".",
+    "state": "none",
+    "extra_requirements": [],
+    "dependency_groups": [],
+    "requirement_files": [],
+    "python_dependencies": [],
+    "workspace_package": null,
+    "build_commands": []
+  },
+  "version": "5948e8eb9f56a50a0db58ffb427a06090552fd47",
+  "variant": {
+    "id": "default",
+    "label": "Native monolith · synchronous manual wake",
+    "dimensions": {
+      "entry": "thinkers step monolith",
+      "environment": "local",
+      "max_iterations": "1",
+      "action_protocol": "fenced Bash embedded in prompt"
+    }
+  },
+  "requested": {
+    "entry": "thinkers step monolith",
+    "environment": "local",
+    "max_iterations": "1",
+    "action_protocol": "fenced Bash embedded in prompt"
+  },
+  "observed": {
+    "model": "claude-opus-4-7"
+  },
+  "published_at": null,
+  "tarball_url": "https://github.com/laude-institute/headlong/archive/5948e8eb9f56a50a0db58ffb427a06090552fd47.tar.gz",
+  "binary_version": "5948e8eb9f56a50a0db58ffb427a06090552fd47",
+  "captured_at": "2026-12-09T15:35:25.670811+00:00",
+  "capture_host": {
+    "platform": "Linux",
+    "architecture": "x86_64",
+    "runner": "github-actions",
+    "workflow": "Capture prompts",
+    "run_id": "48335375678",
+    "run_attempt": "1",
+    "job": "capture",
+    "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/48335375678"
+  },
+  "tap_client": "bash",
+  "target": "claude-tap capture-only",
+  "client_exit_code": 0,
+  "client_log": "client.log",
+  "duration_seconds": 4.199,
+  "command": [
+    "python",
+    "-m",
+    "claude_tap",
+    "run",
+    "bash",
+    "--no-yolo",
+    "--export-prompt",
+    "prompt.md",
+    "--no-live",
+    "--no-open",
+    "--no-update-check",
+    "--output-dir",
+    ".tap",
+    "--mode",
+    "forward",
+    "--",
+    "-c",
+    ". \"$HEADLONG_HOME/identities/phistory/activate\"; thinkers step monolith"
+  ],
+  "capture_environment": {
+    "SHELLM_THINKER_ENV": "local",
+    "SHELLM_MAX_ITERATIONS": "1"
+  }
+}
