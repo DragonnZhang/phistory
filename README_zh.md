@@ -10,7 +10,7 @@ Phistory 追踪 Claude Code、Codex、Qwen Code、Qoder CLI、DeepSeek Harness�
 
 [Harness 源码归档](sources.html)保存 95 项调研中新增项目的提示词模板、装配代码与工具声明，保留完整原文件和来源，单独展示，不与真实请求捕获混用。
 
-> 每天自动检查新版本，归档最近更新于 **2026-12-09 16:16 UTC**。
+> 每天自动检查新版本，归档最近更新于 **2026-12-10 04:33 UTC**。
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -92,7 +92,7 @@ uv run phistory render-site
 
 ## 抓取状态
 
-最近抓取更新：2026-12-09 16:16 UTC
+最近抓取更新：2026-12-10 04:33 UTC
 
 | Agent | 最新版本 | 版本数 | 快照数 | 最近抓取 |
 | --- | --- | ---: | ---: | --- |
@@ -103,10 +103,10 @@ uv run phistory render-site
 | Grok Build | [1.0.106 - 2026-12-06](captures/grok/1.0.106/variants/default/prompt.md) | 153 | 153 | 2026-12-08 13:39 UTC |
 | MiniMax Code | [3.1.24 - 2026-12-05](captures/minimax-code/3.1.24/variants/default/prompt.md) | 60 | 60 | 2026-12-06 10:48 UTC |
 | Kimi Code | [2.9.1 - 2026-12-07](captures/kimi-code/2.9.1/variants/default/prompt.md) | 101 | 101 | 2026-12-08 04:31 UTC |
-| Qwen Code | [0.29.7 - 2026-12-08](captures/qwen-code/0.29.7/variants/default/prompt.md) | 168 | 168 | 2026-12-09 15:24 UTC |
+| Qwen Code | [0.29.8 - 2026-12-09](captures/qwen-code/0.29.8/variants/default/prompt.md) | 169 | 169 | 2026-12-10 04:33 UTC |
 | Qoder CLI | [1.1.109 - 2026-12-09](captures/qoder/1.1.109/variants/default/prompt.md) | 218 | 218 | 2026-12-09 16:16 UTC |
 | MiMo Code | [0.1.17 - 2026-11-13](captures/mimo/0.1.17/variants/default/prompt.md) | 17 | 17 | 2026-11-13 09:55 UTC |
-| OpenClaw | [2026.12.6 - 2026-12-09](captures/openclaw/2026.12.6/variants/default/prompt.md) | 109 | 109 | 2026-12-09 15:25 UTC |
+| OpenClaw | [2026.12.7 - 2026-12-09](captures/openclaw/2026.12.7/variants/default/prompt.md) | 110 | 110 | 2026-12-10 04:33 UTC |
 | Hermes Agent | [v1.0.0 - 2026-12-08](captures/hermes/v1.0.0/variants/default/prompt.md) | 52 | 52 | 2026-12-08 13:41 UTC |
 | Kimi CLI | [1.51.0 - 2026-09-21](captures/kimi/1.51.0/variants/default/prompt.md) | 23 | 23 | 2026-09-22 07:56 UTC |
 | opencode | [1.19.6 - 2026-11-17](captures/opencode/1.19.6/variants/default/prompt.md) | 125 | 125 | 2026-11-17 11:03 UTC |
