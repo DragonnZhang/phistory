@@ -1,0 +1,65 @@
+{
+  "agent_id": "crush",
+  "agent": "Crush",
+  "package": "@charmland/crush",
+  "version": "1.0.0",
+  "variant": {
+    "id": "default",
+    "label": "Default · configured OpenAI",
+    "dimensions": {
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  },
+  "requested": {
+    "provider": "openai",
+    "model": "gpt-4.1"
+  },
+  "observed": {
+    "model": "gpt-4.1",
+    "tool_count": 27
+  },
+  "published_at": "2026-12-10T15:45:52.481Z",
+  "tarball_url": "https://registry.npmjs.org/@charmland/crush/-/crush-1.0.0.tgz",
+  "binary_version": "crush version v1.0.0",
+  "captured_at": "2026-12-10T17:14:26.381232+00:00",
+  "capture_host": {
+    "platform": "Linux",
+    "architecture": "x86_64",
+    "runner": "github-actions",
+    "workflow": "Capture prompts",
+    "run_id": "48601310493",
+    "run_attempt": "1",
+    "job": "capture",
+    "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/48601310493"
+  },
+  "tap_client": "crush",
+  "target": "claude-tap capture-only",
+  "client_exit_code": 0,
+  "client_log": "client.log",
+  "duration_seconds": 31.472,
+  "command": [
+    "python",
+    "-m",
+    "claude_tap",
+    "run",
+    "crush",
+    "--no-yolo",
+    "--export-prompt",
+    "prompt.md",
+    "--no-live",
+    "--no-open",
+    "--no-update-check",
+    "--output-dir",
+    ".tap",
+    "--mode",
+    "forward",
+    "--",
+    "run",
+    "Reply with one short sentence."
+  ],
+  "capture_environment": {
+    "CRUSH_DISABLE_PROVIDER_AUTO_UPDATE": "1",
+    "CRUSH_DISABLE_METRICS": "1"
+  }
+}
