@@ -64,6 +64,7 @@ def test_prerelease_capture_floor_allows_the_following_stable_release():
     [
         ("claude-code", "official-sonnet-5-5", "2.1.283", "2.1.284"),
         ("claude-code", "official-haiku-5-5", "2.1.292", "2.1.293"),
+        ("codex", "gpt-6.3-astra", "0.177.1", "0.177.3"),
         ("codex", "gpt-6.2-astra", "0.169.0", "0.170.0"),
         ("codex", "gpt-6.2-sol", "0.169.0", "0.170.0"),
         ("codex", "gpt-6.1-sol", "0.159.0", "0.159.1"),

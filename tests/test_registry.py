@@ -145,6 +145,7 @@ def test_get_agent_has_capture_contract():
     assert "--model" not in agent.default_variant.run_args
     assert [(variant.id, variant.dimensions) for variant in agent.variants] == [
         ("non-official", {"model": "qwen3-coder-plus", "model_family": "non-official"}),
+        ("gpt-6.3-astra", {"model": "gpt-6.3-astra"}),
         ("gpt-6.2-astra", {"model": "gpt-6.2-astra"}),
         ("gpt-6.2-sol", {"model": "gpt-6.2-sol"}),
         ("gpt-6.1-sol", {"model": "gpt-6.1-sol"}),
@@ -159,6 +160,7 @@ def test_get_agent_has_capture_contract():
     ]
     assert {variant.id: variant.min_version for variant in agent.variants} == {
         "non-official": None,
+        "gpt-6.3-astra": "0.177.3",
         "gpt-6.2-astra": "0.170.0",
         "gpt-6.2-sol": "0.170.0",
         "gpt-6.1-sol": "0.159.1",

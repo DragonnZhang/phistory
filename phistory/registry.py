@@ -397,6 +397,22 @@ CODEX = AgentSpec(
             dimensions={"model": "qwen3-coder-plus", "model_family": "non-official"},
         ),
         _variant(
+            "gpt-6.3-astra",
+            "GPT-6.3 Astra",
+            (
+                "--no-yolo",
+                "--",
+                "exec",
+                "Reply with one short sentence.",
+                "--model",
+                "gpt-6.3-astra",
+                "--skip-git-repo-check",
+                "--json",
+            ),
+            dimensions={"model": "gpt-6.3-astra"},
+            min_version="0.177.3",
+        ),
+        _variant(
             "gpt-6.2-astra",
             "GPT-6.2 Astra",
             (
