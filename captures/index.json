@@ -1,7 +1,7 @@
 {
   "description": "Phistory automatically archives versioned system prompt snapshots from agent CLIs like Claude Code, Codex, Qwen Code, Qoder CLI, DeepSeek Harness, Antigravity, Grok Build, MiniMax Code, Kimi Code, MiMo Code, OpenClaw, Hermes, Kimi CLI, opencode, Pi, and Oh My Pi.",
   "site": "https://phistory.cc/",
-  "updated_at": "2026-12-12T06:31:07.902000Z",
+  "updated_at": "2026-12-12T06:36:31.291175Z",
   "agents": [
     {
       "agent_id": "claude-code",
@@ -15,11 +15,11 @@
     {
       "agent_id": "codex",
       "agent": "Codex CLI",
-      "latest_version": "0.177.1",
-      "latest_published_at": "2026-12-11T05:58:30.233Z",
-      "latest_captured_at": "2026-12-11T18:37:26.802423+00:00",
-      "versions": 121,
-      "snapshots": 651
+      "latest_version": "0.177.3",
+      "latest_published_at": "2026-12-11T23:31:13.381Z",
+      "latest_captured_at": "2026-12-12T06:34:30.017660+00:00",
+      "versions": 125,
+      "snapshots": 704
     },
     {
       "agent_id": "dsh",
@@ -85384,6 +85384,285 @@
     {
       "agent_id": "codex",
       "agent": "Codex CLI",
+      "version": "0.177.3",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "model": "gpt-6.3-astra",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T23:31:13.381Z",
+      "captured_at": "2026-12-12T06:34:30.017660+00:00",
+      "prompt": "captures/codex/0.177.3/variants/default/prompt.md",
+      "trace": "captures/codex/0.177.3/variants/default/trace.jsonl",
+      "meta": "captures/codex/0.177.3/variants/default/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.3",
+      "variant_id": "non-official",
+      "variant_label": "Non-official · Qwen3 Coder Plus",
+      "variant_dimensions": {
+        "model": "qwen3-coder-plus",
+        "model_family": "non-official"
+      },
+      "observed": {
+        "model": "qwen3-coder-plus",
+        "tool_count": 18
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T23:31:13.381Z",
+      "captured_at": "2026-12-12T06:34:31.743893+00:00",
+      "prompt": "captures/codex/0.177.3/variants/non-official/prompt.md",
+      "trace": "captures/codex/0.177.3/variants/non-official/trace.jsonl",
+      "meta": "captures/codex/0.177.3/variants/non-official/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.3",
+      "variant_id": "gpt-6.3-astra",
+      "variant_label": "GPT-6.3 Astra",
+      "variant_dimensions": {
+        "model": "gpt-6.3-astra"
+      },
+      "observed": {
+        "model": "gpt-6.3-astra",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T23:31:13.381Z",
+      "captured_at": "2026-12-12T06:34:33.550027+00:00",
+      "prompt": "captures/codex/0.177.3/variants/gpt-6.3-astra/prompt.md",
+      "trace": "captures/codex/0.177.3/variants/gpt-6.3-astra/trace.jsonl",
+      "meta": "captures/codex/0.177.3/variants/gpt-6.3-astra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.3",
+      "variant_id": "gpt-6.2-sol",
+      "variant_label": "GPT-6.2 Sol",
+      "variant_dimensions": {
+        "model": "gpt-6.2-sol"
+      },
+      "observed": {
+        "model": "gpt-6.2-sol",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T23:31:13.381Z",
+      "captured_at": "2026-12-12T06:34:40.014278+00:00",
+      "prompt": "captures/codex/0.177.3/variants/gpt-6.2-sol/prompt.md",
+      "trace": "captures/codex/0.177.3/variants/gpt-6.2-sol/trace.jsonl",
+      "meta": "captures/codex/0.177.3/variants/gpt-6.2-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.3",
+      "variant_id": "gpt-6.2-astra",
+      "variant_label": "GPT-6.2 Astra",
+      "variant_dimensions": {
+        "model": "gpt-6.2-astra"
+      },
+      "observed": {
+        "model": "gpt-6.2-astra",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T23:31:13.381Z",
+      "captured_at": "2026-12-12T06:34:35.311473+00:00",
+      "prompt": "captures/codex/0.177.3/variants/gpt-6.2-astra/prompt.md",
+      "trace": "captures/codex/0.177.3/variants/gpt-6.2-astra/trace.jsonl",
+      "meta": "captures/codex/0.177.3/variants/gpt-6.2-astra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.3",
+      "variant_id": "gpt-6.1-terra",
+      "variant_label": "GPT-6.1 Terra",
+      "variant_dimensions": {
+        "model": "gpt-6.1-terra"
+      },
+      "observed": {
+        "model": "gpt-6.1-terra",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T23:31:13.381Z",
+      "captured_at": "2026-12-12T06:34:43.804926+00:00",
+      "prompt": "captures/codex/0.177.3/variants/gpt-6.1-terra/prompt.md",
+      "trace": "captures/codex/0.177.3/variants/gpt-6.1-terra/trace.jsonl",
+      "meta": "captures/codex/0.177.3/variants/gpt-6.1-terra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.3",
+      "variant_id": "gpt-6.1-sol",
+      "variant_label": "GPT-6.1 Sol",
+      "variant_dimensions": {
+        "model": "gpt-6.1-sol"
+      },
+      "observed": {
+        "model": "gpt-6.1-sol",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T23:31:13.381Z",
+      "captured_at": "2026-12-12T06:34:41.902382+00:00",
+      "prompt": "captures/codex/0.177.3/variants/gpt-6.1-sol/prompt.md",
+      "trace": "captures/codex/0.177.3/variants/gpt-6.1-sol/trace.jsonl",
+      "meta": "captures/codex/0.177.3/variants/gpt-6.1-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.3",
+      "variant_id": "gpt-6-sol",
+      "variant_label": "GPT-6 Sol",
+      "variant_dimensions": {
+        "model": "gpt-6-sol"
+      },
+      "observed": {
+        "model": "gpt-6-sol",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T23:31:13.381Z",
+      "captured_at": "2026-12-12T06:34:47.352001+00:00",
+      "prompt": "captures/codex/0.177.3/variants/gpt-6-sol/prompt.md",
+      "trace": "captures/codex/0.177.3/variants/gpt-6-sol/trace.jsonl",
+      "meta": "captures/codex/0.177.3/variants/gpt-6-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.3",
+      "variant_id": "gpt-6-luna",
+      "variant_label": "GPT-6 Luna",
+      "variant_dimensions": {
+        "model": "gpt-6-luna"
+      },
+      "observed": {
+        "model": "gpt-6-luna",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T23:31:13.381Z",
+      "captured_at": "2026-12-12T06:34:49.099013+00:00",
+      "prompt": "captures/codex/0.177.3/variants/gpt-6-luna/prompt.md",
+      "trace": "captures/codex/0.177.3/variants/gpt-6-luna/trace.jsonl",
+      "meta": "captures/codex/0.177.3/variants/gpt-6-luna/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.3",
+      "variant_id": "gpt-6-astra",
+      "variant_label": "GPT-6 Astra",
+      "variant_dimensions": {
+        "model": "gpt-6-astra"
+      },
+      "observed": {
+        "model": "gpt-6-astra",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T23:31:13.381Z",
+      "captured_at": "2026-12-12T06:34:45.554412+00:00",
+      "prompt": "captures/codex/0.177.3/variants/gpt-6-astra/prompt.md",
+      "trace": "captures/codex/0.177.3/variants/gpt-6-astra/trace.jsonl",
+      "meta": "captures/codex/0.177.3/variants/gpt-6-astra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.3",
+      "variant_id": "gpt-5.6-terra",
+      "variant_label": "GPT-5.6 Terra",
+      "variant_dimensions": {
+        "model": "gpt-5.6-terra"
+      },
+      "observed": {
+        "model": "gpt-5.6-terra",
+        "tool_count": 9
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T23:31:13.381Z",
+      "captured_at": "2026-12-12T06:34:52.622165+00:00",
+      "prompt": "captures/codex/0.177.3/variants/gpt-5.6-terra/prompt.md",
+      "trace": "captures/codex/0.177.3/variants/gpt-5.6-terra/trace.jsonl",
+      "meta": "captures/codex/0.177.3/variants/gpt-5.6-terra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.3",
+      "variant_id": "gpt-5.6-sol",
+      "variant_label": "GPT-5.6 Sol",
+      "variant_dimensions": {
+        "model": "gpt-5.6-sol"
+      },
+      "observed": {
+        "model": "gpt-5.6-sol",
+        "tool_count": 9
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T23:31:13.381Z",
+      "captured_at": "2026-12-12T06:34:50.860761+00:00",
+      "prompt": "captures/codex/0.177.3/variants/gpt-5.6-sol/prompt.md",
+      "trace": "captures/codex/0.177.3/variants/gpt-5.6-sol/trace.jsonl",
+      "meta": "captures/codex/0.177.3/variants/gpt-5.6-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.3",
+      "variant_id": "gpt-5.6-luna",
+      "variant_label": "GPT-5.6 Luna",
+      "variant_dimensions": {
+        "model": "gpt-5.6-luna"
+      },
+      "observed": {
+        "model": "gpt-5.6-luna",
+        "tool_count": 2
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T23:31:13.381Z",
+      "captured_at": "2026-12-12T06:34:54.336076+00:00",
+      "prompt": "captures/codex/0.177.3/variants/gpt-5.6-luna/prompt.md",
+      "trace": "captures/codex/0.177.3/variants/gpt-5.6-luna/trace.jsonl",
+      "meta": "captures/codex/0.177.3/variants/gpt-5.6-luna/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.3",
+      "variant_id": "gpt-5.5",
+      "variant_label": "GPT-5.5",
+      "variant_dimensions": {
+        "model": "gpt-5.5"
+      },
+      "observed": {
+        "model": "gpt-5.5",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T23:31:13.381Z",
+      "captured_at": "2026-12-12T06:34:56.159559+00:00",
+      "prompt": "captures/codex/0.177.3/variants/gpt-5.5/prompt.md",
+      "trace": "captures/codex/0.177.3/variants/gpt-5.5/trace.jsonl",
+      "meta": "captures/codex/0.177.3/variants/gpt-5.5/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
       "version": "0.177.1",
       "variant_id": "default",
       "variant_label": "Default",
@@ -85639,6 +85918,783 @@
       "prompt": "captures/codex/0.177.1/variants/gpt-5.5/prompt.md",
       "trace": "captures/codex/0.177.1/variants/gpt-5.5/trace.jsonl",
       "meta": "captures/codex/0.177.1/variants/gpt-5.5/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.0",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "model": "gpt-6.2-sol",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T00:37:24.385Z",
+      "captured_at": "2026-12-12T06:35:03.219912+00:00",
+      "prompt": "captures/codex/0.177.0/variants/default/prompt.md",
+      "trace": "captures/codex/0.177.0/variants/default/trace.jsonl",
+      "meta": "captures/codex/0.177.0/variants/default/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.0",
+      "variant_id": "non-official",
+      "variant_label": "Non-official · Qwen3 Coder Plus",
+      "variant_dimensions": {
+        "model": "qwen3-coder-plus",
+        "model_family": "non-official"
+      },
+      "observed": {
+        "model": "qwen3-coder-plus",
+        "tool_count": 18
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T00:37:24.385Z",
+      "captured_at": "2026-12-12T06:35:06.592714+00:00",
+      "prompt": "captures/codex/0.177.0/variants/non-official/prompt.md",
+      "trace": "captures/codex/0.177.0/variants/non-official/trace.jsonl",
+      "meta": "captures/codex/0.177.0/variants/non-official/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.0",
+      "variant_id": "gpt-6.2-sol",
+      "variant_label": "GPT-6.2 Sol",
+      "variant_dimensions": {
+        "model": "gpt-6.2-sol"
+      },
+      "observed": {
+        "model": "gpt-6.2-sol",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T00:37:24.385Z",
+      "captured_at": "2026-12-12T06:35:12.825549+00:00",
+      "prompt": "captures/codex/0.177.0/variants/gpt-6.2-sol/prompt.md",
+      "trace": "captures/codex/0.177.0/variants/gpt-6.2-sol/trace.jsonl",
+      "meta": "captures/codex/0.177.0/variants/gpt-6.2-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.0",
+      "variant_id": "gpt-6.2-astra",
+      "variant_label": "GPT-6.2 Astra",
+      "variant_dimensions": {
+        "model": "gpt-6.2-astra"
+      },
+      "observed": {
+        "model": "gpt-6.2-astra",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T00:37:24.385Z",
+      "captured_at": "2026-12-12T06:35:11.068001+00:00",
+      "prompt": "captures/codex/0.177.0/variants/gpt-6.2-astra/prompt.md",
+      "trace": "captures/codex/0.177.0/variants/gpt-6.2-astra/trace.jsonl",
+      "meta": "captures/codex/0.177.0/variants/gpt-6.2-astra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.0",
+      "variant_id": "gpt-6.1-terra",
+      "variant_label": "GPT-6.1 Terra",
+      "variant_dimensions": {
+        "model": "gpt-6.1-terra"
+      },
+      "observed": {
+        "model": "gpt-6.1-terra",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T00:37:24.385Z",
+      "captured_at": "2026-12-12T06:35:16.386253+00:00",
+      "prompt": "captures/codex/0.177.0/variants/gpt-6.1-terra/prompt.md",
+      "trace": "captures/codex/0.177.0/variants/gpt-6.1-terra/trace.jsonl",
+      "meta": "captures/codex/0.177.0/variants/gpt-6.1-terra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.0",
+      "variant_id": "gpt-6.1-sol",
+      "variant_label": "GPT-6.1 Sol",
+      "variant_dimensions": {
+        "model": "gpt-6.1-sol"
+      },
+      "observed": {
+        "model": "gpt-6.1-sol",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T00:37:24.385Z",
+      "captured_at": "2026-12-12T06:35:14.602968+00:00",
+      "prompt": "captures/codex/0.177.0/variants/gpt-6.1-sol/prompt.md",
+      "trace": "captures/codex/0.177.0/variants/gpt-6.1-sol/trace.jsonl",
+      "meta": "captures/codex/0.177.0/variants/gpt-6.1-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.0",
+      "variant_id": "gpt-6-sol",
+      "variant_label": "GPT-6 Sol",
+      "variant_dimensions": {
+        "model": "gpt-6-sol"
+      },
+      "observed": {
+        "model": "gpt-6-sol",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T00:37:24.385Z",
+      "captured_at": "2026-12-12T06:35:19.881558+00:00",
+      "prompt": "captures/codex/0.177.0/variants/gpt-6-sol/prompt.md",
+      "trace": "captures/codex/0.177.0/variants/gpt-6-sol/trace.jsonl",
+      "meta": "captures/codex/0.177.0/variants/gpt-6-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.0",
+      "variant_id": "gpt-6-luna",
+      "variant_label": "GPT-6 Luna",
+      "variant_dimensions": {
+        "model": "gpt-6-luna"
+      },
+      "observed": {
+        "model": "gpt-6-luna",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T00:37:24.385Z",
+      "captured_at": "2026-12-12T06:35:21.640743+00:00",
+      "prompt": "captures/codex/0.177.0/variants/gpt-6-luna/prompt.md",
+      "trace": "captures/codex/0.177.0/variants/gpt-6-luna/trace.jsonl",
+      "meta": "captures/codex/0.177.0/variants/gpt-6-luna/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.0",
+      "variant_id": "gpt-6-astra",
+      "variant_label": "GPT-6 Astra",
+      "variant_dimensions": {
+        "model": "gpt-6-astra"
+      },
+      "observed": {
+        "model": "gpt-6-astra",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T00:37:24.385Z",
+      "captured_at": "2026-12-12T06:35:18.108985+00:00",
+      "prompt": "captures/codex/0.177.0/variants/gpt-6-astra/prompt.md",
+      "trace": "captures/codex/0.177.0/variants/gpt-6-astra/trace.jsonl",
+      "meta": "captures/codex/0.177.0/variants/gpt-6-astra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.0",
+      "variant_id": "gpt-5.6-terra",
+      "variant_label": "GPT-5.6 Terra",
+      "variant_dimensions": {
+        "model": "gpt-5.6-terra"
+      },
+      "observed": {
+        "model": "gpt-5.6-terra",
+        "tool_count": 9
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T00:37:24.385Z",
+      "captured_at": "2026-12-12T06:35:27.190377+00:00",
+      "prompt": "captures/codex/0.177.0/variants/gpt-5.6-terra/prompt.md",
+      "trace": "captures/codex/0.177.0/variants/gpt-5.6-terra/trace.jsonl",
+      "meta": "captures/codex/0.177.0/variants/gpt-5.6-terra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.0",
+      "variant_id": "gpt-5.6-sol",
+      "variant_label": "GPT-5.6 Sol",
+      "variant_dimensions": {
+        "model": "gpt-5.6-sol"
+      },
+      "observed": {
+        "model": "gpt-5.6-sol",
+        "tool_count": 9
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T00:37:24.385Z",
+      "captured_at": "2026-12-12T06:35:25.330567+00:00",
+      "prompt": "captures/codex/0.177.0/variants/gpt-5.6-sol/prompt.md",
+      "trace": "captures/codex/0.177.0/variants/gpt-5.6-sol/trace.jsonl",
+      "meta": "captures/codex/0.177.0/variants/gpt-5.6-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.0",
+      "variant_id": "gpt-5.6-luna",
+      "variant_label": "GPT-5.6 Luna",
+      "variant_dimensions": {
+        "model": "gpt-5.6-luna"
+      },
+      "observed": {
+        "model": "gpt-5.6-luna",
+        "tool_count": 2
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T00:37:24.385Z",
+      "captured_at": "2026-12-12T06:35:28.933364+00:00",
+      "prompt": "captures/codex/0.177.0/variants/gpt-5.6-luna/prompt.md",
+      "trace": "captures/codex/0.177.0/variants/gpt-5.6-luna/trace.jsonl",
+      "meta": "captures/codex/0.177.0/variants/gpt-5.6-luna/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.0",
+      "variant_id": "gpt-5.5",
+      "variant_label": "GPT-5.5",
+      "variant_dimensions": {
+        "model": "gpt-5.5"
+      },
+      "observed": {
+        "model": "gpt-5.5",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T00:37:24.385Z",
+      "captured_at": "2026-12-12T06:35:31.416497+00:00",
+      "prompt": "captures/codex/0.177.0/variants/gpt-5.5/prompt.md",
+      "trace": "captures/codex/0.177.0/variants/gpt-5.5/trace.jsonl",
+      "meta": "captures/codex/0.177.0/variants/gpt-5.5/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.1",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "model": "gpt-6.2-sol",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T04:51:01.721Z",
+      "captured_at": "2026-12-12T06:35:37.901171+00:00",
+      "prompt": "captures/codex/0.176.1/variants/default/prompt.md",
+      "trace": "captures/codex/0.176.1/variants/default/trace.jsonl",
+      "meta": "captures/codex/0.176.1/variants/default/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.1",
+      "variant_id": "non-official",
+      "variant_label": "Non-official · Qwen3 Coder Plus",
+      "variant_dimensions": {
+        "model": "qwen3-coder-plus",
+        "model_family": "non-official"
+      },
+      "observed": {
+        "model": "qwen3-coder-plus",
+        "tool_count": 18
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T04:51:01.721Z",
+      "captured_at": "2026-12-12T06:35:39.681748+00:00",
+      "prompt": "captures/codex/0.176.1/variants/non-official/prompt.md",
+      "trace": "captures/codex/0.176.1/variants/non-official/trace.jsonl",
+      "meta": "captures/codex/0.176.1/variants/non-official/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.1",
+      "variant_id": "gpt-6.2-sol",
+      "variant_label": "GPT-6.2 Sol",
+      "variant_dimensions": {
+        "model": "gpt-6.2-sol"
+      },
+      "observed": {
+        "model": "gpt-6.2-sol",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T04:51:01.721Z",
+      "captured_at": "2026-12-12T06:35:43.281423+00:00",
+      "prompt": "captures/codex/0.176.1/variants/gpt-6.2-sol/prompt.md",
+      "trace": "captures/codex/0.176.1/variants/gpt-6.2-sol/trace.jsonl",
+      "meta": "captures/codex/0.176.1/variants/gpt-6.2-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.1",
+      "variant_id": "gpt-6.2-astra",
+      "variant_label": "GPT-6.2 Astra",
+      "variant_dimensions": {
+        "model": "gpt-6.2-astra"
+      },
+      "observed": {
+        "model": "gpt-6.2-astra",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T04:51:01.721Z",
+      "captured_at": "2026-12-12T06:35:41.498361+00:00",
+      "prompt": "captures/codex/0.176.1/variants/gpt-6.2-astra/prompt.md",
+      "trace": "captures/codex/0.176.1/variants/gpt-6.2-astra/trace.jsonl",
+      "meta": "captures/codex/0.176.1/variants/gpt-6.2-astra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.1",
+      "variant_id": "gpt-6.1-terra",
+      "variant_label": "GPT-6.1 Terra",
+      "variant_dimensions": {
+        "model": "gpt-6.1-terra"
+      },
+      "observed": {
+        "model": "gpt-6.1-terra",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T04:51:01.721Z",
+      "captured_at": "2026-12-12T06:35:47.210184+00:00",
+      "prompt": "captures/codex/0.176.1/variants/gpt-6.1-terra/prompt.md",
+      "trace": "captures/codex/0.176.1/variants/gpt-6.1-terra/trace.jsonl",
+      "meta": "captures/codex/0.176.1/variants/gpt-6.1-terra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.1",
+      "variant_id": "gpt-6.1-sol",
+      "variant_label": "GPT-6.1 Sol",
+      "variant_dimensions": {
+        "model": "gpt-6.1-sol"
+      },
+      "observed": {
+        "model": "gpt-6.1-sol",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T04:51:01.721Z",
+      "captured_at": "2026-12-12T06:35:45.166231+00:00",
+      "prompt": "captures/codex/0.176.1/variants/gpt-6.1-sol/prompt.md",
+      "trace": "captures/codex/0.176.1/variants/gpt-6.1-sol/trace.jsonl",
+      "meta": "captures/codex/0.176.1/variants/gpt-6.1-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.1",
+      "variant_id": "gpt-6-sol",
+      "variant_label": "GPT-6 Sol",
+      "variant_dimensions": {
+        "model": "gpt-6-sol"
+      },
+      "observed": {
+        "model": "gpt-6-sol",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T04:51:01.721Z",
+      "captured_at": "2026-12-12T06:35:50.826206+00:00",
+      "prompt": "captures/codex/0.176.1/variants/gpt-6-sol/prompt.md",
+      "trace": "captures/codex/0.176.1/variants/gpt-6-sol/trace.jsonl",
+      "meta": "captures/codex/0.176.1/variants/gpt-6-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.1",
+      "variant_id": "gpt-6-luna",
+      "variant_label": "GPT-6 Luna",
+      "variant_dimensions": {
+        "model": "gpt-6-luna"
+      },
+      "observed": {
+        "model": "gpt-6-luna",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T04:51:01.721Z",
+      "captured_at": "2026-12-12T06:35:52.673024+00:00",
+      "prompt": "captures/codex/0.176.1/variants/gpt-6-luna/prompt.md",
+      "trace": "captures/codex/0.176.1/variants/gpt-6-luna/trace.jsonl",
+      "meta": "captures/codex/0.176.1/variants/gpt-6-luna/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.1",
+      "variant_id": "gpt-6-astra",
+      "variant_label": "GPT-6 Astra",
+      "variant_dimensions": {
+        "model": "gpt-6-astra"
+      },
+      "observed": {
+        "model": "gpt-6-astra",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T04:51:01.721Z",
+      "captured_at": "2026-12-12T06:35:48.992014+00:00",
+      "prompt": "captures/codex/0.176.1/variants/gpt-6-astra/prompt.md",
+      "trace": "captures/codex/0.176.1/variants/gpt-6-astra/trace.jsonl",
+      "meta": "captures/codex/0.176.1/variants/gpt-6-astra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.1",
+      "variant_id": "gpt-5.6-terra",
+      "variant_label": "GPT-5.6 Terra",
+      "variant_dimensions": {
+        "model": "gpt-5.6-terra"
+      },
+      "observed": {
+        "model": "gpt-5.6-terra",
+        "tool_count": 9
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T04:51:01.721Z",
+      "captured_at": "2026-12-12T06:35:56.284591+00:00",
+      "prompt": "captures/codex/0.176.1/variants/gpt-5.6-terra/prompt.md",
+      "trace": "captures/codex/0.176.1/variants/gpt-5.6-terra/trace.jsonl",
+      "meta": "captures/codex/0.176.1/variants/gpt-5.6-terra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.1",
+      "variant_id": "gpt-5.6-sol",
+      "variant_label": "GPT-5.6 Sol",
+      "variant_dimensions": {
+        "model": "gpt-5.6-sol"
+      },
+      "observed": {
+        "model": "gpt-5.6-sol",
+        "tool_count": 9
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T04:51:01.721Z",
+      "captured_at": "2026-12-12T06:35:54.392531+00:00",
+      "prompt": "captures/codex/0.176.1/variants/gpt-5.6-sol/prompt.md",
+      "trace": "captures/codex/0.176.1/variants/gpt-5.6-sol/trace.jsonl",
+      "meta": "captures/codex/0.176.1/variants/gpt-5.6-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.1",
+      "variant_id": "gpt-5.6-luna",
+      "variant_label": "GPT-5.6 Luna",
+      "variant_dimensions": {
+        "model": "gpt-5.6-luna"
+      },
+      "observed": {
+        "model": "gpt-5.6-luna",
+        "tool_count": 2
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T04:51:01.721Z",
+      "captured_at": "2026-12-12T06:35:58.018775+00:00",
+      "prompt": "captures/codex/0.176.1/variants/gpt-5.6-luna/prompt.md",
+      "trace": "captures/codex/0.176.1/variants/gpt-5.6-luna/trace.jsonl",
+      "meta": "captures/codex/0.176.1/variants/gpt-5.6-luna/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.1",
+      "variant_id": "gpt-5.5",
+      "variant_label": "GPT-5.5",
+      "variant_dimensions": {
+        "model": "gpt-5.5"
+      },
+      "observed": {
+        "model": "gpt-5.5",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-11T04:51:01.721Z",
+      "captured_at": "2026-12-12T06:35:59.789143+00:00",
+      "prompt": "captures/codex/0.176.1/variants/gpt-5.5/prompt.md",
+      "trace": "captures/codex/0.176.1/variants/gpt-5.5/trace.jsonl",
+      "meta": "captures/codex/0.176.1/variants/gpt-5.5/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.0",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "model": "gpt-6.2-sol",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-10T19:58:49.538Z",
+      "captured_at": "2026-12-12T06:36:06.457271+00:00",
+      "prompt": "captures/codex/0.176.0/variants/default/prompt.md",
+      "trace": "captures/codex/0.176.0/variants/default/trace.jsonl",
+      "meta": "captures/codex/0.176.0/variants/default/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.0",
+      "variant_id": "non-official",
+      "variant_label": "Non-official · Qwen3 Coder Plus",
+      "variant_dimensions": {
+        "model": "qwen3-coder-plus",
+        "model_family": "non-official"
+      },
+      "observed": {
+        "model": "qwen3-coder-plus",
+        "tool_count": 18
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-10T19:58:49.538Z",
+      "captured_at": "2026-12-12T06:36:08.340141+00:00",
+      "prompt": "captures/codex/0.176.0/variants/non-official/prompt.md",
+      "trace": "captures/codex/0.176.0/variants/non-official/trace.jsonl",
+      "meta": "captures/codex/0.176.0/variants/non-official/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.0",
+      "variant_id": "gpt-6.2-sol",
+      "variant_label": "GPT-6.2 Sol",
+      "variant_dimensions": {
+        "model": "gpt-6.2-sol"
+      },
+      "observed": {
+        "model": "gpt-6.2-sol",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-10T19:58:49.538Z",
+      "captured_at": "2026-12-12T06:36:13.640960+00:00",
+      "prompt": "captures/codex/0.176.0/variants/gpt-6.2-sol/prompt.md",
+      "trace": "captures/codex/0.176.0/variants/gpt-6.2-sol/trace.jsonl",
+      "meta": "captures/codex/0.176.0/variants/gpt-6.2-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.0",
+      "variant_id": "gpt-6.2-astra",
+      "variant_label": "GPT-6.2 Astra",
+      "variant_dimensions": {
+        "model": "gpt-6.2-astra"
+      },
+      "observed": {
+        "model": "gpt-6.2-astra",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-10T19:58:49.538Z",
+      "captured_at": "2026-12-12T06:36:11.037372+00:00",
+      "prompt": "captures/codex/0.176.0/variants/gpt-6.2-astra/prompt.md",
+      "trace": "captures/codex/0.176.0/variants/gpt-6.2-astra/trace.jsonl",
+      "meta": "captures/codex/0.176.0/variants/gpt-6.2-astra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.0",
+      "variant_id": "gpt-6.1-terra",
+      "variant_label": "GPT-6.1 Terra",
+      "variant_dimensions": {
+        "model": "gpt-6.1-terra"
+      },
+      "observed": {
+        "model": "gpt-6.1-terra",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-10T19:58:49.538Z",
+      "captured_at": "2026-12-12T06:36:17.247341+00:00",
+      "prompt": "captures/codex/0.176.0/variants/gpt-6.1-terra/prompt.md",
+      "trace": "captures/codex/0.176.0/variants/gpt-6.1-terra/trace.jsonl",
+      "meta": "captures/codex/0.176.0/variants/gpt-6.1-terra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.0",
+      "variant_id": "gpt-6.1-sol",
+      "variant_label": "GPT-6.1 Sol",
+      "variant_dimensions": {
+        "model": "gpt-6.1-sol"
+      },
+      "observed": {
+        "model": "gpt-6.1-sol",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-10T19:58:49.538Z",
+      "captured_at": "2026-12-12T06:36:15.495131+00:00",
+      "prompt": "captures/codex/0.176.0/variants/gpt-6.1-sol/prompt.md",
+      "trace": "captures/codex/0.176.0/variants/gpt-6.1-sol/trace.jsonl",
+      "meta": "captures/codex/0.176.0/variants/gpt-6.1-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.0",
+      "variant_id": "gpt-6-sol",
+      "variant_label": "GPT-6 Sol",
+      "variant_dimensions": {
+        "model": "gpt-6-sol"
+      },
+      "observed": {
+        "model": "gpt-6-sol",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-10T19:58:49.538Z",
+      "captured_at": "2026-12-12T06:36:20.745094+00:00",
+      "prompt": "captures/codex/0.176.0/variants/gpt-6-sol/prompt.md",
+      "trace": "captures/codex/0.176.0/variants/gpt-6-sol/trace.jsonl",
+      "meta": "captures/codex/0.176.0/variants/gpt-6-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.0",
+      "variant_id": "gpt-6-luna",
+      "variant_label": "GPT-6 Luna",
+      "variant_dimensions": {
+        "model": "gpt-6-luna"
+      },
+      "observed": {
+        "model": "gpt-6-luna",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-10T19:58:49.538Z",
+      "captured_at": "2026-12-12T06:36:22.546873+00:00",
+      "prompt": "captures/codex/0.176.0/variants/gpt-6-luna/prompt.md",
+      "trace": "captures/codex/0.176.0/variants/gpt-6-luna/trace.jsonl",
+      "meta": "captures/codex/0.176.0/variants/gpt-6-luna/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.0",
+      "variant_id": "gpt-6-astra",
+      "variant_label": "GPT-6 Astra",
+      "variant_dimensions": {
+        "model": "gpt-6-astra"
+      },
+      "observed": {
+        "model": "gpt-6-astra",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-10T19:58:49.538Z",
+      "captured_at": "2026-12-12T06:36:18.990655+00:00",
+      "prompt": "captures/codex/0.176.0/variants/gpt-6-astra/prompt.md",
+      "trace": "captures/codex/0.176.0/variants/gpt-6-astra/trace.jsonl",
+      "meta": "captures/codex/0.176.0/variants/gpt-6-astra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.0",
+      "variant_id": "gpt-5.6-terra",
+      "variant_label": "GPT-5.6 Terra",
+      "variant_dimensions": {
+        "model": "gpt-5.6-terra"
+      },
+      "observed": {
+        "model": "gpt-5.6-terra",
+        "tool_count": 9
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-10T19:58:49.538Z",
+      "captured_at": "2026-12-12T06:36:27.300923+00:00",
+      "prompt": "captures/codex/0.176.0/variants/gpt-5.6-terra/prompt.md",
+      "trace": "captures/codex/0.176.0/variants/gpt-5.6-terra/trace.jsonl",
+      "meta": "captures/codex/0.176.0/variants/gpt-5.6-terra/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.0",
+      "variant_id": "gpt-5.6-sol",
+      "variant_label": "GPT-5.6 Sol",
+      "variant_dimensions": {
+        "model": "gpt-5.6-sol"
+      },
+      "observed": {
+        "model": "gpt-5.6-sol",
+        "tool_count": 9
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-10T19:58:49.538Z",
+      "captured_at": "2026-12-12T06:36:25.481561+00:00",
+      "prompt": "captures/codex/0.176.0/variants/gpt-5.6-sol/prompt.md",
+      "trace": "captures/codex/0.176.0/variants/gpt-5.6-sol/trace.jsonl",
+      "meta": "captures/codex/0.176.0/variants/gpt-5.6-sol/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.0",
+      "variant_id": "gpt-5.6-luna",
+      "variant_label": "GPT-5.6 Luna",
+      "variant_dimensions": {
+        "model": "gpt-5.6-luna"
+      },
+      "observed": {
+        "model": "gpt-5.6-luna",
+        "tool_count": 2
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-10T19:58:49.538Z",
+      "captured_at": "2026-12-12T06:36:29.122604+00:00",
+      "prompt": "captures/codex/0.176.0/variants/gpt-5.6-luna/prompt.md",
+      "trace": "captures/codex/0.176.0/variants/gpt-5.6-luna/trace.jsonl",
+      "meta": "captures/codex/0.176.0/variants/gpt-5.6-luna/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.176.0",
+      "variant_id": "gpt-5.5",
+      "variant_label": "GPT-5.5",
+      "variant_dimensions": {
+        "model": "gpt-5.5"
+      },
+      "observed": {
+        "model": "gpt-5.5",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-10T19:58:49.538Z",
+      "captured_at": "2026-12-12T06:36:31.291175+00:00",
+      "prompt": "captures/codex/0.176.0/variants/gpt-5.5/prompt.md",
+      "trace": "captures/codex/0.176.0/variants/gpt-5.5/trace.jsonl",
+      "meta": "captures/codex/0.176.0/variants/gpt-5.5/meta.json"
     },
     {
       "agent_id": "codex",

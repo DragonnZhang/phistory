@@ -1,0 +1,55 @@
+stdout:
+[claude-tap] Codex CLI target: https://chatgpt.com/backend-api/codex  (auto: Codex ChatGPT OAuth)  protocols: openai
+[claude-tap] capture-only: exporting prompt without calling upstream
+[claude-tap] v0.2.0 listening on http://127.0.0.1:37887
+[claude-tap] trace: /home/runner/work/phistory/phistory/captures/codex/0.176.0/variants/gpt-6.1-sol/.tap/2026-12-12/trace_063614.jsonl
+
+[claude-tap] launching Codex CLI: codex -c model_provider="claude-tap-openai" -c model_providers.claude-tap-openai.name="claude-tap" -c model_providers.claude-tap-openai.base_url="http://127.0.0.1:37887/v1" -c model_providers.claude-tap-openai.wire_api="responses" -c model_providers.claude-tap-openai.requires_openai_auth=true -c model_providers.claude-tap-openai.supports_websockets=false exec Reply with one short sentence. --model gpt-6.1-sol --skip-git-repo-check --json
+[claude-tap] cli args: -c model_provider="claude-tap-openai" -c model_providers.claude-tap-openai.name="claude-tap" -c model_providers.claude-tap-openai.base_url="http://127.0.0.1:37887/v1" -c model_providers.claude-tap-openai.wire_api="responses" -c model_providers.claude-tap-openai.requires_openai_auth=true -c model_providers.claude-tap-openai.supports_websockets=false
+{"type":"thread.started","thread_id":"01a268f7-6a4c-7f20-9f0b-67a2f79997dd"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"captured"}}
+{"type":"turn.completed","usage":{"input_tokens":0,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":0,"reasoning_output_tokens":0}}
+
+[claude-tap] Codex CLI exited with code 0
+exported prompt snapshot to /home/runner/work/phistory/phistory/captures/codex/0.176.0/variants/gpt-6.1-sol/prompt.md
+
+[claude-tap] summary:
+  api_calls:    3
+  trace:        /home/runner/work/phistory/phistory/captures/codex/0.176.0/variants/gpt-6.1-sol/.tap/2026-12-12/trace_063614.jsonl
+  log:          /home/runner/work/phistory/phistory/captures/codex/0.176.0/variants/gpt-6.1-sol/.tap/2026-12-12/trace_063614.log
+  view:         /home/runner/work/phistory/phistory/captures/codex/0.176.0/variants/gpt-6.1-sol/.tap/2026-12-12/trace_063614.html
+  prompt:       /home/runner/work/phistory/phistory/captures/codex/0.176.0/variants/gpt-6.1-sol/prompt.md
+
+stderr:
+WARNING: proceeding, even though we could not create PATH aliases: Cannot create Codex helper binaries because CODEX_HOME resolves to "/tmp/phistory-home-5m222ooj/.codex" under the system temporary directory "/tmp". Set CODEX_HOME to an existing writable directory outside the system temporary directory.
+Reading additional input from stdin...
+2026-12-12T06:36:14.668168Z ERROR codex_login::auth::manager: Failed to refresh token status=401 Unauthorized
+2026-12-12T06:36:14.668217Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.
+2026-12-12T06:36:14.792492Z ERROR codex_login::auth::manager: Failed to refresh token status=401 Unauthorized
+2026-12-12T06:36:14.792529Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.
+2026-12-12T06:36:14.793074Z ERROR codex_login::auth::manager: Failed to refresh token status=401 Unauthorized
+2026-12-12T06:36:14.793096Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.
+2026-12-12T06:36:14.793672Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.
+2026-12-12T06:36:14.793962Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.
+2026-12-12T06:36:14.797629Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.
+2026-12-12T06:36:14.798072Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.
+2026-12-12T06:36:14.831601Z ERROR codex_models_manager::manager: failed to refresh available models: stream disconnected before completion: failed to decode models response: Data at line 1 column 174 (body: 174 bytes)
+2026-12-12T06:36:14.832121Z ERROR codex_models_manager::manager: failed to refresh available models: stream disconnected before completion: failed to decode models response: Data at line 1 column 174 (body: 174 bytes)
+2026-12-12T06:36:14.832652Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.
+2026-12-12T06:36:14.843522Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.
+2026-12-12T06:36:14.844641Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.
+2026-12-12T06:36:14.845573Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.
+2026-12-12T06:36:14.845926Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.
+2026-12-12T06:36:14.848358Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+2026-12-12T06:36:14.852488Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.
+2026-12-12T06:36:14.893074Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.
+2026-12-12T06:36:14.971750Z  WARN codex_mcp_startup: MCP server unavailable server_name="codex_apps" reason="HTTP response error"
+2026-12-12T06:36:14.972184Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.
+2026-12-12T06:36:14.996277Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.
+2026-12-12T06:36:15.125283Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.
+2026-12-12T06:36:15.143855Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.

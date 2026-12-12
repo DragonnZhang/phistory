@@ -1,0 +1,61 @@
+{
+  "agent_id": "codex",
+  "agent": "Codex CLI",
+  "package": "@openai/codex",
+  "version": "0.177.0",
+  "variant": {
+    "id": "gpt-6.1-terra",
+    "label": "GPT-6.1 Terra",
+    "dimensions": {
+      "model": "gpt-6.1-terra"
+    }
+  },
+  "requested": {
+    "model": "gpt-6.1-terra"
+  },
+  "observed": {
+    "model": "gpt-6.1-terra",
+    "tool_count": 11
+  },
+  "published_at": "2026-12-11T00:37:24.385Z",
+  "tarball_url": null,
+  "binary_version": "codex-cli 0.177.0",
+  "captured_at": "2026-12-12T06:35:16.386253+00:00",
+  "capture_host": {
+    "platform": "Linux",
+    "architecture": "x86_64",
+    "runner": "github-actions",
+    "workflow": "Backfill prompt history",
+    "run_id": "48942191176",
+    "run_attempt": "1",
+    "job": "backfill",
+    "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/48942191176"
+  },
+  "tap_client": "codex",
+  "target": "claude-tap capture-only",
+  "client_exit_code": 0,
+  "client_log": "client.log",
+  "duration_seconds": 1.782,
+  "command": [
+    "python",
+    "-m",
+    "claude_tap",
+    "run",
+    "codex",
+    "--no-yolo",
+    "--export-prompt",
+    "prompt.md",
+    "--no-live",
+    "--no-open",
+    "--no-update-check",
+    "--output-dir",
+    ".tap",
+    "--",
+    "exec",
+    "Reply with one short sentence.",
+    "--model",
+    "gpt-6.1-terra",
+    "--skip-git-repo-check",
+    "--json"
+  ]
+}
