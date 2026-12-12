@@ -10,7 +10,7 @@ Phistory 追踪 Claude Code、Codex、Qwen Code、Qoder CLI、DeepSeek Harness�
 
 [Harness 源码归档](sources.html)保存 95 项调研中新增项目的提示词模板、装配代码与工具声明，保留完整原文件和来源，单独展示，不与真实请求捕获混用。
 
-> 每天自动检查新版本，归档最近更新于 **2026-12-12 06:45 UTC**。
+> 每天自动检查新版本，归档最近更新于 **2026-12-12 17:48 UTC**。
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -92,14 +92,14 @@ uv run phistory render-site
 
 ## 抓取状态
 
-最近抓取更新：2026-12-12 06:45 UTC
+最近抓取更新：2026-12-12 17:48 UTC
 
 | Agent | 最新版本 | 版本数 | 快照数 | 最近抓取 |
 | --- | --- | ---: | ---: | --- |
 | Claude Code | [2.1.346 - 2026-12-11](captures/claude-code/2.1.346/variants/default/prompt.md) | 488 | 4106 | 2026-12-12 06:30 UTC |
 | Codex CLI | [0.177.3 - 2026-12-11](captures/codex/0.177.3/variants/default/prompt.md) | 125 | 704 | 2026-12-12 06:34 UTC |
 | DeepSeek Harness | [0.2.2-rc.5 - 2026-11-18](captures/dsh/0.2.2-rc.5/variants/default/prompt.md) | 18 | 99 | 2026-11-19 10:47 UTC |
-| Antigravity CLI | [1.5.29 - 2026-12-11](captures/antigravity/1.5.29/variants/default/prompt.md) | 103 | 103 | 2026-12-11 18:37 UTC |
+| Antigravity CLI | [1.5.30 - 2026-12-12](captures/antigravity/1.5.30/variants/default/prompt.md) | 104 | 104 | 2026-12-12 17:16 UTC |
 | Grok Build | [1.0.106 - 2026-12-06](captures/grok/1.0.106/variants/default/prompt.md) | 153 | 153 | 2026-12-08 13:39 UTC |
 | MiniMax Code | [3.1.26 - 2026-12-11](captures/minimax-code/3.1.26/variants/default/prompt.md) | 61 | 61 | 2026-12-11 18:38 UTC |
 | Kimi Code | [2.10.0 - 2026-12-10](captures/kimi-code/2.10.0/variants/default/prompt.md) | 102 | 102 | 2026-12-10 17:13 UTC |
@@ -110,7 +110,7 @@ uv run phistory render-site
 | Hermes Agent | [v1.0.2 - 2026-12-11](captures/hermes/v1.0.2/variants/default/prompt.md) | 54 | 54 | 2026-12-11 18:40 UTC |
 | Kimi CLI | [1.51.0 - 2026-09-21](captures/kimi/1.51.0/variants/default/prompt.md) | 23 | 23 | 2026-09-22 07:56 UTC |
 | opencode | [1.19.6 - 2026-11-17](captures/opencode/1.19.6/variants/default/prompt.md) | 125 | 125 | 2026-11-17 11:03 UTC |
-| Pi | [1.9.1 - 2026-12-10](captures/pi/1.9.1/variants/default/prompt.md) | 68 | 68 | 2026-12-11 18:40 UTC |
+| Pi | [1.10.0 - 2026-12-11](captures/pi/1.10.0/variants/default/prompt.md) | 69 | 69 | 2026-12-12 17:16 UTC |
 | Oh My Pi | [19.5.1 - 2026-12-11](captures/omp/19.5.1/variants/default/prompt.md) | 160 | 160 | 2026-12-11 18:40 UTC |
 | Gemini CLI | [0.73.0 - 2026-12-08](captures/gemini-cli/0.73.0/variants/default/prompt.md) | 7 | 7 | 2026-12-09 15:26 UTC |
 | Goose | [v1.63.0 - 2026-12-10](captures/goose/v1.63.0/variants/default/prompt.md) | 7 | 7 | 2026-12-11 18:40 UTC |
@@ -118,7 +118,7 @@ uv run phistory render-site
 | mini-swe-agent | [2.4.6 - 2026-07-23](captures/mini-swe-agent/2.4.6/variants/default/prompt.md) | 1 | 1 | 2026-11-17 11:59 UTC |
 | nanobot | [0.4.2 - 2026-11-21](captures/nanobot/0.4.2/variants/default/prompt.md) | 2 | 2 | 2026-11-22 10:11 UTC |
 | Bub | [0.6.2 - 2026-11-27](captures/bub/0.6.2/variants/default/prompt.md) | 2 | 2 | 2026-11-27 11:21 UTC |
-| Jcode | [v1.6.1 - 2026-12-11](captures/jcode/v1.6.1/variants/default/prompt.md) | 10 | 10 | 2026-12-11 18:40 UTC |
+| Jcode | [v1.7.0 - 2026-12-12](captures/jcode/v1.7.0/variants/default/prompt.md) | 11 | 11 | 2026-12-12 17:16 UTC |
 | pi-rust | [1.1.1 - 2026-12-11](captures/pi-rust/1.1.1/variants/default/prompt.md) | 16 | 16 | 2026-12-11 18:40 UTC |
 | Codewhale | [0.10.5 - 2026-12-09](captures/codewhale/0.10.5/variants/default/prompt.md) | 4 | 8 | 2026-12-10 17:14 UTC |
 | OpenDev | [v0.1.9 - 2026-07-10](captures/opendev/v0.1.9/variants/default/prompt.md) | 1 | 1 | 2026-11-17 12:51 UTC |
@@ -146,15 +146,15 @@ uv run phistory render-site
 | DB-GPT | [547882b84b15b32b2894f1bccc6bfb535b7b70c3](captures/db-gpt/547882b84b15b32b2894f1bccc6bfb535b7b70c3/variants/official-react-example/prompt.md) | 2 | 2 | 2026-11-17 16:51 UTC |
 | LoopTroop | [0.6.5 - 2026-11-24](captures/looptroop/0.6.5/variants/native-relevant-files-scan/prompt.md) | 2 | 2 | 2026-12-03 01:13 UTC |
 | Hivekeep | [e6bf9aea4159312730a690b94697084616b44556](captures/hivekeep/e6bf9aea4159312730a690b94697084616b44556/variants/native-queenie-onboarding/prompt.md) | 1 | 1 | 2026-11-17 17:25 UTC |
-| AnythingLLM | [98674b0b0384bde381b14b78587d97bdfe983921](captures/anything-llm/98674b0b0384bde381b14b78587d97bdfe983921/variants/native-workspace-agent/prompt.md) | 11 | 11 | 2026-12-08 14:03 UTC |
-| LibreChat | [4700c44eb77c142b4f9f8b87476924f22890eb39](captures/librechat/4700c44eb77c142b4f9f8b87476924f22890eb39/variants/native-calculator-agent/prompt.md) | 7 | 7 | 2026-11-20 10:41 UTC |
+| AnythingLLM | [98674b0b0384bde381b14b78587d97bdfe983921](captures/anything-llm/98674b0b0384bde381b14b78587d97bdfe983921/variants/native-workspace-agent/prompt.md) | 12 | 12 | 2026-12-08 14:03 UTC |
+| LibreChat | [224024f0298dc91dd40fc6f76e2d5e186681aa18](captures/librechat/224024f0298dc91dd40fc6f76e2d5e186681aa18/variants/native-calculator-agent/prompt.md) | 8 | 8 | 2026-12-12 17:40 UTC |
 | VibeSDK | [32c9e429cd2712ea5959a89f65ae434162b89229](captures/vibesdk/32c9e429cd2712ea5959a89f65ae434162b89229/variants/native-general-agentic/prompt.md) | 1 | 1 | 2026-11-17 18:46 UTC |
 | DarkMoon | [539607182cc4070ddcb9cf8e75fa71d0fa6eacc8](captures/dark-moon/539607182cc4070ddcb9cf8e75fa71d0fa6eacc8/variants/native-compatible-pentest/prompt.md) | 5 | 5 | 2026-11-20 10:45 UTC |
 | AutoGPT | [autogpt-platform-beta-v0.12.3 - 2026-12-09](captures/autogpt/autogpt-platform-beta-v0.12.3/variants/native-baseline-copilot/prompt.md) | 5 | 5 | 2026-12-10 17:45 UTC |
 | QM | [0.1.18 - 2026-11-11](captures/qm/0.1.18/variants/native-local-web-turn/prompt.md) | 1 | 1 | 2026-11-17 18:39 UTC |
 | Orkas | [3163c7ef1c2b03e21e6f85c6301515609361c570](captures/orkas/3163c7ef1c2b03e21e6f85c6301515609361c570/variants/native-electron-commander/prompt.md) | 1 | 1 | 2026-11-17 18:57 UTC |
 | Dyad | [35500f6c53e1d658e318c4360706e69bd7566c50](captures/dyad/35500f6c53e1d658e318c4360706e69bd7566c50/variants/native-electron-basic-agent/prompt.md) | 7 | 7 | 2026-12-10 17:48 UTC |
-| AgentLink | [761726f5f6d287626dec2bf8e24c33ed79cd4f6f](captures/agentlink/761726f5f6d287626dec2bf8e24c33ed79cd4f6f/variants/native-tui-openai/prompt.md) | 16 | 16 | 2026-11-26 11:52 UTC |
+| AgentLink | [761726f5f6d287626dec2bf8e24c33ed79cd4f6f](captures/agentlink/761726f5f6d287626dec2bf8e24c33ed79cd4f6f/variants/native-tui-openai/prompt.md) | 17 | 17 | 2026-11-26 11:52 UTC |
 | UFO LinuxAgent | [eae3c0a8d168c47cb10df0652e293e092eda1078](captures/ufo/eae3c0a8d168c47cb10df0652e293e092eda1078/variants/linux-device-agent/prompt.md) | 1 | 1 | 2026-11-17 16:51 UTC |
 | Agentlas OS | [6108604d8487519b820cac916c5061cd6e619688](captures/agentlas-os/6108604d8487519b820cac916c5061cd6e619688/variants/claude-core-ready-inline/prompt.md) | 5 | 6 | 2026-11-17 18:04 UTC |
 | LongHorizon-Harness | [0.1.8 - 2026-10-21](captures/longhorizon-harness/0.1.8/variants/codex-manager-initial/prompt.md) | 1 | 1 | 2026-11-17 16:09 UTC |
@@ -162,7 +162,7 @@ uv run phistory render-site
 | Markus | [0.12.5 - 2026-12-01](captures/markus/0.12.5/variants/secretary-openai-api/prompt.md) | 2 | 2 | 2026-12-01 20:22 UTC |
 | WeChat Mac RPA | [31cf55be1264acf35d436e754deda06833ec4087](captures/wechat-mac-rpa/31cf55be1264acf35d436e754deda06833ec4087/variants/portable-reply-api/prompt.md) | 10 | 10 | 2026-11-17 15:45 UTC |
 | AutoRef | [04321d2463ccf84b6427c29736326da2997939e2](captures/autoref/04321d2463ccf84b6427c29736326da2997939e2/variants/scene-planner-initial/prompt.md) | 4 | 4 | 2026-11-27 11:39 UTC |
-| Agent-S S3 | [0964262b8be8718d4da6236dd24ab2d588cbfbcd](captures/agent-s/0964262b8be8718d4da6236dd24ab2d588cbfbcd/variants/s3-linux-desktop/prompt.md) | 20 | 20 | 2026-12-08 14:13 UTC |
+| Agent-S S3 | [0964262b8be8718d4da6236dd24ab2d588cbfbcd](captures/agent-s/0964262b8be8718d4da6236dd24ab2d588cbfbcd/variants/s3-linux-desktop/prompt.md) | 21 | 21 | 2026-12-08 14:13 UTC |
 | DevOpsGPT | [dba1cb5ec9145ac871168e7f2e2d2b35c43d109b](captures/devopsgpt/dba1cb5ec9145ac871168e7f2e2d2b35c43d109b/variants/code-review/prompt.md) | 1 | 1 | 2026-11-17 18:10 UTC |
 | Critic-training | [1c4aa0d3c28c522fe9e7541b14b86fe0c4a13e5c](captures/critic-training/1c4aa0d3c28c522fe9e7541b14b86fe0c4a13e5c/variants/prm-actor-initial/prompt.md) | 1 | 1 | 2026-11-17 15:37 UTC |
 | Empryo / public SoulForge v2 | [c27dac116d2ee1637abfc6634bebf08b5c379454](captures/empryo/c27dac116d2ee1637abfc6634bebf08b5c379454/variants/public-soulforge-v2/prompt.md) | 3 | 3 | 2026-11-17 15:37 UTC |
@@ -178,7 +178,7 @@ uv run phistory render-site
 | Raven | [v0.2.9 - 2026-12-01](captures/raven/v0.2.9/variants/default/prompt.md) | 2 | 2 | 2026-12-01 20:23 UTC |
 | GPT Researcher | [38bfe6814ef48dd9b8787b5f851a3c18236848ef](captures/gpt-researcher/38bfe6814ef48dd9b8787b5f851a3c18236848ef/variants/deep-agent/prompt.md) | 4 | 4 | 2026-11-29 11:20 UTC |
 | OpenEvolve | [4167db4325727138215c55470fdd5cd302f74b66](captures/openevolve/4167db4325727138215c55470fdd5cd302f74b66/variants/function-minimization/prompt.md) | 21 | 21 | 2026-11-21 10:45 UTC |
-| DeerFlow | [830027f1d03d0bd3c107395f21b0f25a3a7253ed](captures/deer-flow/830027f1d03d0bd3c107395f21b0f25a3a7253ed/variants/embedded-openai/prompt.md) | 24 | 24 | 2026-12-04 03:54 UTC |
+| DeerFlow | [830027f1d03d0bd3c107395f21b0f25a3a7253ed](captures/deer-flow/830027f1d03d0bd3c107395f21b0f25a3a7253ed/variants/embedded-openai/prompt.md) | 25 | 25 | 2026-12-04 03:54 UTC |
 | Omni-Rewriter | [846fee695fbfd9b816d481e294b5e385dabc4581](captures/omni-rewriter/846fee695fbfd9b816d481e294b5e385dabc4581/variants/api-writer-analysis/prompt.md) | 1 | 1 | 2026-11-17 14:12 UTC |
 | AgenticSeek | [8f705be8ca625e9549389f188b1e37f700d3ed34](captures/agenticseek/8f705be8ca625e9549389f188b1e37f700d3ed34/variants/coder-openai/prompt.md) | 2 | 2 | 2026-11-17 14:32 UTC |
 | nanoMuse | [v1.0.11 - 2026-12-10](captures/nanomuse/v1.0.11/variants/default/prompt.md) | 3 | 3 | 2026-12-10 17:51 UTC |
@@ -186,7 +186,7 @@ uv run phistory render-site
 | DeepAnalyze | [afc697a11675c59683b9f6596c3ab3b3d661182a](captures/deepanalyze/afc697a11675c59683b9f6596c3ab3b3d661182a/variants/vllm-client/prompt.md) | 1 | 1 | 2026-11-17 14:13 UTC |
 | localGPT | [34f3107f56a88203859092312231b945a711c619](captures/localgpt/34f3107f56a88203859092312231b945a711c619/variants/default/prompt.md) | 1 | 1 | 2026-11-17 14:14 UTC |
 | BambooAI | [2.11.0 - 2026-12-09](captures/bambooai/2.11.0/variants/sdk-free-quick/prompt.md) | 11 | 11 | 2026-12-09 16:16 UTC |
-| CowAgent | [1437a1f0c1efcbcecdff2a660fe092c578df8892](captures/cowagent/1437a1f0c1efcbcecdff2a660fe092c578df8892/variants/bridge-api/prompt.md) | 22 | 22 | 2026-11-30 12:35 UTC |
+| CowAgent | [1437a1f0c1efcbcecdff2a660fe092c578df8892](captures/cowagent/1437a1f0c1efcbcecdff2a660fe092c578df8892/variants/bridge-api/prompt.md) | 23 | 23 | 2026-11-30 12:35 UTC |
 
 ## 项目趋势
 
