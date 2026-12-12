@@ -11,7 +11,7 @@ The default diff includes the main request's prompts, all message roles, and too
 
 [Harness source archive](sources.html) preserves prompt templates, assembly code, and tool declarations for additional projects from the 95-agent survey. Source files have their own provenance and are kept separate from runtime request captures.
 
-> Checks for new releases daily. Archive last updated: **2026-12-12 06:43 UTC**.
+> Checks for new releases daily. Archive last updated: **2026-12-12 06:45 UTC**.
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -92,7 +92,7 @@ uv run phistory render-site
 
 ## Capture Status
 
-Last capture update: 2026-12-12 06:43 UTC
+Last capture update: 2026-12-12 06:45 UTC
 
 | Agent | Latest | Versions | Snapshots | Last Captured |
 | --- | --- | ---: | ---: | --- |
@@ -107,7 +107,7 @@ Last capture update: 2026-12-12 06:43 UTC
 | Qoder CLI | [1.1.111 - 2026-12-11](captures/qoder/1.1.111/variants/default/prompt.md) | 221 | 221 | 2026-12-11 19:13 UTC |
 | MiMo Code | [0.1.17 - 2026-11-13](captures/mimo/0.1.17/variants/default/prompt.md) | 17 | 17 | 2026-11-13 09:55 UTC |
 | OpenClaw | [2026.12.10 - 2026-12-12](captures/openclaw/2026.12.10/variants/default/prompt.md) | 113 | 113 | 2026-12-12 06:31 UTC |
-| Hermes Agent | [v1.0.2 - 2026-12-11](captures/hermes/v1.0.2/variants/default/prompt.md) | 53 | 53 | 2026-12-11 18:40 UTC |
+| Hermes Agent | [v1.0.2 - 2026-12-11](captures/hermes/v1.0.2/variants/default/prompt.md) | 54 | 54 | 2026-12-11 18:40 UTC |
 | Kimi CLI | [1.51.0 - 2026-09-21](captures/kimi/1.51.0/variants/default/prompt.md) | 23 | 23 | 2026-09-22 07:56 UTC |
 | opencode | [1.19.6 - 2026-11-17](captures/opencode/1.19.6/variants/default/prompt.md) | 125 | 125 | 2026-11-17 11:03 UTC |
 | Pi | [1.9.1 - 2026-12-10](captures/pi/1.9.1/variants/default/prompt.md) | 68 | 68 | 2026-12-11 18:40 UTC |
