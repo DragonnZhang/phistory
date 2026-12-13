@@ -1,0 +1,27 @@
+stdout:
+[claude-tap] Hermes Agent target: https://api.openai.com  (auto: OPENAI_API_KEY env var)  protocols: anthropic,openai,gemini,passthrough
+[claude-tap] capture-only: exporting prompt without calling upstream
+[claude-tap] v0.2.0 listening on http://127.0.0.1:40035
+[claude-tap] trace: /home/runner/work/phistory/phistory/captures/hermes/v1.0.3/variants/default/.tap/2026-12-13/trace_163618.jsonl
+
+[claude-tap] launching Hermes Agent: hermes chat -q Reply with one short sentence. --yolo -Q --provider openrouter --model phistory-dummy
+[claude-tap] OPENAI_BASE_URL=http://127.0.0.1:40035/v1
+[claude-tap] ANTHROPIC_BASE_URL=http://127.0.0.1:40035
+[claude-tap] GOOGLE_GEMINI_BASE_URL=http://127.0.0.1:40035
+[claude-tap] OPENROUTER_BASE_URL=http://127.0.0.1:40035/v1
+[claude-tap] CUSTOM_BASE_URL=http://127.0.0.1:40035/v1
+captured
+
+[claude-tap] Hermes Agent exited with code 0
+exported prompt snapshot to /home/runner/work/phistory/phistory/captures/hermes/v1.0.3/variants/default/prompt.md
+
+[claude-tap] summary:
+  api_calls:    19
+  trace:        /home/runner/work/phistory/phistory/captures/hermes/v1.0.3/variants/default/.tap/2026-12-13/trace_163618.jsonl
+  log:          /home/runner/work/phistory/phistory/captures/hermes/v1.0.3/variants/default/.tap/2026-12-13/trace_163618.log
+  view:         /home/runner/work/phistory/phistory/captures/hermes/v1.0.3/variants/default/.tap/2026-12-13/trace_163618.html
+  prompt:       /home/runner/work/phistory/phistory/captures/hermes/v1.0.3/variants/default/prompt.md
+
+stderr:
+
+session_id: local-984db021c838866bd448116840a0319a4ec0957d470d1f72e767822055df273c
