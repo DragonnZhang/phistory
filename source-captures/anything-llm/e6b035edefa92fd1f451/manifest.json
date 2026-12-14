@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "anything-llm",
+  "agent": "anything-llm",
+  "repository": "Mintplex-Labs/anything-llm",
+  "snapshot": "e6b035edefa92fd1f451",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-14T20:53:42.112960+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/49390082771",
+      "sha": "bc310a6bfc62d1c16ff29f0814de18777e11b41f"
+    }
+  },
+  "files": [
+    {
+      "commit": "5ae34166f5be172faaaab976ffde747645f5e81b",
+      "path": "server/models/systemSettings.js",
+      "sha256": "bf3f36b0caf61390f76dca6d8b1638d5904d2c0e57804eb30b04b878850fff2d",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/5ae34166f5be172faaaab976ffde747645f5e81b/server/models/systemSettings.js",
+      "url": "https://github.com/Mintplex-Labs/anything-llm/blob/5ae34166f5be172faaaab976ffde747645f5e81b/server/models/systemSettings.js"
+    },
+    {
+      "commit": "5ae34166f5be172faaaab976ffde747645f5e81b",
+      "path": "server/utils/agents/aibitat/index.js",
+      "sha256": "48493f892bb184ae199d8fd0f6bf61aaa05d77d52d928e14ed66700e48395023",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/5ae34166f5be172faaaab976ffde747645f5e81b/server/utils/agents/aibitat/index.js",
+      "url": "https://github.com/Mintplex-Labs/anything-llm/blob/5ae34166f5be172faaaab976ffde747645f5e81b/server/utils/agents/aibitat/index.js"
+    },
+    {
+      "commit": "5ae34166f5be172faaaab976ffde747645f5e81b",
+      "path": "server/utils/agents/aibitat/plugins/filesystem/index.js",
+      "sha256": "45c957bdc9aa8200c3d4e8c05c2a3c3df24b6f18768ae528104e18ab7c8cd53a",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/5ae34166f5be172faaaab976ffde747645f5e81b/server/utils/agents/aibitat/plugins/filesystem/index.js",
+      "url": "https://github.com/Mintplex-Labs/anything-llm/blob/5ae34166f5be172faaaab976ffde747645f5e81b/server/utils/agents/aibitat/plugins/filesystem/index.js"
+    }
+  ]
+}

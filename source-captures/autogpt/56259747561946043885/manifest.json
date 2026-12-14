@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "autogpt",
+  "agent": "AutoGPT",
+  "repository": "Significant-Gravitas/AutoGPT",
+  "snapshot": "56259747561946043885",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-14T20:53:46.259800+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/49390082771",
+      "sha": "bc310a6bfc62d1c16ff29f0814de18777e11b41f"
+    }
+  },
+  "files": [
+    {
+      "commit": "985cf6eeb973637f7b77c41e94830c247014b891",
+      "path": "autogpt_platform/backend/backend/copilot/baseline/service.py",
+      "sha256": "c6a7e3476c5ebb3dac76cb484256b27cfc40267f18027af3be3cdb49e35cac48",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/985cf6eeb973637f7b77c41e94830c247014b891/autogpt_platform/backend/backend/copilot/baseline/service.py",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT/blob/985cf6eeb973637f7b77c41e94830c247014b891/autogpt_platform/backend/backend/copilot/baseline/service.py"
+    },
+    {
+      "commit": "985cf6eeb973637f7b77c41e94830c247014b891",
+      "path": "autogpt_platform/backend/backend/copilot/prompting.py",
+      "sha256": "a24c3cc8013f29ac81f9b4bd37a7451b99047cef314a3d407566df0658783a58",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/985cf6eeb973637f7b77c41e94830c247014b891/autogpt_platform/backend/backend/copilot/prompting.py",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT/blob/985cf6eeb973637f7b77c41e94830c247014b891/autogpt_platform/backend/backend/copilot/prompting.py"
+    },
+    {
+      "commit": "985cf6eeb973637f7b77c41e94830c247014b891",
+      "path": "autogpt_platform/backend/backend/copilot/sdk/e2b_file_tools.py",
+      "sha256": "8994cfd20d3a7656c45f7276836682f1772fd1f10e5e8c1267ce8e5af2d3b38e",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/985cf6eeb973637f7b77c41e94830c247014b891/autogpt_platform/backend/backend/copilot/sdk/e2b_file_tools.py",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT/blob/985cf6eeb973637f7b77c41e94830c247014b891/autogpt_platform/backend/backend/copilot/sdk/e2b_file_tools.py"
+    },
+    {
+      "commit": "985cf6eeb973637f7b77c41e94830c247014b891",
+      "path": "autogpt_platform/backend/backend/copilot/tools/bash_exec.py",
+      "sha256": "250a803cc4bb9bee4fa5c0e1e0ae5035e324b3318b5e2ca7773610b356fa15e5",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/985cf6eeb973637f7b77c41e94830c247014b891/autogpt_platform/backend/backend/copilot/tools/bash_exec.py",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT/blob/985cf6eeb973637f7b77c41e94830c247014b891/autogpt_platform/backend/backend/copilot/tools/bash_exec.py"
+    },
+    {
+      "commit": "985cf6eeb973637f7b77c41e94830c247014b891",
+      "path": "autogpt_platform/backend/backend/copilot/tools/find_capability.py",
+      "sha256": "6978c5e9f90a8b6ad46812a89444f5f266b1614c36b484001ac6f73673335763",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/985cf6eeb973637f7b77c41e94830c247014b891/autogpt_platform/backend/backend/copilot/tools/find_capability.py",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT/blob/985cf6eeb973637f7b77c41e94830c247014b891/autogpt_platform/backend/backend/copilot/tools/find_capability.py"
+    },
+    {
+      "commit": "985cf6eeb973637f7b77c41e94830c247014b891",
+      "path": "autogpt_platform/backend/backend/copilot/tools/run_sub_session.py",
+      "sha256": "2a541d63f0d8aa482bc844fe0aacfad510662bf6ce877433ca86a66cd2506501",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/985cf6eeb973637f7b77c41e94830c247014b891/autogpt_platform/backend/backend/copilot/tools/run_sub_session.py",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT/blob/985cf6eeb973637f7b77c41e94830c247014b891/autogpt_platform/backend/backend/copilot/tools/run_sub_session.py"
+    }
+  ]
+}

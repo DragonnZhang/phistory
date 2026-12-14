@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "fibona-agent",
+  "agent": "Fibona",
+  "repository": "FibonaAI/fibona-agent",
+  "snapshot": "8e14105f1937410fb43c",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-14T20:53:39.059306+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/49390082771",
+      "sha": "bc310a6bfc62d1c16ff29f0814de18777e11b41f"
+    }
+  },
+  "files": [
+    {
+      "commit": "50b1e0fa1f19c8451f4fa42241587dc99e836423",
+      "path": "bootstraps/minimal/init.py",
+      "sha256": "09adc008a6e8cb8f3b80fe8c6f4e1ed946e07576707bc386dc6ecd52d609f818",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/50b1e0fa1f19c8451f4fa42241587dc99e836423/bootstraps/minimal/init.py",
+      "url": "https://github.com/FibonaAI/fibona-agent/blob/50b1e0fa1f19c8451f4fa42241587dc99e836423/bootstraps/minimal/init.py"
+    },
+    {
+      "commit": "50b1e0fa1f19c8451f4fa42241587dc99e836423",
+      "path": "bootstraps/terminal/context.py",
+      "sha256": "af66289b311f916a4e86d5ecd9d5f090f1baf4072a6a14200b958ce7fcb9ba0a",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/50b1e0fa1f19c8451f4fa42241587dc99e836423/bootstraps/terminal/context.py",
+      "url": "https://github.com/FibonaAI/fibona-agent/blob/50b1e0fa1f19c8451f4fa42241587dc99e836423/bootstraps/terminal/context.py"
+    },
+    {
+      "commit": "50b1e0fa1f19c8451f4fa42241587dc99e836423",
+      "path": "bootstraps/terminal/init.py",
+      "sha256": "df3d574a28fbaa13e83fb0b62c42b7b77f5d6b679265e4fd2470f98306f443b4",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/50b1e0fa1f19c8451f4fa42241587dc99e836423/bootstraps/terminal/init.py",
+      "url": "https://github.com/FibonaAI/fibona-agent/blob/50b1e0fa1f19c8451f4fa42241587dc99e836423/bootstraps/terminal/init.py"
+    },
+    {
+      "commit": "50b1e0fa1f19c8451f4fa42241587dc99e836423",
+      "path": "core/agent.py",
+      "sha256": "8d7b456d3efe553cd832d070233e991433877db75dfa400ae948e223730e3876",
+      "roles": [
+        "prompt",
+        "tools"
+      ],
+      "archive_path": "files/50b1e0fa1f19c8451f4fa42241587dc99e836423/core/agent.py",
+      "url": "https://github.com/FibonaAI/fibona-agent/blob/50b1e0fa1f19c8451f4fa42241587dc99e836423/core/agent.py"
+    }
+  ]
+}

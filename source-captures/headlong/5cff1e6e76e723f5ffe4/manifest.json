@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "headlong",
+  "agent": "Headlong",
+  "repository": "laude-institute/headlong",
+  "snapshot": "5cff1e6e76e723f5ffe4",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-14T20:53:40.867875+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/49390082771",
+      "sha": "bc310a6bfc62d1c16ff29f0814de18777e11b41f"
+    }
+  },
+  "files": [
+    {
+      "commit": "5948e8eb9f56a50a0db58ffb427a06090552fd47",
+      "path": "bin/shellm",
+      "sha256": "d3e494b41732f90b8670f6716c92fce8dd8b8cf8d4c96361e93e7f3ff46dce92",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/5948e8eb9f56a50a0db58ffb427a06090552fd47/bin/shellm",
+      "url": "https://github.com/laude-institute/headlong/blob/5948e8eb9f56a50a0db58ffb427a06090552fd47/bin/shellm"
+    },
+    {
+      "commit": "5948e8eb9f56a50a0db58ffb427a06090552fd47",
+      "path": "thinkers/monolith/prompt.md",
+      "sha256": "9b1e442b9465aacbf2a34a5a82ad8bd04bf38db25bf241002ebe01fee947d070",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/5948e8eb9f56a50a0db58ffb427a06090552fd47/thinkers/monolith/prompt.md",
+      "url": "https://github.com/laude-institute/headlong/blob/5948e8eb9f56a50a0db58ffb427a06090552fd47/thinkers/monolith/prompt.md"
+    }
+  ]
+}
