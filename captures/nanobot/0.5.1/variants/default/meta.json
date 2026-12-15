@@ -1,0 +1,56 @@
+{
+  "agent_id": "nanobot",
+  "agent": "nanobot",
+  "package": "nanobot-ai",
+  "version": "0.5.1",
+  "variant": {
+    "id": "default",
+    "label": "Default",
+    "dimensions": {}
+  },
+  "requested": {},
+  "observed": {
+    "model": "claude-opus-4-5",
+    "tool_count": 20
+  },
+  "published_at": "2026-12-14T19:37:27.976678Z",
+  "tarball_url": "https://files.pythonhosted.org/packages/21/f5/3b1b0b855b38272daf9beb8cf8259f27c086ceff775f8dcbb02747aa6d20/nanobot_ai-0.5.1-py3-none-macosx_13_0_arm64.whl",
+  "binary_version": "🐈 nanobot v0.5.1",
+  "captured_at": "2026-12-15T22:05:54.879182+00:00",
+  "capture_host": {
+    "platform": "Linux",
+    "architecture": "x86_64",
+    "runner": "github-actions",
+    "workflow": "Capture prompts",
+    "run_id": "49658271766",
+    "run_attempt": "1",
+    "job": "capture",
+    "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/49658271766"
+  },
+  "tap_client": "nanobot",
+  "target": "claude-tap capture-only",
+  "client_exit_code": 0,
+  "client_log": "client.log",
+  "duration_seconds": 5.085,
+  "command": [
+    "python",
+    "-m",
+    "claude_tap",
+    "run",
+    "nanobot",
+    "--no-yolo",
+    "--export-prompt",
+    "prompt.md",
+    "--no-live",
+    "--no-open",
+    "--no-update-check",
+    "--output-dir",
+    ".tap",
+    "--mode",
+    "forward",
+    "--",
+    "agent",
+    "--message",
+    "Reply with one short sentence."
+  ]
+}
