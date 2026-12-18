@@ -1,0 +1,61 @@
+{
+  "agent_id": "codex",
+  "agent": "Codex CLI",
+  "package": "@openai/codex",
+  "version": "0.179.0",
+  "variant": {
+    "id": "gpt-6.2-astra",
+    "label": "GPT-6.2 Astra",
+    "dimensions": {
+      "model": "gpt-6.2-astra"
+    }
+  },
+  "requested": {
+    "model": "gpt-6.2-astra"
+  },
+  "observed": {
+    "model": "gpt-6.2-astra",
+    "tool_count": 12
+  },
+  "published_at": "2026-12-17T23:07:06.769Z",
+  "tarball_url": null,
+  "binary_version": "codex-cli 0.179.0",
+  "captured_at": "2026-12-18T04:37:07.107443+00:00",
+  "capture_host": {
+    "platform": "Linux",
+    "architecture": "x86_64",
+    "runner": "github-actions",
+    "workflow": "Backfill prompt history",
+    "run_id": "50225459172",
+    "run_attempt": "1",
+    "job": "backfill",
+    "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50225459172"
+  },
+  "tap_client": "codex",
+  "target": "claude-tap capture-only",
+  "client_exit_code": 0,
+  "client_log": "client.log",
+  "duration_seconds": 2.478,
+  "command": [
+    "python",
+    "-m",
+    "claude_tap",
+    "run",
+    "codex",
+    "--no-yolo",
+    "--export-prompt",
+    "prompt.md",
+    "--no-live",
+    "--no-open",
+    "--no-update-check",
+    "--output-dir",
+    ".tap",
+    "--",
+    "exec",
+    "Reply with one short sentence.",
+    "--model",
+    "gpt-6.2-astra",
+    "--skip-git-repo-check",
+    "--json"
+  ]
+}

@@ -11,7 +11,7 @@ The default diff includes the main request's prompts, all message roles, and too
 
 [Harness source archive](sources.html) preserves prompt templates, assembly code, and tool declarations for additional projects from the 95-agent survey. Source files have their own provenance and are kept separate from runtime request captures.
 
-> Checks for new releases daily. Archive last updated: **2026-12-18 04:34 UTC**.
+> Checks for new releases daily. Archive last updated: **2026-12-18 04:37 UTC**.
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -92,12 +92,12 @@ uv run phistory render-site
 
 ## Capture Status
 
-Last capture update: 2026-12-18 04:34 UTC
+Last capture update: 2026-12-18 04:37 UTC
 
 | Agent | Latest | Versions | Snapshots | Last Captured |
 | --- | --- | ---: | ---: | --- |
 | Claude Code | [2.1.352 - 2026-12-17](captures/claude-code/2.1.352/variants/default/prompt.md) | 494 | 4202 | 2026-12-18 04:33 UTC |
-| Codex CLI | [0.178.0 - 2026-12-15](captures/codex/0.178.0/variants/default/prompt.md) | 127 | 732 | 2026-12-16 04:31 UTC |
+| Codex CLI | [0.179.0 - 2026-12-17](captures/codex/0.179.0/variants/default/prompt.md) | 128 | 746 | 2026-12-18 04:37 UTC |
 | DeepSeek Harness | [0.3.0-rc.3 - 2026-12-16](captures/dsh/0.3.0-rc.3/variants/default/prompt.md) | 21 | 117 | 2026-12-16 13:43 UTC |
 | Antigravity CLI | [1.5.32 - 2026-12-16](captures/antigravity/1.5.32/variants/default/prompt.md) | 106 | 106 | 2026-12-16 13:44 UTC |
 | Grok Build | [1.0.112 - 2026-12-12](captures/grok/1.0.112/variants/default/prompt.md) | 154 | 154 | 2026-12-13 16:35 UTC |
