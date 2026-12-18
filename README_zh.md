@@ -10,7 +10,7 @@ Phistory 追踪 Claude Code、Codex、Qwen Code、Qoder CLI、DeepSeek Harness�
 
 [Harness 源码归档](sources.html)保存 95 项调研中新增项目的提示词模板、装配代码与工具声明，保留完整原文件和来源，单独展示，不与真实请求捕获混用。
 
-> 每天自动检查新版本，归档最近更新于 **2026-12-17 09:17 UTC**。
+> 每天自动检查新版本，归档最近更新于 **2026-12-18 04:34 UTC**。
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -92,11 +92,11 @@ uv run phistory render-site
 
 ## 抓取状态
 
-最近抓取更新：2026-12-17 09:17 UTC
+最近抓取更新：2026-12-18 04:34 UTC
 
 | Agent | 最新版本 | 版本数 | 快照数 | 最近抓取 |
 | --- | --- | ---: | ---: | --- |
-| Claude Code | [2.1.351 - 2026-12-16](captures/claude-code/2.1.351/variants/default/prompt.md) | 491 | 4154 | 2026-12-17 08:48 UTC |
+| Claude Code | [2.1.352 - 2026-12-17](captures/claude-code/2.1.352/variants/default/prompt.md) | 494 | 4202 | 2026-12-18 04:33 UTC |
 | Codex CLI | [0.178.0 - 2026-12-15](captures/codex/0.178.0/variants/default/prompt.md) | 127 | 732 | 2026-12-16 04:31 UTC |
 | DeepSeek Harness | [0.3.0-rc.3 - 2026-12-16](captures/dsh/0.3.0-rc.3/variants/default/prompt.md) | 21 | 117 | 2026-12-16 13:43 UTC |
 | Antigravity CLI | [1.5.32 - 2026-12-16](captures/antigravity/1.5.32/variants/default/prompt.md) | 106 | 106 | 2026-12-16 13:44 UTC |

@@ -1,0 +1,23 @@
+stdout:
+[claude-tap] Claude Code target: https://api.anthropic.com  (auto: ANTHROPIC_API_KEY env var)  protocols: anthropic
+[claude-tap] capture-only: exporting prompt without calling upstream
+[claude-tap] v0.2.0 forward proxy on http://127.0.0.1:36623
+[claude-tap] CA cert: /tmp/phistory-home-2476pu0f/.local/share/claude-tap/ca.pem
+[claude-tap] trace: /home/runner/work/phistory/phistory/captures/claude-code/2.1.352/variants/official-haiku-5-5/.tap/2026-12-18/trace_043348.jsonl
+
+[claude-tap] launching Claude Code: claude --settings {"env":{"HTTP_PROXY":"http://127.0.0.1:36623","HTTPS_PROXY":"http://127.0.0.1:36623","ALL_PROXY":"http://127.0.0.1:36623","http_proxy":"http://127.0.0.1:36623","https_proxy":"http://127.0.0.1:36623","all_proxy":"http://127.0.0.1:36623","NODE_EXTRA_CA_CERTS":"/tmp/phistory-home-2476pu0f/.local/share/claude-tap/ca.pem"}} --no-session-persistence --model claude-haiku-5-5 -p Reply with one short sentence.
+[claude-tap] HTTPS_PROXY=http://127.0.0.1:36623
+[claude-tap] NODE_EXTRA_CA_CERTS=/tmp/phistory-home-2476pu0f/.local/share/claude-tap/ca.pem
+captured
+
+[claude-tap] Claude Code exited with code 0
+exported prompt snapshot to /home/runner/work/phistory/phistory/captures/claude-code/2.1.352/variants/official-haiku-5-5/prompt.md
+
+[claude-tap] summary:
+  api_calls:    1
+  trace:        /home/runner/work/phistory/phistory/captures/claude-code/2.1.352/variants/official-haiku-5-5/.tap/2026-12-18/trace_043348.jsonl
+  log:          /home/runner/work/phistory/phistory/captures/claude-code/2.1.352/variants/official-haiku-5-5/.tap/2026-12-18/trace_043348.log
+  view:         /home/runner/work/phistory/phistory/captures/claude-code/2.1.352/variants/official-haiku-5-5/.tap/2026-12-18/trace_043348.html
+  prompt:       /home/runner/work/phistory/phistory/captures/claude-code/2.1.352/variants/official-haiku-5-5/prompt.md
+
+stderr:
