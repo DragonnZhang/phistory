@@ -1,7 +1,7 @@
 {
   "description": "Phistory automatically archives versioned system prompt snapshots from agent CLIs like Claude Code, Codex, Qwen Code, Qoder CLI, DeepSeek Harness, Antigravity, Grok Build, MiniMax Code, Kimi Code, MiMo Code, OpenClaw, Hermes, Kimi CLI, opencode, Pi, and Oh My Pi.",
   "site": "https://phistory.cc/",
-  "updated_at": "2026-12-19T08:52:21.248042Z",
+  "updated_at": "2026-12-20T05:15:13.620488Z",
   "agents": [
     {
       "agent_id": "claude-code",
@@ -69,11 +69,11 @@
     {
       "agent_id": "qwen-code",
       "agent": "Qwen Code",
-      "latest_version": "0.30.6",
-      "latest_published_at": "2026-12-17T17:53:24.110Z",
-      "latest_captured_at": "2026-12-18T04:39:55.576659+00:00",
-      "versions": 177,
-      "snapshots": 177
+      "latest_version": "0.30.8",
+      "latest_published_at": "2026-12-19T23:49:45.619Z",
+      "latest_captured_at": "2026-12-20T05:14:50.727318+00:00",
+      "versions": 178,
+      "snapshots": 178
     },
     {
       "agent_id": "qoder",
@@ -96,11 +96,11 @@
     {
       "agent_id": "openclaw",
       "agent": "OpenClaw",
-      "latest_version": "2026.12.15",
-      "latest_published_at": "2026-12-18T08:32:42.178Z",
-      "latest_captured_at": "2026-12-18T08:43:36.838027+00:00",
-      "versions": 118,
-      "snapshots": 118
+      "latest_version": "2026.12.16",
+      "latest_published_at": "2026-12-19T08:27:32.378Z",
+      "latest_captured_at": "2026-12-20T05:15:13.620488+00:00",
+      "versions": 119,
+      "snapshots": 119
     },
     {
       "agent_id": "hermes",
@@ -113651,6 +113651,24 @@
     {
       "agent_id": "qwen-code",
       "agent": "Qwen Code",
+      "version": "0.30.8",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "model": "qwen3.8-max",
+        "tool_count": 9
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-19T23:49:45.619Z",
+      "captured_at": "2026-12-20T05:14:50.727318+00:00",
+      "prompt": "captures/qwen-code/0.30.8/variants/default/prompt.md",
+      "trace": "captures/qwen-code/0.30.8/variants/default/trace.jsonl",
+      "meta": "captures/qwen-code/0.30.8/variants/default/meta.json"
+    },
+    {
+      "agent_id": "qwen-code",
+      "agent": "Qwen Code",
       "version": "0.30.6",
       "variant_id": "default",
       "variant_label": "Default",
@@ -121064,6 +121082,24 @@
       "prompt": "captures/mimo/0.1.1/variants/default/prompt.md",
       "trace": "captures/mimo/0.1.1/variants/default/trace.jsonl",
       "meta": "captures/mimo/0.1.1/variants/default/meta.json"
+    },
+    {
+      "agent_id": "openclaw",
+      "agent": "OpenClaw",
+      "version": "2026.12.16",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "model": "phistory-dummy",
+        "tool_count": 17
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-19T08:27:32.378Z",
+      "captured_at": "2026-12-20T05:15:13.620488+00:00",
+      "prompt": "captures/openclaw/2026.12.16/variants/default/prompt.md",
+      "trace": "captures/openclaw/2026.12.16/variants/default/trace.jsonl",
+      "meta": "captures/openclaw/2026.12.16/variants/default/meta.json"
     },
     {
       "agent_id": "openclaw",
