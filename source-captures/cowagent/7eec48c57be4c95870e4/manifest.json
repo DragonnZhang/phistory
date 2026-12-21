@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "cowagent",
+  "agent": "CowAgent",
+  "repository": "zhayujie/CowAgent",
+  "snapshot": "7eec48c57be4c95870e4",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-21T11:50:26.195980+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+      "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+    }
+  },
+  "files": [
+    {
+      "commit": "fcc70a648cd0789c0aff59dfe016a2b8062852f9",
+      "path": "agent/prompt/builder.py",
+      "sha256": "794cd16183b7f38a0eddf28ef47b6243a6fbc2046e7bf9d373d0b391342a2012",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/prompt/builder.py",
+      "url": "https://github.com/zhayujie/CowAgent/blob/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/prompt/builder.py"
+    },
+    {
+      "commit": "fcc70a648cd0789c0aff59dfe016a2b8062852f9",
+      "path": "agent/tools/bash/bash.py",
+      "sha256": "aaaa0baa565929b8ef0e3c8b51cb25fb402e847ff66d0a71c2035ee74d760c70",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/bash/bash.py",
+      "url": "https://github.com/zhayujie/CowAgent/blob/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/bash/bash.py"
+    },
+    {
+      "commit": "fcc70a648cd0789c0aff59dfe016a2b8062852f9",
+      "path": "agent/tools/edit/edit.py",
+      "sha256": "0e3b8d42f4323e878b34ec6b67f3237f57aaa0cb95b0d062588e5248f03e37a2",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/edit/edit.py",
+      "url": "https://github.com/zhayujie/CowAgent/blob/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/edit/edit.py"
+    },
+    {
+      "commit": "fcc70a648cd0789c0aff59dfe016a2b8062852f9",
+      "path": "agent/tools/mcp/tool_retrieval.py",
+      "sha256": "d4e3da07f7466c6c2d073fc679ab5abaa8cb2fcce92135766538ba0ccab4c7e4",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/mcp/tool_retrieval.py",
+      "url": "https://github.com/zhayujie/CowAgent/blob/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/mcp/tool_retrieval.py"
+    },
+    {
+      "commit": "fcc70a648cd0789c0aff59dfe016a2b8062852f9",
+      "path": "agent/tools/read/read.py",
+      "sha256": "7bd6db385e57ba4adf0ff92958d6c36e88ba03253e939ee9bb48cc93eb6e0d34",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/read/read.py",
+      "url": "https://github.com/zhayujie/CowAgent/blob/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/read/read.py"
+    },
+    {
+      "commit": "fcc70a648cd0789c0aff59dfe016a2b8062852f9",
+      "path": "agent/tools/subagent/subagent.py",
+      "sha256": "613bb43d3c8a4ffe8ca4542844c26b415dfb2aae424a20689ff0b01b0dcb8a46",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/subagent/subagent.py",
+      "url": "https://github.com/zhayujie/CowAgent/blob/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/subagent/subagent.py"
+    },
+    {
+      "commit": "fcc70a648cd0789c0aff59dfe016a2b8062852f9",
+      "path": "agent/tools/write/write.py",
+      "sha256": "4474499c8680ebf9b16c419c1bdfaf726e01f9dbf41d0c11e0af4c0dca659662",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/write/write.py",
+      "url": "https://github.com/zhayujie/CowAgent/blob/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/write/write.py"
+    }
+  ]
+}

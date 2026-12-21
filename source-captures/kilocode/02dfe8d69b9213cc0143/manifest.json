@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "kilocode",
+  "agent": "kilocode",
+  "repository": "Kilo-Org/kilocode",
+  "snapshot": "02dfe8d69b9213cc0143",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-21T11:50:15.887958+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+      "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+    }
+  },
+  "files": [
+    {
+      "commit": "f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913",
+      "path": "packages/core/src/tool-output-store.ts",
+      "sha256": "3eea248408c62f7ce4c56433dabdbabf8507095dda812b41a1e1168b713536b2",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/core/src/tool-output-store.ts",
+      "url": "https://github.com/Kilo-Org/kilocode/blob/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/core/src/tool-output-store.ts"
+    },
+    {
+      "commit": "f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913",
+      "path": "packages/core/src/tool/registry.ts",
+      "sha256": "cf2f73a4c6ed6ede7ba1cac30dac9bdf004142461d5bbcc8d55421cb2def7254",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/core/src/tool/registry.ts",
+      "url": "https://github.com/Kilo-Org/kilocode/blob/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/core/src/tool/registry.ts"
+    },
+    {
+      "commit": "f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913",
+      "path": "packages/opencode/src/session/prompt.ts",
+      "sha256": "d6e78793492be8fd3f20221ec80568f4a8bf049e97a8e66237d2dbef6e2b42e9",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/opencode/src/session/prompt.ts",
+      "url": "https://github.com/Kilo-Org/kilocode/blob/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/opencode/src/session/prompt.ts"
+    },
+    {
+      "commit": "f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913",
+      "path": "packages/opencode/src/session/prompt/default.txt",
+      "sha256": "432fa50e0f0c5fe4403c94e14bad8dc1627278962678933bf98d7195bc493d22",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/opencode/src/session/prompt/default.txt",
+      "url": "https://github.com/Kilo-Org/kilocode/blob/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/opencode/src/session/prompt/default.txt"
+    },
+    {
+      "commit": "f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913",
+      "path": "packages/opencode/src/tool/registry.ts",
+      "sha256": "e24392096f747ef3bfc86e22cb5be7119855e78bfe07c6b1f0b2baddd4d5db77",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/opencode/src/tool/registry.ts",
+      "url": "https://github.com/Kilo-Org/kilocode/blob/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/opencode/src/tool/registry.ts"
+    },
+    {
+      "commit": "f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913",
+      "path": "packages/opencode/src/tool/task.ts",
+      "sha256": "814bcb4fb80be3a2cbd66f3f343ca86d7c647717e054d175d6dcca49e83a0c1a",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/opencode/src/tool/task.ts",
+      "url": "https://github.com/Kilo-Org/kilocode/blob/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/opencode/src/tool/task.ts"
+    }
+  ]
+}

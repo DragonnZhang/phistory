@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "tianshu-harness",
+  "agent": "Tianshu-harness",
+  "repository": "huiliyi37/Tianshu-harness",
+  "snapshot": "3778e8d594d071da8b9b",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-21T11:50:15.970321+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+      "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+    }
+  },
+  "files": [
+    {
+      "commit": "97f9371576130eeff7bb618a267c0328ca41d81b",
+      "path": "src/prompt/static.ts",
+      "sha256": "3396340b866405feb7bcb9b1363dcf0612dd277a957a9eed33e04870790476c6",
+      "roles": [
+        "prompt",
+        "tools"
+      ],
+      "archive_path": "files/97f9371576130eeff7bb618a267c0328ca41d81b/src/prompt/static.ts",
+      "url": "https://github.com/huiliyi37/Tianshu-harness/blob/97f9371576130eeff7bb618a267c0328ca41d81b/src/prompt/static.ts"
+    },
+    {
+      "commit": "97f9371576130eeff7bb618a267c0328ca41d81b",
+      "path": "src/tools/output-store.ts",
+      "sha256": "dd7e0dcaf1849dcfaa1eeb77e2907a0dd844d2188eaabd11639ed854f25e08c9",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/97f9371576130eeff7bb618a267c0328ca41d81b/src/tools/output-store.ts",
+      "url": "https://github.com/huiliyi37/Tianshu-harness/blob/97f9371576130eeff7bb618a267c0328ca41d81b/src/tools/output-store.ts"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "qm",
+  "agent": "qm",
+  "repository": "yc-software/qm",
+  "snapshot": "4565bcc5eb14cbc1eb74",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-21T11:50:25.585923+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+      "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+    }
+  },
+  "files": [
+    {
+      "commit": "890591e97c7564264141ec3bb39be29434a03f59",
+      "path": "src/agent/agent-tools/mcp.ts",
+      "sha256": "8bba4262f10f75d9305586aa128ea8f7b3e22eb1c5e0850bc28ae27f9625d398",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/890591e97c7564264141ec3bb39be29434a03f59/src/agent/agent-tools/mcp.ts",
+      "url": "https://github.com/yc-software/qm/blob/890591e97c7564264141ec3bb39be29434a03f59/src/agent/agent-tools/mcp.ts"
+    },
+    {
+      "commit": "890591e97c7564264141ec3bb39be29434a03f59",
+      "path": "src/agent/agent-tools/workspace.ts",
+      "sha256": "c7551e07e26853fb7c992d5cc20432aa46b4820e0fb6e7bb51603a6f29049258",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/890591e97c7564264141ec3bb39be29434a03f59/src/agent/agent-tools/workspace.ts",
+      "url": "https://github.com/yc-software/qm/blob/890591e97c7564264141ec3bb39be29434a03f59/src/agent/agent-tools/workspace.ts"
+    },
+    {
+      "commit": "890591e97c7564264141ec3bb39be29434a03f59",
+      "path": "src/resolution/protocols/shared-core.md",
+      "sha256": "de8aa2611fd26329b5b0d6bff7babbee96cf864ba2cf89819f631012e6ccf83c",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/890591e97c7564264141ec3bb39be29434a03f59/src/resolution/protocols/shared-core.md",
+      "url": "https://github.com/yc-software/qm/blob/890591e97c7564264141ec3bb39be29434a03f59/src/resolution/protocols/shared-core.md"
+    }
+  ]
+}

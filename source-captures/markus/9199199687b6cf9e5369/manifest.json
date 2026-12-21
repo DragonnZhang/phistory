@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "markus",
+  "agent": "markus",
+  "repository": "markus-global/markus",
+  "snapshot": "9199199687b6cf9e5369",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-21T11:50:18.302184+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+      "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+    }
+  },
+  "files": [
+    {
+      "commit": "a4813062f60f5b737bdc9b1d576c8a85a932e3de",
+      "path": "packages/core/src/agent-manager.ts",
+      "sha256": "990b46f3fe8e1b8b3559da6bdcd7cf12e5abc7e6e8c3a94c751abe4eb1afb3c8",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/agent-manager.ts",
+      "url": "https://github.com/markus-global/markus/blob/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/agent-manager.ts"
+    },
+    {
+      "commit": "a4813062f60f5b737bdc9b1d576c8a85a932e3de",
+      "path": "packages/core/src/context-engine.ts",
+      "sha256": "82ba3779afe769e222d95f9a1b2aee5e67e2d37fdc75fbc4dba5b3af6f5b89b2",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/context-engine.ts",
+      "url": "https://github.com/markus-global/markus/blob/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/context-engine.ts"
+    },
+    {
+      "commit": "a4813062f60f5b737bdc9b1d576c8a85a932e3de",
+      "path": "packages/core/src/tools/builtin.ts",
+      "sha256": "e938433f6064a3215adabff5bc526900d04d7050292627ee37f974ffe6e44df9",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/tools/builtin.ts",
+      "url": "https://github.com/markus-global/markus/blob/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/tools/builtin.ts"
+    },
+    {
+      "commit": "a4813062f60f5b737bdc9b1d576c8a85a932e3de",
+      "path": "packages/core/src/tools/session.ts",
+      "sha256": "f724160faca374fb21a7a1c59406a9e60749d9b1d0ba3ac805c588311b9ddb1d",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/tools/session.ts",
+      "url": "https://github.com/markus-global/markus/blob/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/tools/session.ts"
+    },
+    {
+      "commit": "a4813062f60f5b737bdc9b1d576c8a85a932e3de",
+      "path": "packages/core/src/tools/subagent.ts",
+      "sha256": "ccf36c8ae371ef4010a45718b75b3aba58e71cf9b9845e16cdb1ece0eb202639",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/tools/subagent.ts",
+      "url": "https://github.com/markus-global/markus/blob/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/tools/subagent.ts"
+    }
+  ]
+}

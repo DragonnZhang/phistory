@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "crush",
+  "agent": "Crush",
+  "repository": "charmbracelet/crush",
+  "snapshot": "80a7632a8e92c46b4492",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-21T11:50:10.880045+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+      "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+    }
+  },
+  "files": [
+    {
+      "commit": "cc9863d0961e8a460f2e49a6a863350207bfa009",
+      "path": "internal/agent/coordinator.go",
+      "sha256": "c945c62a521f92b6fdaf755f09c22a1b59d22b2528bfacebfb6aaa92dd34349b",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/cc9863d0961e8a460f2e49a6a863350207bfa009/internal/agent/coordinator.go",
+      "url": "https://github.com/charmbracelet/crush/blob/cc9863d0961e8a460f2e49a6a863350207bfa009/internal/agent/coordinator.go"
+    },
+    {
+      "commit": "cc9863d0961e8a460f2e49a6a863350207bfa009",
+      "path": "internal/agent/templates/coder.md.tpl",
+      "sha256": "40740e9187c5f5fb1c39a87b9c7ef94056b6981e4e7dbb8966ded81627855ab5",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/cc9863d0961e8a460f2e49a6a863350207bfa009/internal/agent/templates/coder.md.tpl",
+      "url": "https://github.com/charmbracelet/crush/blob/cc9863d0961e8a460f2e49a6a863350207bfa009/internal/agent/templates/coder.md.tpl"
+    },
+    {
+      "commit": "cc9863d0961e8a460f2e49a6a863350207bfa009",
+      "path": "internal/agent/tools/bash.go",
+      "sha256": "c48905a181d7d786a6e8a190dca50272f1a557e3fb6fc09eeaa0488a054af8e8",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/cc9863d0961e8a460f2e49a6a863350207bfa009/internal/agent/tools/bash.go",
+      "url": "https://github.com/charmbracelet/crush/blob/cc9863d0961e8a460f2e49a6a863350207bfa009/internal/agent/tools/bash.go"
+    }
+  ]
+}

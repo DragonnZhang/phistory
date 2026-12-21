@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "ctxagent",
+  "agent": "CTXAgent",
+  "repository": "MatthiasHBusch/CTXAgent",
+  "snapshot": "146f03720fdda4cd1adf",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-21T11:50:17.967134+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+      "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+    }
+  },
+  "files": [
+    {
+      "commit": "e88292b95aa7711fbcd24c778b883f5b0fd1c308",
+      "path": "ctxagent/agent.py",
+      "sha256": "4f6edbb1b4c5392a4191694c9014333f693ccfb166f7b265620172a2a78bbd4d",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/e88292b95aa7711fbcd24c778b883f5b0fd1c308/ctxagent/agent.py",
+      "url": "https://github.com/MatthiasHBusch/CTXAgent/blob/e88292b95aa7711fbcd24c778b883f5b0fd1c308/ctxagent/agent.py"
+    },
+    {
+      "commit": "e88292b95aa7711fbcd24c778b883f5b0fd1c308",
+      "path": "ctxagent/tools.py",
+      "sha256": "4fee778a883d5e3fe0d8bbc04c885be4c4b130f7a24f4104bef3e1d99358b85e",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/e88292b95aa7711fbcd24c778b883f5b0fd1c308/ctxagent/tools.py",
+      "url": "https://github.com/MatthiasHBusch/CTXAgent/blob/e88292b95aa7711fbcd24c778b883f5b0fd1c308/ctxagent/tools.py"
+    }
+  ]
+}

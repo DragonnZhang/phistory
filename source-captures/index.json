@@ -46,6 +46,58 @@
           "agent_id": "jcode",
           "agent": "Jcode",
           "repository": "1jehuang/jcode",
+          "snapshot": "df49bf7f7d1239a7b098",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:08.545193+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "ed8bca2241412213d646b2c57fd19be781b13801",
+              "path": "crates/jcode-app-core/src/tool/codemode.rs",
+              "sha256": "3e01999f286aff00f600a6fbc91e13ab02f2f874932a19ec0cf34ec7b3422829",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/ed8bca2241412213d646b2c57fd19be781b13801/crates/jcode-app-core/src/tool/codemode.rs",
+              "url": "https://github.com/1jehuang/jcode/blob/ed8bca2241412213d646b2c57fd19be781b13801/crates/jcode-app-core/src/tool/codemode.rs"
+            },
+            {
+              "commit": "ed8bca2241412213d646b2c57fd19be781b13801",
+              "path": "crates/jcode-app-core/src/tool/mod.rs",
+              "sha256": "bd5629ed80f5a153944339def1ffc69b3e5ff41e05935ae7ff9345d4f82c25d1",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/ed8bca2241412213d646b2c57fd19be781b13801/crates/jcode-app-core/src/tool/mod.rs",
+              "url": "https://github.com/1jehuang/jcode/blob/ed8bca2241412213d646b2c57fd19be781b13801/crates/jcode-app-core/src/tool/mod.rs"
+            },
+            {
+              "commit": "ed8bca2241412213d646b2c57fd19be781b13801",
+              "path": "crates/jcode-base/src/prompt/system_prompt.md",
+              "sha256": "38000413e968dd9f4b0f96cec22abef8448e1a63a5c4b7bed4740451cca9891e",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/ed8bca2241412213d646b2c57fd19be781b13801/crates/jcode-base/src/prompt/system_prompt.md",
+              "url": "https://github.com/1jehuang/jcode/blob/ed8bca2241412213d646b2c57fd19be781b13801/crates/jcode-base/src/prompt/system_prompt.md"
+            }
+          ],
+          "path": "source-captures/jcode/df49bf7f7d1239a7b098"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "jcode",
+          "agent": "Jcode",
+          "repository": "1jehuang/jcode",
           "snapshot": "ec0b9f08335ffa1ac83a",
           "selection": "latest-default-branch",
           "archived_at": "2026-12-14T20:53:35.205628+00:00",
@@ -357,6 +409,79 @@
         "bfe8ccd23de1d2c47a4cb2970d522f093ae7f2ba"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "goose",
+          "agent": "goose",
+          "repository": "aaif-goose/goose",
+          "snapshot": "d10b95a63fc700245e97",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:08.686869+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "d7dcf763dfddd8e2fe123320fcee593c555406e6",
+              "path": "crates/goose/src/agents/platform_extensions/developer/mod.rs",
+              "sha256": "665c3d466baa797d226a6f727e515b26925b54955340d3454126d284f70fa7d1",
+              "roles": [
+                "prompt",
+                "tools"
+              ],
+              "archive_path": "files/d7dcf763dfddd8e2fe123320fcee593c555406e6/crates/goose/src/agents/platform_extensions/developer/mod.rs",
+              "url": "https://github.com/aaif-goose/goose/blob/d7dcf763dfddd8e2fe123320fcee593c555406e6/crates/goose/src/agents/platform_extensions/developer/mod.rs"
+            },
+            {
+              "commit": "d7dcf763dfddd8e2fe123320fcee593c555406e6",
+              "path": "crates/goose/src/agents/prompt_manager.rs",
+              "sha256": "ded507f6e3fc8487ecdf5738fe1f8825249b33140f7b84906cc14fe79675ba06",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/d7dcf763dfddd8e2fe123320fcee593c555406e6/crates/goose/src/agents/prompt_manager.rs",
+              "url": "https://github.com/aaif-goose/goose/blob/d7dcf763dfddd8e2fe123320fcee593c555406e6/crates/goose/src/agents/prompt_manager.rs"
+            },
+            {
+              "commit": "d7dcf763dfddd8e2fe123320fcee593c555406e6",
+              "path": "crates/goose/src/prompt_template.rs",
+              "sha256": "a0c8bf6e1eaad42a023077497d486c8d4e8ae5af3ba0eda35912e6f5bdf84f71",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/d7dcf763dfddd8e2fe123320fcee593c555406e6/crates/goose/src/prompt_template.rs",
+              "url": "https://github.com/aaif-goose/goose/blob/d7dcf763dfddd8e2fe123320fcee593c555406e6/crates/goose/src/prompt_template.rs"
+            },
+            {
+              "commit": "d7dcf763dfddd8e2fe123320fcee593c555406e6",
+              "path": "crates/goose/src/prompts/subagent_system.md",
+              "sha256": "fdae9eb072c3755c488c6385a6d6c273e0bb1bc25e5889aa116a4fce47811c6f",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/d7dcf763dfddd8e2fe123320fcee593c555406e6/crates/goose/src/prompts/subagent_system.md",
+              "url": "https://github.com/aaif-goose/goose/blob/d7dcf763dfddd8e2fe123320fcee593c555406e6/crates/goose/src/prompts/subagent_system.md"
+            },
+            {
+              "commit": "d7dcf763dfddd8e2fe123320fcee593c555406e6",
+              "path": "crates/goose/src/prompts/system.md",
+              "sha256": "e0a59861edd6791f3df404e27de8bc360d5e5053f535a14b2d775f7815fdb3f0",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/d7dcf763dfddd8e2fe123320fcee593c555406e6/crates/goose/src/prompts/system.md",
+              "url": "https://github.com/aaif-goose/goose/blob/d7dcf763dfddd8e2fe123320fcee593c555406e6/crates/goose/src/prompts/system.md"
+            }
+          ],
+          "path": "source-captures/goose/d10b95a63fc700245e97"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -3005,6 +3130,59 @@
           "agent_id": "openevolve",
           "agent": "openevolve",
           "repository": "algorithmicsuperintelligence/openevolve",
+          "snapshot": "85e557b817bf0bc88dd8",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:09.337123+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "4803109dc02f1521450fc4ef30cfd8a4f270c782",
+              "path": "openevolve/prompt/sampler.py",
+              "sha256": "1a8c5f77b76eba1187b17ebfd09592aa3a6fee6994eabe13f2b93cb642c7d919",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/4803109dc02f1521450fc4ef30cfd8a4f270c782/openevolve/prompt/sampler.py",
+              "url": "https://github.com/algorithmicsuperintelligence/openevolve/blob/4803109dc02f1521450fc4ef30cfd8a4f270c782/openevolve/prompt/sampler.py"
+            },
+            {
+              "commit": "4803109dc02f1521450fc4ef30cfd8a4f270c782",
+              "path": "openevolve/prompts/defaults/diff_user.txt",
+              "sha256": "3fcfc9592b4f019eb07085b0c02855a0218007df15e3e6adeb301deff4124be7",
+              "roles": [
+                "prompt",
+                "tools"
+              ],
+              "archive_path": "files/4803109dc02f1521450fc4ef30cfd8a4f270c782/openevolve/prompts/defaults/diff_user.txt",
+              "url": "https://github.com/algorithmicsuperintelligence/openevolve/blob/4803109dc02f1521450fc4ef30cfd8a4f270c782/openevolve/prompts/defaults/diff_user.txt"
+            },
+            {
+              "commit": "4803109dc02f1521450fc4ef30cfd8a4f270c782",
+              "path": "openevolve/prompts/defaults/system_message.txt",
+              "sha256": "d66ec30775d611aca71538742ff9201e8d1ce4cb3e5b076847aa2d8a32610e65",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/4803109dc02f1521450fc4ef30cfd8a4f270c782/openevolve/prompts/defaults/system_message.txt",
+              "url": "https://github.com/algorithmicsuperintelligence/openevolve/blob/4803109dc02f1521450fc4ef30cfd8a4f270c782/openevolve/prompts/defaults/system_message.txt"
+            }
+          ],
+          "path": "source-captures/openevolve/85e557b817bf0bc88dd8"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "openevolve",
+          "agent": "openevolve",
+          "repository": "algorithmicsuperintelligence/openevolve",
           "snapshot": "3fe87675708e17230c96",
           "selection": "latest-default-branch",
           "archived_at": "2026-12-14T20:53:35.696082+00:00",
@@ -3517,6 +3695,58 @@
           "agent_id": "dark-moon",
           "agent": "Dark-Moon",
           "repository": "ASCIT31/Dark-Moon",
+          "snapshot": "56b8565c714faec509b3",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:09.804000+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "7ed4a87ede69d70aa68fc22d6ea579dc7fa9e8e1",
+              "path": "conf/agents/golang.md",
+              "sha256": "cae0c0a491c452fa19bc41692b49083a907c6bcb37b90bb5eed8ae691ff2aa82",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/7ed4a87ede69d70aa68fc22d6ea579dc7fa9e8e1/conf/agents/golang.md",
+              "url": "https://github.com/ASCIT31/Dark-Moon/blob/7ed4a87ede69d70aa68fc22d6ea579dc7fa9e8e1/conf/agents/golang.md"
+            },
+            {
+              "commit": "7ed4a87ede69d70aa68fc22d6ea579dc7fa9e8e1",
+              "path": "conf/entrypoint-opencode.sh",
+              "sha256": "dbe198be2085f722e65c0dbf086867334ab2ea45ea93370bcdd687e1e0c6d7a0",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/7ed4a87ede69d70aa68fc22d6ea579dc7fa9e8e1/conf/entrypoint-opencode.sh",
+              "url": "https://github.com/ASCIT31/Dark-Moon/blob/7ed4a87ede69d70aa68fc22d6ea579dc7fa9e8e1/conf/entrypoint-opencode.sh"
+            },
+            {
+              "commit": "7ed4a87ede69d70aa68fc22d6ea579dc7fa9e8e1",
+              "path": "mcp/src/tools/core/executor.py",
+              "sha256": "5c8b423f4419769b86b260fd5b8a37a23fd42b0a11716e10f41347c2023446fd",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/7ed4a87ede69d70aa68fc22d6ea579dc7fa9e8e1/mcp/src/tools/core/executor.py",
+              "url": "https://github.com/ASCIT31/Dark-Moon/blob/7ed4a87ede69d70aa68fc22d6ea579dc7fa9e8e1/mcp/src/tools/core/executor.py"
+            }
+          ],
+          "path": "source-captures/dark-moon/56b8565c714faec509b3"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "dark-moon",
+          "agent": "Dark-Moon",
+          "repository": "ASCIT31/Dark-Moon",
           "snapshot": "e57107fcdfccd552274a",
           "selection": "latest-default-branch",
           "archived_at": "2026-12-14T20:53:36.006152+00:00",
@@ -3759,6 +3989,49 @@
           "agent_id": "gpt-researcher",
           "agent": "gpt-researcher",
           "repository": "assafelovic/gpt-researcher",
+          "snapshot": "26f1a983bf7051f5381e",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:09.786258+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "972de01cdb27dd5008f165d54cf813189b2a2d2e",
+              "path": "deep_agents/agent.py",
+              "sha256": "323c88c80d609a910bdd3599a6922558fe73a27c976a364fb50f12afe3a3302b",
+              "roles": [
+                "prompt",
+                "tools"
+              ],
+              "archive_path": "files/972de01cdb27dd5008f165d54cf813189b2a2d2e/deep_agents/agent.py",
+              "url": "https://github.com/assafelovic/gpt-researcher/blob/972de01cdb27dd5008f165d54cf813189b2a2d2e/deep_agents/agent.py"
+            },
+            {
+              "commit": "972de01cdb27dd5008f165d54cf813189b2a2d2e",
+              "path": "deep_agents/tools.py",
+              "sha256": "43ec85b58ce50b1f897fa6dc2061d5e7331c25d5ccd804ca732871c1709a323a",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/972de01cdb27dd5008f165d54cf813189b2a2d2e/deep_agents/tools.py",
+              "url": "https://github.com/assafelovic/gpt-researcher/blob/972de01cdb27dd5008f165d54cf813189b2a2d2e/deep_agents/tools.py"
+            }
+          ],
+          "path": "source-captures/gpt-researcher/26f1a983bf7051f5381e"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "gpt-researcher",
+          "agent": "gpt-researcher",
+          "repository": "assafelovic/gpt-researcher",
           "snapshot": "baaed3c040d4f9f036f5",
           "selection": "latest-default-branch",
           "archived_at": "2026-11-30T15:27:39.146735+00:00",
@@ -3933,6 +4206,71 @@
         "fdc7813cb1b2d7a72781c957b211e03af5e02130"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "atomic-agent",
+          "agent": "atomic-agent",
+          "repository": "AtomicBot-ai/atomic-agent",
+          "snapshot": "077249bf31e09b5f902e",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:10.258388+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "50b410e4e654cb86ba0a5973cd259f63fc7dd4db",
+              "path": "src/prompt/default-tool-descriptors-a.ts",
+              "sha256": "10ce8024ba50481e70ccce82b7041893bf07abc359285ab8cee1ff7f135e6f9e",
+              "roles": [
+                "prompt",
+                "tools"
+              ],
+              "archive_path": "files/50b410e4e654cb86ba0a5973cd259f63fc7dd4db/src/prompt/default-tool-descriptors-a.ts",
+              "url": "https://github.com/AtomicBot-ai/atomic-agent/blob/50b410e4e654cb86ba0a5973cd259f63fc7dd4db/src/prompt/default-tool-descriptors-a.ts"
+            },
+            {
+              "commit": "50b410e4e654cb86ba0a5973cd259f63fc7dd4db",
+              "path": "src/prompt/default-tool-descriptors-b.ts",
+              "sha256": "dec16f1deddc81c91fce79b30889693353ec1a2633ef9efd4caa4bf53267c5ac",
+              "roles": [
+                "prompt",
+                "tools"
+              ],
+              "archive_path": "files/50b410e4e654cb86ba0a5973cd259f63fc7dd4db/src/prompt/default-tool-descriptors-b.ts",
+              "url": "https://github.com/AtomicBot-ai/atomic-agent/blob/50b410e4e654cb86ba0a5973cd259f63fc7dd4db/src/prompt/default-tool-descriptors-b.ts"
+            },
+            {
+              "commit": "50b410e4e654cb86ba0a5973cd259f63fc7dd4db",
+              "path": "src/prompt/stable-prefix.ts",
+              "sha256": "b925cba391edd210e64a3664712eed14d8f25904cdb305b9776f586eb2dc59e6",
+              "roles": [
+                "prompt",
+                "tools"
+              ],
+              "archive_path": "files/50b410e4e654cb86ba0a5973cd259f63fc7dd4db/src/prompt/stable-prefix.ts",
+              "url": "https://github.com/AtomicBot-ai/atomic-agent/blob/50b410e4e654cb86ba0a5973cd259f63fc7dd4db/src/prompt/stable-prefix.ts"
+            },
+            {
+              "commit": "50b410e4e654cb86ba0a5973cd259f63fc7dd4db",
+              "path": "src/tools/os/shell/shell-result.ts",
+              "sha256": "8a50dfd85af5fb7ada55d628c11201c575c2e712301b22c06d8d04179ae5ea1e",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/50b410e4e654cb86ba0a5973cd259f63fc7dd4db/src/tools/os/shell/shell-result.ts",
+              "url": "https://github.com/AtomicBot-ai/atomic-agent/blob/50b410e4e654cb86ba0a5973cd259f63fc7dd4db/src/tools/os/shell/shell-result.ts"
+            }
+          ],
+          "path": "source-captures/atomic-agent/077249bf31e09b5f902e"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -4299,6 +4637,49 @@
           "agent_id": "pi-rust",
           "agent": "pi-rust",
           "repository": "bigfish1913/pi-rust",
+          "snapshot": "b4a2ef9d09444e28b859",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:10.496602+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "7a7d446ba1f267e881863c19713c1393b924dc9a",
+              "path": "crates/rpi-cli/src/session.rs",
+              "sha256": "5da4f2cbe022b9e100fbe2fa73fcd913d333e09b55eb9a7b92025f2251c30daa",
+              "roles": [
+                "prompt",
+                "tools"
+              ],
+              "archive_path": "files/7a7d446ba1f267e881863c19713c1393b924dc9a/crates/rpi-cli/src/session.rs",
+              "url": "https://github.com/bigfish1913/pi-rust/blob/7a7d446ba1f267e881863c19713c1393b924dc9a/crates/rpi-cli/src/session.rs"
+            },
+            {
+              "commit": "7a7d446ba1f267e881863c19713c1393b924dc9a",
+              "path": "crates/rpi-tools/src/tools/bash.rs",
+              "sha256": "22a5db0297407cb1070adbc77062e57df72234959f1138bcea20472664c27534",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/7a7d446ba1f267e881863c19713c1393b924dc9a/crates/rpi-tools/src/tools/bash.rs",
+              "url": "https://github.com/bigfish1913/pi-rust/blob/7a7d446ba1f267e881863c19713c1393b924dc9a/crates/rpi-tools/src/tools/bash.rs"
+            }
+          ],
+          "path": "source-captures/pi-rust/b4a2ef9d09444e28b859"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "pi-rust",
+          "agent": "pi-rust",
+          "repository": "bigfish1913/pi-rust",
           "snapshot": "2c92e32140a40dd95324",
           "selection": "latest-default-branch",
           "archived_at": "2026-12-14T20:53:36.510723+00:00",
@@ -4548,6 +4929,58 @@
         "d14de719da57640cf2f80658217d94d94a5b7c42"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "bub",
+          "agent": "Bub",
+          "repository": "bubbuild/bub",
+          "snapshot": "593adaae768936868361",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:10.482459+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "4af44844b9481217756b930b336dfcf5ddb15256",
+              "path": "src/bub/builtin/hook_impl.py",
+              "sha256": "88b26edc985fb96b7b389408d037d5fe3a78e5d2a99f57227d25478fd2ba4807",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/4af44844b9481217756b930b336dfcf5ddb15256/src/bub/builtin/hook_impl.py",
+              "url": "https://github.com/bubbuild/bub/blob/4af44844b9481217756b930b336dfcf5ddb15256/src/bub/builtin/hook_impl.py"
+            },
+            {
+              "commit": "4af44844b9481217756b930b336dfcf5ddb15256",
+              "path": "src/bub/builtin/tools.py",
+              "sha256": "b62479818dad6422fdde298e3aec8c37235eb3f1196ed3d99b022664ccfd14c1",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/4af44844b9481217756b930b336dfcf5ddb15256/src/bub/builtin/tools.py",
+              "url": "https://github.com/bubbuild/bub/blob/4af44844b9481217756b930b336dfcf5ddb15256/src/bub/builtin/tools.py"
+            },
+            {
+              "commit": "4af44844b9481217756b930b336dfcf5ddb15256",
+              "path": "src/bub/core/codemode/__init__.py",
+              "sha256": "43d61c101f1c31879854ef37a9f821f7816e213ee690442bec53985ec473f8ae",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/4af44844b9481217756b930b336dfcf5ddb15256/src/bub/core/codemode/__init__.py",
+              "url": "https://github.com/bubbuild/bub/blob/4af44844b9481217756b930b336dfcf5ddb15256/src/bub/core/codemode/__init__.py"
+            }
+          ],
+          "path": "source-captures/bub/593adaae768936868361"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -4857,6 +5290,68 @@
         "459fc8ca4397bf75637cdbe6ffbb91e871f5107a"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "deer-flow",
+          "agent": "DeerFlow",
+          "repository": "bytedance/deer-flow",
+          "snapshot": "382706fd2f5936b48c0f",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:10.908106+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "13896534e833fff52022f63ffd7ff44147958351",
+              "path": "backend/packages/harness/deerflow/agents/lead_agent/prompt.py",
+              "sha256": "ff4b372abe43edcb5e1238c2a1059dc246d427f6ad946124138d0de676f536b8",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/13896534e833fff52022f63ffd7ff44147958351/backend/packages/harness/deerflow/agents/lead_agent/prompt.py",
+              "url": "https://github.com/bytedance/deer-flow/blob/13896534e833fff52022f63ffd7ff44147958351/backend/packages/harness/deerflow/agents/lead_agent/prompt.py"
+            },
+            {
+              "commit": "13896534e833fff52022f63ffd7ff44147958351",
+              "path": "backend/packages/harness/deerflow/agents/task_continuity/tools.py",
+              "sha256": "80706c0871bcaa48a6b73ca34d3457b432fdc94e636f9e57331fce9fb096e600",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/13896534e833fff52022f63ffd7ff44147958351/backend/packages/harness/deerflow/agents/task_continuity/tools.py",
+              "url": "https://github.com/bytedance/deer-flow/blob/13896534e833fff52022f63ffd7ff44147958351/backend/packages/harness/deerflow/agents/task_continuity/tools.py"
+            },
+            {
+              "commit": "13896534e833fff52022f63ffd7ff44147958351",
+              "path": "backend/packages/harness/deerflow/sandbox/tools.py",
+              "sha256": "9b97857f10cb106c3ef48bd31f24d0455a8cdc487921ddfc0d8989ce4f71d415",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/13896534e833fff52022f63ffd7ff44147958351/backend/packages/harness/deerflow/sandbox/tools.py",
+              "url": "https://github.com/bytedance/deer-flow/blob/13896534e833fff52022f63ffd7ff44147958351/backend/packages/harness/deerflow/sandbox/tools.py"
+            },
+            {
+              "commit": "13896534e833fff52022f63ffd7ff44147958351",
+              "path": "backend/packages/harness/deerflow/tools/builtins/tool_search.py",
+              "sha256": "c0e157a40fc0dd98f90216d02e4c469c80142cd29370b6a9c940e727fe4d85ef",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/13896534e833fff52022f63ffd7ff44147958351/backend/packages/harness/deerflow/tools/builtins/tool_search.py",
+              "url": "https://github.com/bytedance/deer-flow/blob/13896534e833fff52022f63ffd7ff44147958351/backend/packages/harness/deerflow/tools/builtins/tool_search.py"
+            }
+          ],
+          "path": "source-captures/deer-flow/382706fd2f5936b48c0f"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -5224,6 +5719,58 @@
           "agent_id": "crush",
           "agent": "Crush",
           "repository": "charmbracelet/crush",
+          "snapshot": "80a7632a8e92c46b4492",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:10.880045+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "cc9863d0961e8a460f2e49a6a863350207bfa009",
+              "path": "internal/agent/coordinator.go",
+              "sha256": "c945c62a521f92b6fdaf755f09c22a1b59d22b2528bfacebfb6aaa92dd34349b",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/cc9863d0961e8a460f2e49a6a863350207bfa009/internal/agent/coordinator.go",
+              "url": "https://github.com/charmbracelet/crush/blob/cc9863d0961e8a460f2e49a6a863350207bfa009/internal/agent/coordinator.go"
+            },
+            {
+              "commit": "cc9863d0961e8a460f2e49a6a863350207bfa009",
+              "path": "internal/agent/templates/coder.md.tpl",
+              "sha256": "40740e9187c5f5fb1c39a87b9c7ef94056b6981e4e7dbb8966ded81627855ab5",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/cc9863d0961e8a460f2e49a6a863350207bfa009/internal/agent/templates/coder.md.tpl",
+              "url": "https://github.com/charmbracelet/crush/blob/cc9863d0961e8a460f2e49a6a863350207bfa009/internal/agent/templates/coder.md.tpl"
+            },
+            {
+              "commit": "cc9863d0961e8a460f2e49a6a863350207bfa009",
+              "path": "internal/agent/tools/bash.go",
+              "sha256": "c48905a181d7d786a6e8a190dca50272f1a557e3fb6fc09eeaa0488a054af8e8",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/cc9863d0961e8a460f2e49a6a863350207bfa009/internal/agent/tools/bash.go",
+              "url": "https://github.com/charmbracelet/crush/blob/cc9863d0961e8a460f2e49a6a863350207bfa009/internal/agent/tools/bash.go"
+            }
+          ],
+          "path": "source-captures/crush/80a7632a8e92c46b4492"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "crush",
+          "agent": "Crush",
+          "repository": "charmbracelet/crush",
           "snapshot": "4c930e6a11059056c6cf",
           "selection": "latest-default-branch",
           "archived_at": "2026-12-14T20:53:36.575666+00:00",
@@ -5550,6 +6097,98 @@
         "d3ecc4890e8f9bcb77182b96c77fa90575e8e145"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "cline",
+          "agent": "cline",
+          "repository": "cline/cline",
+          "snapshot": "7a667b0cb3bc7adc4334",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:11.101650+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "9989d14323e87ca176c90916100e9437751b9129",
+              "path": "sdk/packages/core/src/extensions/tools/command-guard-extension.ts",
+              "sha256": "f3c75bed0e8505e525f73f95e45d26c1d2cd001e84eb9d50bf99035904078ba5",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/core/src/extensions/tools/command-guard-extension.ts",
+              "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/core/src/extensions/tools/command-guard-extension.ts"
+            },
+            {
+              "commit": "9989d14323e87ca176c90916100e9437751b9129",
+              "path": "sdk/packages/core/src/extensions/tools/definitions.ts",
+              "sha256": "ca931719a0e7a2fbd47fb46ee9ddf8d995c6f098b606057dcd25511b2021587e",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/core/src/extensions/tools/definitions.ts",
+              "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/core/src/extensions/tools/definitions.ts"
+            },
+            {
+              "commit": "9989d14323e87ca176c90916100e9437751b9129",
+              "path": "sdk/packages/core/src/extensions/tools/executors/bash.ts",
+              "sha256": "0088b2c57e8ff68260c45fe261fa32cee2f5cef82d393bc9517e2f7312f4bc60",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/core/src/extensions/tools/executors/bash.ts",
+              "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/core/src/extensions/tools/executors/bash.ts"
+            },
+            {
+              "commit": "9989d14323e87ca176c90916100e9437751b9129",
+              "path": "sdk/packages/core/src/extensions/tools/executors/output-limits.ts",
+              "sha256": "09fa2788b6a610176e1f3a2da2a144822716bf29ed8202ec241c69e29bdbf775",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/core/src/extensions/tools/executors/output-limits.ts",
+              "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/core/src/extensions/tools/executors/output-limits.ts"
+            },
+            {
+              "commit": "9989d14323e87ca176c90916100e9437751b9129",
+              "path": "sdk/packages/core/src/extensions/tools/team/delegated-agent.ts",
+              "sha256": "269c9ed88d30931471bedfae36ef6757448d7a4bb57191171f944fc04a5f002e",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/core/src/extensions/tools/team/delegated-agent.ts",
+              "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/core/src/extensions/tools/team/delegated-agent.ts"
+            },
+            {
+              "commit": "9989d14323e87ca176c90916100e9437751b9129",
+              "path": "sdk/packages/shared/src/prompt/cline.ts",
+              "sha256": "6e88522481bfcc87246b8c74694c14fc83205f76b49eaa0803463a635f6e7d29",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/shared/src/prompt/cline.ts",
+              "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/shared/src/prompt/cline.ts"
+            },
+            {
+              "commit": "9989d14323e87ca176c90916100e9437751b9129",
+              "path": "sdk/packages/shared/src/prompt/system/act.ts",
+              "sha256": "dd1560a5a9b2f9b6691b8f355d9e776e12a95e7bc262347fadc3b89617956be4",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/shared/src/prompt/system/act.ts",
+              "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/sdk/packages/shared/src/prompt/system/act.ts"
+            }
+          ],
+          "path": "source-captures/cline/7a667b0cb3bc7adc4334"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -6175,6 +6814,88 @@
           "agent_id": "codewhale",
           "agent": "Codewhale",
           "repository": "codewhale-hq/Codewhale",
+          "snapshot": "8e3e9c5bd9b177b42b64",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:11.668467+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "db09d0d98c1fd86c9c7f7d80819478d3e348c170",
+              "path": "crates/engine/src/core/engine/tool_setup.rs",
+              "sha256": "1c8b5d1a48757132a157d7e30d3769247b3ccf43981a4d81339962fabb93018c",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/core/engine/tool_setup.rs",
+              "url": "https://github.com/codewhale-hq/Codewhale/blob/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/core/engine/tool_setup.rs"
+            },
+            {
+              "commit": "db09d0d98c1fd86c9c7f7d80819478d3e348c170",
+              "path": "crates/engine/src/prompts/text.rs",
+              "sha256": "86b0d0597cd7b0a7e15fa48b38810d167e76e7bcbaf7168eea300fc173ff1c58",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/prompts/text.rs",
+              "url": "https://github.com/codewhale-hq/Codewhale/blob/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/prompts/text.rs"
+            },
+            {
+              "commit": "db09d0d98c1fd86c9c7f7d80819478d3e348c170",
+              "path": "crates/engine/src/tools/codemode.rs",
+              "sha256": "d1d208844687fcfb67b4095ce2a082c8ff0c7d7dfbd25a33e0fead1eeb1fc06e",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/tools/codemode.rs",
+              "url": "https://github.com/codewhale-hq/Codewhale/blob/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/tools/codemode.rs"
+            },
+            {
+              "commit": "db09d0d98c1fd86c9c7f7d80819478d3e348c170",
+              "path": "crates/engine/src/tools/registry.rs",
+              "sha256": "277b12c24bb53e63b9deade81cc7402ceb61dbccf0c37b39f461faf822a72ecb",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/tools/registry.rs",
+              "url": "https://github.com/codewhale-hq/Codewhale/blob/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/tools/registry.rs"
+            },
+            {
+              "commit": "db09d0d98c1fd86c9c7f7d80819478d3e348c170",
+              "path": "crates/engine/src/tools/subagent/mod.rs",
+              "sha256": "7c6c3a9e9f4aabece4d5b51d5bd0e0e706907ff16dc8d13376ebdeeff73f3074",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/tools/subagent/mod.rs",
+              "url": "https://github.com/codewhale-hq/Codewhale/blob/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/tools/subagent/mod.rs"
+            },
+            {
+              "commit": "db09d0d98c1fd86c9c7f7d80819478d3e348c170",
+              "path": "crates/engine/src/tools/truncate.rs",
+              "sha256": "23c5cfb2f5c398309f2fcb57b10d3d2186415eed3dfa9d1ca2e143dc329ac44c",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/tools/truncate.rs",
+              "url": "https://github.com/codewhale-hq/Codewhale/blob/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/tools/truncate.rs"
+            }
+          ],
+          "path": "source-captures/codewhale/8e3e9c5bd9b177b42b64"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "codewhale",
+          "agent": "Codewhale",
+          "repository": "codewhale-hq/Codewhale",
           "snapshot": "13ee1e930849eb1f2a81",
           "selection": "latest-default-branch",
           "archived_at": "2026-12-14T20:53:37.041867+00:00",
@@ -6710,6 +7431,69 @@
           "agent_id": "cuga-agent",
           "agent": "cuga-agent",
           "repository": "cuga-project/cuga-agent",
+          "snapshot": "2d112c16a77ae4ef5f82",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:11.685571+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "a65c9e005f3d3a3d0af87e43afeaf03053cdb8a1",
+              "path": "src/cuga/backend/agent_spawn/tools.py",
+              "sha256": "25e3793cd6dcbc43f9d68e873ee898c1e72637d85ee41710b15141153b68c964",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/a65c9e005f3d3a3d0af87e43afeaf03053cdb8a1/src/cuga/backend/agent_spawn/tools.py",
+              "url": "https://github.com/cuga-project/cuga-agent/blob/a65c9e005f3d3a3d0af87e43afeaf03053cdb8a1/src/cuga/backend/agent_spawn/tools.py"
+            },
+            {
+              "commit": "a65c9e005f3d3a3d0af87e43afeaf03053cdb8a1",
+              "path": "src/cuga/backend/cuga_graph/nodes/cuga_lite/executors/execd/tool_callback.py",
+              "sha256": "6355dc5f72d1b16709da97c1134e587b308cf01da87f0dfd40c8b1de8410e4c7",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/a65c9e005f3d3a3d0af87e43afeaf03053cdb8a1/src/cuga/backend/cuga_graph/nodes/cuga_lite/executors/execd/tool_callback.py",
+              "url": "https://github.com/cuga-project/cuga-agent/blob/a65c9e005f3d3a3d0af87e43afeaf03053cdb8a1/src/cuga/backend/cuga_graph/nodes/cuga_lite/executors/execd/tool_callback.py"
+            },
+            {
+              "commit": "a65c9e005f3d3a3d0af87e43afeaf03053cdb8a1",
+              "path": "src/cuga/backend/cuga_graph/nodes/cuga_lite/prompts/fc_prompt.jinja2",
+              "sha256": "9d4565440e4ac5b2e23bea2758e88cb53882baa3dfafa1350a4ff72a6be508eb",
+              "roles": [
+                "prompt",
+                "tools"
+              ],
+              "archive_path": "files/a65c9e005f3d3a3d0af87e43afeaf03053cdb8a1/src/cuga/backend/cuga_graph/nodes/cuga_lite/prompts/fc_prompt.jinja2",
+              "url": "https://github.com/cuga-project/cuga-agent/blob/a65c9e005f3d3a3d0af87e43afeaf03053cdb8a1/src/cuga/backend/cuga_graph/nodes/cuga_lite/prompts/fc_prompt.jinja2"
+            },
+            {
+              "commit": "a65c9e005f3d3a3d0af87e43afeaf03053cdb8a1",
+              "path": "src/cuga/backend/cuga_graph/nodes/cuga_lite/prompts/mcp_prompt.jinja2",
+              "sha256": "06aeb1b20253779be69a1c98f0c8ca5f29a414d44dfd1863cba4e06550935eae",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/a65c9e005f3d3a3d0af87e43afeaf03053cdb8a1/src/cuga/backend/cuga_graph/nodes/cuga_lite/prompts/mcp_prompt.jinja2",
+              "url": "https://github.com/cuga-project/cuga-agent/blob/a65c9e005f3d3a3d0af87e43afeaf03053cdb8a1/src/cuga/backend/cuga_graph/nodes/cuga_lite/prompts/mcp_prompt.jinja2"
+            }
+          ],
+          "path": "source-captures/cuga-agent/2d112c16a77ae4ef5f82"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "cuga-agent",
+          "agent": "cuga-agent",
+          "repository": "cuga-project/cuga-agent",
           "snapshot": "31cc5dbc52ed0918ee98",
           "selection": "latest-default-branch",
           "archived_at": "2026-12-14T20:53:37.204874+00:00",
@@ -7191,6 +7975,118 @@
         "866f6ab17ecc5b906564b29a24637832667a0472"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "dyad",
+          "agent": "dyad",
+          "repository": "dyad-sh/dyad",
+          "snapshot": "3208e580ea9a538c3542",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:12.539107+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "bbd4588e22a823699c20116d990f2b05bbf66392",
+              "path": "src/pro/main/ipc/handlers/local_agent/tool_definitions.ts",
+              "sha256": "f58f88c12f0b3f93974a3a176d3fb436dadf0a2e86f1e0c0c0767c651587b097",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tool_definitions.ts",
+              "url": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tool_definitions.ts"
+            },
+            {
+              "commit": "bbd4588e22a823699c20116d990f2b05bbf66392",
+              "path": "src/pro/main/ipc/handlers/local_agent/tools/execute_sandbox_script.ts",
+              "sha256": "fa66d8aece5eafc7cece34ef82334eb451f9869079f364777d4ad76ff9238d9c",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/execute_sandbox_script.ts",
+              "url": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/execute_sandbox_script.ts"
+            },
+            {
+              "commit": "bbd4588e22a823699c20116d990f2b05bbf66392",
+              "path": "src/pro/main/ipc/handlers/local_agent/tools/exit_plan.ts",
+              "sha256": "988d41038f32a8c295df5f6b8d4e0f66bb7ec186de3c01c2ed8ef2a218e02816",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/exit_plan.ts",
+              "url": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/exit_plan.ts"
+            },
+            {
+              "commit": "bbd4588e22a823699c20116d990f2b05bbf66392",
+              "path": "src/pro/main/ipc/handlers/local_agent/tools/get_mcp_tool_schema.ts",
+              "sha256": "5172086fa6345470d2ea370fcd9446513f4af8459d2b4f8d2fab1b17f215eb50",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/get_mcp_tool_schema.ts",
+              "url": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/get_mcp_tool_schema.ts"
+            },
+            {
+              "commit": "bbd4588e22a823699c20116d990f2b05bbf66392",
+              "path": "src/pro/main/ipc/handlers/local_agent/tools/run_shell.ts",
+              "sha256": "6dc570ed35dd72896d7b3f1dd7e9c6ae0f381d462997c71ea407e3066cb6b069",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/run_shell.ts",
+              "url": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/run_shell.ts"
+            },
+            {
+              "commit": "bbd4588e22a823699c20116d990f2b05bbf66392",
+              "path": "src/pro/main/ipc/handlers/local_agent/tools/shell_model_result.ts",
+              "sha256": "cd36aac50d18cb3208be08cb2630dfc1d87a291b12382555d055fd01a70c7996",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/shell_model_result.ts",
+              "url": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/shell_model_result.ts"
+            },
+            {
+              "commit": "bbd4588e22a823699c20116d990f2b05bbf66392",
+              "path": "src/pro/main/ipc/handlers/local_agent/tools/shell_process.ts",
+              "sha256": "afaa85280bb04cda4c2efeae9caff2ac793324fb619e48bb84bd46ab4bf72779",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/shell_process.ts",
+              "url": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/shell_process.ts"
+            },
+            {
+              "commit": "bbd4588e22a823699c20116d990f2b05bbf66392",
+              "path": "src/pro/main/ipc/handlers/local_agent/tools/subagent_tools.ts",
+              "sha256": "2fe2ce1def9e33c9e8fb4779c27ad40daa4530936b03d11af05ed078a6699930",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/subagent_tools.ts",
+              "url": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/subagent_tools.ts"
+            },
+            {
+              "commit": "bbd4588e22a823699c20116d990f2b05bbf66392",
+              "path": "src/prompts/local_agent_prompt.ts",
+              "sha256": "a4f58ff6153046f4e5abeaf413cbc8dd9dc1ce3f7fa16db64316ec5ceff830f9",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/bbd4588e22a823699c20116d990f2b05bbf66392/src/prompts/local_agent_prompt.ts",
+              "url": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/src/prompts/local_agent_prompt.ts"
+            }
+          ],
+          "path": "source-captures/dyad/3208e580ea9a538c3542"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -7824,6 +8720,78 @@
           "agent_id": "eigent",
           "agent": "eigent",
           "repository": "eigent-ai/eigent",
+          "snapshot": "0ec4d81418eed89f342c",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:12.313645+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "c093a4c3b7f030f4c9e236b2236eebf518d331d5",
+              "path": "backend/app/agent/factory/toolkit_assembler.py",
+              "sha256": "a3d3fa0a9b8a17e163d87ed2e16935cd6d43fbc5dff77cc180132a9803256ba2",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/c093a4c3b7f030f4c9e236b2236eebf518d331d5/backend/app/agent/factory/toolkit_assembler.py",
+              "url": "https://github.com/eigent-ai/eigent/blob/c093a4c3b7f030f4c9e236b2236eebf518d331d5/backend/app/agent/factory/toolkit_assembler.py"
+            },
+            {
+              "commit": "c093a4c3b7f030f4c9e236b2236eebf518d331d5",
+              "path": "backend/app/agent/prompt.py",
+              "sha256": "62e8857f4feb6293bfdd4ab2f601f826d3b348046b5c41ce60ac1e7a82797b97",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/c093a4c3b7f030f4c9e236b2236eebf518d331d5/backend/app/agent/prompt.py",
+              "url": "https://github.com/eigent-ai/eigent/blob/c093a4c3b7f030f4c9e236b2236eebf518d331d5/backend/app/agent/prompt.py"
+            },
+            {
+              "commit": "c093a4c3b7f030f4c9e236b2236eebf518d331d5",
+              "path": "backend/app/agent/toolkit/depth_limited_agent_toolkit.py",
+              "sha256": "70c6d2cc237e95467f3d1caaefdb8686bd956c036bbf5ddd1c344fe2776d9daf",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/c093a4c3b7f030f4c9e236b2236eebf518d331d5/backend/app/agent/toolkit/depth_limited_agent_toolkit.py",
+              "url": "https://github.com/eigent-ai/eigent/blob/c093a4c3b7f030f4c9e236b2236eebf518d331d5/backend/app/agent/toolkit/depth_limited_agent_toolkit.py"
+            },
+            {
+              "commit": "c093a4c3b7f030f4c9e236b2236eebf518d331d5",
+              "path": "backend/app/agent/toolkit/file_write_toolkit.py",
+              "sha256": "b7c29cb6f442f579161b1ffa3838ef9119ce9d2fdbc9cd7b26a1ed28232b164b",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/c093a4c3b7f030f4c9e236b2236eebf518d331d5/backend/app/agent/toolkit/file_write_toolkit.py",
+              "url": "https://github.com/eigent-ai/eigent/blob/c093a4c3b7f030f4c9e236b2236eebf518d331d5/backend/app/agent/toolkit/file_write_toolkit.py"
+            },
+            {
+              "commit": "c093a4c3b7f030f4c9e236b2236eebf518d331d5",
+              "path": "backend/app/agent/toolkit/note_taking_toolkit.py",
+              "sha256": "032aa712ca2de3cf64c5e3407d2c7d3d411a2cc7e19499ccdfccd393959b22dc",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/c093a4c3b7f030f4c9e236b2236eebf518d331d5/backend/app/agent/toolkit/note_taking_toolkit.py",
+              "url": "https://github.com/eigent-ai/eigent/blob/c093a4c3b7f030f4c9e236b2236eebf518d331d5/backend/app/agent/toolkit/note_taking_toolkit.py"
+            }
+          ],
+          "path": "source-captures/eigent/0ec4d81418eed89f342c"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "eigent",
+          "agent": "eigent",
+          "repository": "eigent-ai/eigent",
           "snapshot": "30dcf7ff570fdef933e1",
           "selection": "latest-default-branch",
           "archived_at": "2026-12-14T20:53:37.596879+00:00",
@@ -8330,6 +9298,59 @@
         "9d50d0a55071a040a8cb7684b3b6acfa13cc7c47"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "db-gpt",
+          "agent": "DB-GPT",
+          "repository": "eosphoros-ai/DB-GPT",
+          "snapshot": "f4099bc4b4ccd66aecc0",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:12.821211+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "95e9ea01b2e6250d387f4219fdc1f22c9f22f422",
+              "path": "packages/dbgpt-app/src/dbgpt_app/openapi/api_v1/subagent/react_tools.py",
+              "sha256": "b2fad3cd0da972761fa3479c9d7503051176ed45c5a54109007a52e37061425f",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/95e9ea01b2e6250d387f4219fdc1f22c9f22f422/packages/dbgpt-app/src/dbgpt_app/openapi/api_v1/subagent/react_tools.py",
+              "url": "https://github.com/eosphoros-ai/DB-GPT/blob/95e9ea01b2e6250d387f4219fdc1f22c9f22f422/packages/dbgpt-app/src/dbgpt_app/openapi/api_v1/subagent/react_tools.py"
+            },
+            {
+              "commit": "95e9ea01b2e6250d387f4219fdc1f22c9f22f422",
+              "path": "packages/dbgpt-core/src/dbgpt/agent/expand/actions/tool_action.py",
+              "sha256": "450b5711f9bc4e468740a3951653666f79a7ef23ce30d5132bf83a442d90c529",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/95e9ea01b2e6250d387f4219fdc1f22c9f22f422/packages/dbgpt-core/src/dbgpt/agent/expand/actions/tool_action.py",
+              "url": "https://github.com/eosphoros-ai/DB-GPT/blob/95e9ea01b2e6250d387f4219fdc1f22c9f22f422/packages/dbgpt-core/src/dbgpt/agent/expand/actions/tool_action.py"
+            },
+            {
+              "commit": "95e9ea01b2e6250d387f4219fdc1f22c9f22f422",
+              "path": "packages/dbgpt-core/src/dbgpt/agent/expand/react_agent.py",
+              "sha256": "5fbc4ccca5a38547ae77aee0e0a887da54fa5b46f616d2b33aa839def9d8ac38",
+              "roles": [
+                "prompt",
+                "tools"
+              ],
+              "archive_path": "files/95e9ea01b2e6250d387f4219fdc1f22c9f22f422/packages/dbgpt-core/src/dbgpt/agent/expand/react_agent.py",
+              "url": "https://github.com/eosphoros-ai/DB-GPT/blob/95e9ea01b2e6250d387f4219fdc1f22c9f22f422/packages/dbgpt-core/src/dbgpt/agent/expand/react_agent.py"
+            }
+          ],
+          "path": "source-captures/db-gpt/f4099bc4b4ccd66aecc0"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -9133,6 +10154,148 @@
         "62bc88803384522ec35be4771836c69b39b3a8d2"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "raven",
+          "agent": "Raven",
+          "repository": "EverMind-AI/Raven",
+          "snapshot": "85942289aa4117389f85",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:13.859088+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "b7661a8dc3c9706a8221b747ea22e0899164a997",
+              "path": "agents/raven-code/plugins/code-flow/code_flow/tools/exec.py",
+              "sha256": "0566c7d76ff713f51a2f6ab44f525cee5053bd09adf516a247755049b12f9877",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/b7661a8dc3c9706a8221b747ea22e0899164a997/agents/raven-code/plugins/code-flow/code_flow/tools/exec.py",
+              "url": "https://github.com/EverMind-AI/Raven/blob/b7661a8dc3c9706a8221b747ea22e0899164a997/agents/raven-code/plugins/code-flow/code_flow/tools/exec.py"
+            },
+            {
+              "commit": "b7661a8dc3c9706a8221b747ea22e0899164a997",
+              "path": "agents/raven-code/plugins/code-flow/code_flow/tools/plugin.py",
+              "sha256": "a54b00701eb64d40bbd5ad5072d1cc1bdb903e50e0aa3b1ca8a4ef82a790e7f4",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/b7661a8dc3c9706a8221b747ea22e0899164a997/agents/raven-code/plugins/code-flow/code_flow/tools/plugin.py",
+              "url": "https://github.com/EverMind-AI/Raven/blob/b7661a8dc3c9706a8221b747ea22e0899164a997/agents/raven-code/plugins/code-flow/code_flow/tools/plugin.py"
+            },
+            {
+              "commit": "b7661a8dc3c9706a8221b747ea22e0899164a997",
+              "path": "agents/raven-code/plugins/code-flow/prompts/CODE_CONDUCT_default.md",
+              "sha256": "a62a5015a90ff849d879752c5eace92454b522756373f30c45e2777af1d545af",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/b7661a8dc3c9706a8221b747ea22e0899164a997/agents/raven-code/plugins/code-flow/prompts/CODE_CONDUCT_default.md",
+              "url": "https://github.com/EverMind-AI/Raven/blob/b7661a8dc3c9706a8221b747ea22e0899164a997/agents/raven-code/plugins/code-flow/prompts/CODE_CONDUCT_default.md"
+            },
+            {
+              "commit": "b7661a8dc3c9706a8221b747ea22e0899164a997",
+              "path": "agents/raven-code/plugins/code-flow/prompts/CODE_DISCIPLINE.md",
+              "sha256": "fe7c1f8dcbcf7e205a9755474021c2ffa317568f6847eb83a4967ba684f3e316",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/b7661a8dc3c9706a8221b747ea22e0899164a997/agents/raven-code/plugins/code-flow/prompts/CODE_DISCIPLINE.md",
+              "url": "https://github.com/EverMind-AI/Raven/blob/b7661a8dc3c9706a8221b747ea22e0899164a997/agents/raven-code/plugins/code-flow/prompts/CODE_DISCIPLINE.md"
+            },
+            {
+              "commit": "b7661a8dc3c9706a8221b747ea22e0899164a997",
+              "path": "raven/agent/loop/turn_path.py",
+              "sha256": "5f49bd2a8a5628e78c9e127417897c5325eee89e367a708c0d7a6544116bdc40",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/b7661a8dc3c9706a8221b747ea22e0899164a997/raven/agent/loop/turn_path.py",
+              "url": "https://github.com/EverMind-AI/Raven/blob/b7661a8dc3c9706a8221b747ea22e0899164a997/raven/agent/loop/turn_path.py"
+            },
+            {
+              "commit": "b7661a8dc3c9706a8221b747ea22e0899164a997",
+              "path": "raven/agent/loop/wiring.py",
+              "sha256": "38e8f3cb882013e9a39da0916461c04d2ae34d5fee5777645007b81bcad48ddc",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/b7661a8dc3c9706a8221b747ea22e0899164a997/raven/agent/loop/wiring.py",
+              "url": "https://github.com/EverMind-AI/Raven/blob/b7661a8dc3c9706a8221b747ea22e0899164a997/raven/agent/loop/wiring.py"
+            },
+            {
+              "commit": "b7661a8dc3c9706a8221b747ea22e0899164a997",
+              "path": "raven/agent/subagent/backends/raven_loop.py",
+              "sha256": "77c55498a0cd9601989590ba6e46837be5fd61cb0e0dc60d22347de68d112c1f",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/b7661a8dc3c9706a8221b747ea22e0899164a997/raven/agent/subagent/backends/raven_loop.py",
+              "url": "https://github.com/EverMind-AI/Raven/blob/b7661a8dc3c9706a8221b747ea22e0899164a997/raven/agent/subagent/backends/raven_loop.py"
+            },
+            {
+              "commit": "b7661a8dc3c9706a8221b747ea22e0899164a997",
+              "path": "raven/agent/tools/context_retrieve.py",
+              "sha256": "b52d3de52c622059e0ea2f3ec2836f31ea8a0a34195d8dfb03e36b7e657f1083",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/b7661a8dc3c9706a8221b747ea22e0899164a997/raven/agent/tools/context_retrieve.py",
+              "url": "https://github.com/EverMind-AI/Raven/blob/b7661a8dc3c9706a8221b747ea22e0899164a997/raven/agent/tools/context_retrieve.py"
+            },
+            {
+              "commit": "b7661a8dc3c9706a8221b747ea22e0899164a997",
+              "path": "raven/agent/tools/filesystem.py",
+              "sha256": "504d47a4f016f63565db630a18a175f83c3697760d4006e74e5c45c6ce35ddf7",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/b7661a8dc3c9706a8221b747ea22e0899164a997/raven/agent/tools/filesystem.py",
+              "url": "https://github.com/EverMind-AI/Raven/blob/b7661a8dc3c9706a8221b747ea22e0899164a997/raven/agent/tools/filesystem.py"
+            },
+            {
+              "commit": "b7661a8dc3c9706a8221b747ea22e0899164a997",
+              "path": "raven/agent/tools/registry.py",
+              "sha256": "050044bd9d11eb9b3d7dc36594b2708fcac85defcdae4b519afbbccb02573617",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/b7661a8dc3c9706a8221b747ea22e0899164a997/raven/agent/tools/registry.py",
+              "url": "https://github.com/EverMind-AI/Raven/blob/b7661a8dc3c9706a8221b747ea22e0899164a997/raven/agent/tools/registry.py"
+            },
+            {
+              "commit": "b7661a8dc3c9706a8221b747ea22e0899164a997",
+              "path": "raven/agent/tools/shell.py",
+              "sha256": "a3df9bcebb454b72104024ef92328a9d8e1fe7335e08767d1bda3f9cb5cc2926",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/b7661a8dc3c9706a8221b747ea22e0899164a997/raven/agent/tools/shell.py",
+              "url": "https://github.com/EverMind-AI/Raven/blob/b7661a8dc3c9706a8221b747ea22e0899164a997/raven/agent/tools/shell.py"
+            },
+            {
+              "commit": "b7661a8dc3c9706a8221b747ea22e0899164a997",
+              "path": "raven/agent/tools/tool_search.py",
+              "sha256": "1821a51d547f107d07a57a2943b0d3b8bc870b0cb369bf9f07408093b2633d34",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/b7661a8dc3c9706a8221b747ea22e0899164a997/raven/agent/tools/tool_search.py",
+              "url": "https://github.com/EverMind-AI/Raven/blob/b7661a8dc3c9706a8221b747ea22e0899164a997/raven/agent/tools/tool_search.py"
+            }
+          ],
+          "path": "source-captures/raven/85942289aa4117389f85"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -10313,6 +11476,48 @@
           "agent_id": "agenticseek",
           "agent": "agenticSeek",
           "repository": "Fosowl/agenticSeek",
+          "snapshot": "24ac55b0ea6b9d4f0739",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:14.702897+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "af6a7f77fa80d6c201958cde77356735ff239e12",
+              "path": "prompts/base/coder_agent.txt",
+              "sha256": "34a7cd61d9b73b21aa2837e59cf0bf8a39c8e9151c3ef654ee8f8b0ef6d3c135",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/af6a7f77fa80d6c201958cde77356735ff239e12/prompts/base/coder_agent.txt",
+              "url": "https://github.com/Fosowl/agenticSeek/blob/af6a7f77fa80d6c201958cde77356735ff239e12/prompts/base/coder_agent.txt"
+            },
+            {
+              "commit": "af6a7f77fa80d6c201958cde77356735ff239e12",
+              "path": "sources/agents/code_agent.py",
+              "sha256": "ae5d322ca9e6687e2ee651f2b781f1224b568b4deba9ddd4b4170e76163ff63f",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/af6a7f77fa80d6c201958cde77356735ff239e12/sources/agents/code_agent.py",
+              "url": "https://github.com/Fosowl/agenticSeek/blob/af6a7f77fa80d6c201958cde77356735ff239e12/sources/agents/code_agent.py"
+            }
+          ],
+          "path": "source-captures/agenticseek/24ac55b0ea6b9d4f0739"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "agenticseek",
+          "agent": "agenticSeek",
+          "repository": "Fosowl/agenticSeek",
           "snapshot": "8f4a6af02c2b1e08de8d",
           "selection": "latest-default-branch",
           "archived_at": "2026-12-14T20:53:38.855331+00:00",
@@ -10574,6 +11779,68 @@
         "1fe22af5f800d8c3024e9968d35bb75bd09e6b79"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "gemini-cli",
+          "agent": "gemini-cli",
+          "repository": "google-gemini/gemini-cli",
+          "snapshot": "b0e462bd43ad622c087a",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:15.279903+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "84cf74b131c2fce9c57d6f7aa7fff2602149b146",
+              "path": "packages/core/src/config/config.ts",
+              "sha256": "b0e7ef14ec3c71206dde5ea391ebdceb3bdca66f6ceb7b2028b131193071a321",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/84cf74b131c2fce9c57d6f7aa7fff2602149b146/packages/core/src/config/config.ts",
+              "url": "https://github.com/google-gemini/gemini-cli/blob/84cf74b131c2fce9c57d6f7aa7fff2602149b146/packages/core/src/config/config.ts"
+            },
+            {
+              "commit": "84cf74b131c2fce9c57d6f7aa7fff2602149b146",
+              "path": "packages/core/src/prompts/snippets.ts",
+              "sha256": "b2cccbd0cf68e33d057f33938e457fe3c781cc7e65c593f7a3974d70c5c68fe7",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/84cf74b131c2fce9c57d6f7aa7fff2602149b146/packages/core/src/prompts/snippets.ts",
+              "url": "https://github.com/google-gemini/gemini-cli/blob/84cf74b131c2fce9c57d6f7aa7fff2602149b146/packages/core/src/prompts/snippets.ts"
+            },
+            {
+              "commit": "84cf74b131c2fce9c57d6f7aa7fff2602149b146",
+              "path": "packages/core/src/scheduler/tool-executor.ts",
+              "sha256": "856e226b702d97c8c8236828ecf9b092e9c6781b0e3c429089f7c6d5fff2f842",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/84cf74b131c2fce9c57d6f7aa7fff2602149b146/packages/core/src/scheduler/tool-executor.ts",
+              "url": "https://github.com/google-gemini/gemini-cli/blob/84cf74b131c2fce9c57d6f7aa7fff2602149b146/packages/core/src/scheduler/tool-executor.ts"
+            },
+            {
+              "commit": "84cf74b131c2fce9c57d6f7aa7fff2602149b146",
+              "path": "packages/core/src/tools/exit-plan-mode.ts",
+              "sha256": "1e1589584223a824c817a24be784cf84922fc67785c544ec99e10dfe1e889435",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/84cf74b131c2fce9c57d6f7aa7fff2602149b146/packages/core/src/tools/exit-plan-mode.ts",
+              "url": "https://github.com/google-gemini/gemini-cli/blob/84cf74b131c2fce9c57d6f7aa7fff2602149b146/packages/core/src/tools/exit-plan-mode.ts"
+            }
+          ],
+          "path": "source-captures/gemini-cli/b0e462bd43ad622c087a"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -10974,6 +12241,58 @@
           "agent_id": "nanobot",
           "agent": "nanobot",
           "repository": "HKUDS/nanobot",
+          "snapshot": "30f4e1d5e0e58e8a3232",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:15.245305+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "fd4274586b33af4fa9ffaab8f3e908c6ecec4a03",
+              "path": "nanobot/agent/runner.py",
+              "sha256": "116353afae9aaa84f01cd9a1493bc934f02db5023d20915508bbd7f34ee6ed6c",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/fd4274586b33af4fa9ffaab8f3e908c6ecec4a03/nanobot/agent/runner.py",
+              "url": "https://github.com/HKUDS/nanobot/blob/fd4274586b33af4fa9ffaab8f3e908c6ecec4a03/nanobot/agent/runner.py"
+            },
+            {
+              "commit": "fd4274586b33af4fa9ffaab8f3e908c6ecec4a03",
+              "path": "nanobot/agent/tools/filesystem.py",
+              "sha256": "ffb4d0eec68e8d5ea48fb1d5e7873d4ee8622ab530932a2026d37324330839e8",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/fd4274586b33af4fa9ffaab8f3e908c6ecec4a03/nanobot/agent/tools/filesystem.py",
+              "url": "https://github.com/HKUDS/nanobot/blob/fd4274586b33af4fa9ffaab8f3e908c6ecec4a03/nanobot/agent/tools/filesystem.py"
+            },
+            {
+              "commit": "fd4274586b33af4fa9ffaab8f3e908c6ecec4a03",
+              "path": "nanobot/templates/AGENTS.md",
+              "sha256": "5236aa834de695ee9c95c6ed742106f673d32a3121f85fc6b3a2056c988cb2de",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/fd4274586b33af4fa9ffaab8f3e908c6ecec4a03/nanobot/templates/AGENTS.md",
+              "url": "https://github.com/HKUDS/nanobot/blob/fd4274586b33af4fa9ffaab8f3e908c6ecec4a03/nanobot/templates/AGENTS.md"
+            }
+          ],
+          "path": "source-captures/nanobot/30f4e1d5e0e58e8a3232"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "nanobot",
+          "agent": "nanobot",
+          "repository": "HKUDS/nanobot",
           "snapshot": "fc7f691af2bf18a8d7fe",
           "selection": "latest-default-branch",
           "archived_at": "2026-12-14T20:53:39.538635+00:00",
@@ -11268,6 +12587,49 @@
           "agent_id": "tianshu-harness",
           "agent": "Tianshu-harness",
           "repository": "huiliyi37/Tianshu-harness",
+          "snapshot": "3778e8d594d071da8b9b",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:15.970321+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "97f9371576130eeff7bb618a267c0328ca41d81b",
+              "path": "src/prompt/static.ts",
+              "sha256": "3396340b866405feb7bcb9b1363dcf0612dd277a957a9eed33e04870790476c6",
+              "roles": [
+                "prompt",
+                "tools"
+              ],
+              "archive_path": "files/97f9371576130eeff7bb618a267c0328ca41d81b/src/prompt/static.ts",
+              "url": "https://github.com/huiliyi37/Tianshu-harness/blob/97f9371576130eeff7bb618a267c0328ca41d81b/src/prompt/static.ts"
+            },
+            {
+              "commit": "97f9371576130eeff7bb618a267c0328ca41d81b",
+              "path": "src/tools/output-store.ts",
+              "sha256": "dd7e0dcaf1849dcfaa1eeb77e2907a0dd844d2188eaabd11639ed854f25e08c9",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/97f9371576130eeff7bb618a267c0328ca41d81b/src/tools/output-store.ts",
+              "url": "https://github.com/huiliyi37/Tianshu-harness/blob/97f9371576130eeff7bb618a267c0328ca41d81b/src/tools/output-store.ts"
+            }
+          ],
+          "path": "source-captures/tianshu-harness/3778e8d594d071da8b9b"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "tianshu-harness",
+          "agent": "Tianshu-harness",
+          "repository": "huiliyi37/Tianshu-harness",
           "snapshot": "390c76ada401664b7db7",
           "selection": "survey-pinned",
           "archived_at": "2026-11-17T11:26:45.523850+00:00",
@@ -11480,6 +12842,88 @@
         "bd0ab67e8b00c8d27d03cbc9d163bdaf20c37213"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "kilocode",
+          "agent": "kilocode",
+          "repository": "Kilo-Org/kilocode",
+          "snapshot": "02dfe8d69b9213cc0143",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:15.887958+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913",
+              "path": "packages/core/src/tool-output-store.ts",
+              "sha256": "3eea248408c62f7ce4c56433dabdbabf8507095dda812b41a1e1168b713536b2",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/core/src/tool-output-store.ts",
+              "url": "https://github.com/Kilo-Org/kilocode/blob/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/core/src/tool-output-store.ts"
+            },
+            {
+              "commit": "f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913",
+              "path": "packages/core/src/tool/registry.ts",
+              "sha256": "cf2f73a4c6ed6ede7ba1cac30dac9bdf004142461d5bbcc8d55421cb2def7254",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/core/src/tool/registry.ts",
+              "url": "https://github.com/Kilo-Org/kilocode/blob/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/core/src/tool/registry.ts"
+            },
+            {
+              "commit": "f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913",
+              "path": "packages/opencode/src/session/prompt.ts",
+              "sha256": "d6e78793492be8fd3f20221ec80568f4a8bf049e97a8e66237d2dbef6e2b42e9",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/opencode/src/session/prompt.ts",
+              "url": "https://github.com/Kilo-Org/kilocode/blob/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/opencode/src/session/prompt.ts"
+            },
+            {
+              "commit": "f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913",
+              "path": "packages/opencode/src/session/prompt/default.txt",
+              "sha256": "432fa50e0f0c5fe4403c94e14bad8dc1627278962678933bf98d7195bc493d22",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/opencode/src/session/prompt/default.txt",
+              "url": "https://github.com/Kilo-Org/kilocode/blob/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/opencode/src/session/prompt/default.txt"
+            },
+            {
+              "commit": "f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913",
+              "path": "packages/opencode/src/tool/registry.ts",
+              "sha256": "e24392096f747ef3bfc86e22cb5be7119855e78bfe07c6b1f0b2baddd4d5db77",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/opencode/src/tool/registry.ts",
+              "url": "https://github.com/Kilo-Org/kilocode/blob/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/opencode/src/tool/registry.ts"
+            },
+            {
+              "commit": "f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913",
+              "path": "packages/opencode/src/tool/task.ts",
+              "sha256": "814bcb4fb80be3a2cbd66f3f343ca86d7c647717e054d175d6dcca49e83a0c1a",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/opencode/src/tool/task.ts",
+              "url": "https://github.com/Kilo-Org/kilocode/blob/f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913/packages/opencode/src/tool/task.ts"
+            }
+          ],
+          "path": "source-captures/kilocode/02dfe8d69b9213cc0143"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -11930,6 +13374,48 @@
           "agent_id": "devopsgpt",
           "agent": "DevOpsGPT",
           "repository": "kuafuai/DevOpsGPT",
+          "snapshot": "36ed0de89084d756277c",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:16.040178+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "91ca559e13108d21585e1240ffff008fb8bb8dd8",
+              "path": "backend/app/pkgs/prompt/code_basic.py",
+              "sha256": "4eb1bab4e4edb7d71a95e20a03529f30e5af4e8e73282e6a95b491597616d5eb",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/91ca559e13108d21585e1240ffff008fb8bb8dd8/backend/app/pkgs/prompt/code_basic.py",
+              "url": "https://github.com/kuafuai/DevOpsGPT/blob/91ca559e13108d21585e1240ffff008fb8bb8dd8/backend/app/pkgs/prompt/code_basic.py"
+            },
+            {
+              "commit": "91ca559e13108d21585e1240ffff008fb8bb8dd8",
+              "path": "backend/app/pkgs/tools/llm_basic.py",
+              "sha256": "a894d413d7cf8b303516529139d35755b275c9735040ab58deba9b33d2ba6a93",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/91ca559e13108d21585e1240ffff008fb8bb8dd8/backend/app/pkgs/tools/llm_basic.py",
+              "url": "https://github.com/kuafuai/DevOpsGPT/blob/91ca559e13108d21585e1240ffff008fb8bb8dd8/backend/app/pkgs/tools/llm_basic.py"
+            }
+          ],
+          "path": "source-captures/devopsgpt/36ed0de89084d756277c"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "devopsgpt",
+          "agent": "DevOpsGPT",
+          "repository": "kuafuai/DevOpsGPT",
           "snapshot": "2f1a17ab1a5e8c5026ce",
           "selection": "survey-pinned",
           "archived_at": "2026-11-17T11:26:45.666152+00:00",
@@ -11998,6 +13484,48 @@
         "2cd47b74226f76c785f0679e6ccc61e33e55b7e6"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "autoref",
+          "agent": "AutoRef",
+          "repository": "KuOnoda/AutoRef",
+          "snapshot": "e8347bbefd9c32c6267f",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:16.397353+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "8102a6f8ed1ba39657317c904f99349ac05d8cf7",
+              "path": "autoref/search/loop.py",
+              "sha256": "12a2e5e823d28ee79bbb031a64ce7b087acbb94b5ca30ea0c99ff9036d1be817",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/8102a6f8ed1ba39657317c904f99349ac05d8cf7/autoref/search/loop.py",
+              "url": "https://github.com/KuOnoda/AutoRef/blob/8102a6f8ed1ba39657317c904f99349ac05d8cf7/autoref/search/loop.py"
+            },
+            {
+              "commit": "8102a6f8ed1ba39657317c904f99349ac05d8cf7",
+              "path": "harnesses/autoref_harness.py",
+              "sha256": "d235e7edb87bf532f34a556a173c81bff6885eabe43597d8e6b67e90bf453e25",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/8102a6f8ed1ba39657317c904f99349ac05d8cf7/harnesses/autoref_harness.py",
+              "url": "https://github.com/KuOnoda/AutoRef/blob/8102a6f8ed1ba39657317c904f99349ac05d8cf7/harnesses/autoref_harness.py"
+            }
+          ],
+          "path": "source-captures/autoref/e8347bbefd9c32c6267f"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -12528,6 +14056,88 @@
           "agent_id": "letta-code",
           "agent": "letta-code",
           "repository": "letta-ai/letta-code",
+          "snapshot": "9ca2610474d182a647f8",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:16.642478+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "18e61fb3017af71b6ba4157391ca0be3d8ae03f0",
+              "path": "src/agent/prompts/letta_local_memfs.md",
+              "sha256": "3d4a4eb4193639e8c358adcb5cb11d2ab2d7451c67dc2d4f884cfd7b14cf1e9a",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/18e61fb3017af71b6ba4157391ca0be3d8ae03f0/src/agent/prompts/letta_local_memfs.md",
+              "url": "https://github.com/letta-ai/letta-code/blob/18e61fb3017af71b6ba4157391ca0be3d8ae03f0/src/agent/prompts/letta_local_memfs.md"
+            },
+            {
+              "commit": "18e61fb3017af71b6ba4157391ca0be3d8ae03f0",
+              "path": "src/tools/impl/bash.ts",
+              "sha256": "ca1ca714440cab0bb0486d62bff7216bb2d975ed304c590dd3cf2cca66fa8da4",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/18e61fb3017af71b6ba4157391ca0be3d8ae03f0/src/tools/impl/bash.ts",
+              "url": "https://github.com/letta-ai/letta-code/blob/18e61fb3017af71b6ba4157391ca0be3d8ae03f0/src/tools/impl/bash.ts"
+            },
+            {
+              "commit": "18e61fb3017af71b6ba4157391ca0be3d8ae03f0",
+              "path": "src/tools/impl/code-mode.ts",
+              "sha256": "eb1a3f685cb930c0ac1e4e95aa06242d730d3b996b9ed1fb83e002caa1661f6d",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/18e61fb3017af71b6ba4157391ca0be3d8ae03f0/src/tools/impl/code-mode.ts",
+              "url": "https://github.com/letta-ai/letta-code/blob/18e61fb3017af71b6ba4157391ca0be3d8ae03f0/src/tools/impl/code-mode.ts"
+            },
+            {
+              "commit": "18e61fb3017af71b6ba4157391ca0be3d8ae03f0",
+              "path": "src/tools/impl/truncation.ts",
+              "sha256": "3100a8643ece93f4f7f4bfd0830c7d52f4ca3bccc2e851c31606f372da877fdc",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/18e61fb3017af71b6ba4157391ca0be3d8ae03f0/src/tools/impl/truncation.ts",
+              "url": "https://github.com/letta-ai/letta-code/blob/18e61fb3017af71b6ba4157391ca0be3d8ae03f0/src/tools/impl/truncation.ts"
+            },
+            {
+              "commit": "18e61fb3017af71b6ba4157391ca0be3d8ae03f0",
+              "path": "src/tools/toolset-catalog.ts",
+              "sha256": "8cdd65721e7a60c11015bd5fd75b4ce0a52a50a337e2e12f46567589991867f4",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/18e61fb3017af71b6ba4157391ca0be3d8ae03f0/src/tools/toolset-catalog.ts",
+              "url": "https://github.com/letta-ai/letta-code/blob/18e61fb3017af71b6ba4157391ca0be3d8ae03f0/src/tools/toolset-catalog.ts"
+            },
+            {
+              "commit": "18e61fb3017af71b6ba4157391ca0be3d8ae03f0",
+              "path": "src/tools/workflow/workflow-engine.ts",
+              "sha256": "91dcc93977e19d4106359f3d59a9b629280da611b2459dca27c9bcc4d80d7634",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/18e61fb3017af71b6ba4157391ca0be3d8ae03f0/src/tools/workflow/workflow-engine.ts",
+              "url": "https://github.com/letta-ai/letta-code/blob/18e61fb3017af71b6ba4157391ca0be3d8ae03f0/src/tools/workflow/workflow-engine.ts"
+            }
+          ],
+          "path": "source-captures/letta-code/9ca2610474d182a647f8"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "letta-code",
+          "agent": "letta-code",
+          "repository": "letta-ai/letta-code",
           "snapshot": "01f937010758b00fd9c4",
           "selection": "latest-default-branch",
           "archived_at": "2026-12-14T20:53:40.948540+00:00",
@@ -12987,6 +14597,68 @@
           "agent_id": "librechat",
           "agent": "LibreChat",
           "repository": "LibreChat-AI/LibreChat",
+          "snapshot": "1047505dd88332a4ce62",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:17.051828+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "f445c04b73675af84b80c66b4fa9c62a919620a8",
+              "path": "packages/api/src/agents/initialize.ts",
+              "sha256": "2c3aea08fcf1bad7e3e759d06fcddc48e5134000491d8f4a3bb21f3c88f027c6",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/f445c04b73675af84b80c66b4fa9c62a919620a8/packages/api/src/agents/initialize.ts",
+              "url": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/packages/api/src/agents/initialize.ts"
+            },
+            {
+              "commit": "f445c04b73675af84b80c66b4fa9c62a919620a8",
+              "path": "packages/api/src/agents/ptc.ts",
+              "sha256": "dc192c7762d10396ed6ef777899416021d95c73fb33e31bcf199cfd07e7ae42a",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/f445c04b73675af84b80c66b4fa9c62a919620a8/packages/api/src/agents/ptc.ts",
+              "url": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/packages/api/src/agents/ptc.ts"
+            },
+            {
+              "commit": "f445c04b73675af84b80c66b4fa9c62a919620a8",
+              "path": "packages/api/src/agents/run.ts",
+              "sha256": "9e01ccd1cfbef536021efea3fb338cb001d65b6790b2927645a18b5d65e01673",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/f445c04b73675af84b80c66b4fa9c62a919620a8/packages/api/src/agents/run.ts",
+              "url": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/packages/api/src/agents/run.ts"
+            },
+            {
+              "commit": "f445c04b73675af84b80c66b4fa9c62a919620a8",
+              "path": "packages/api/src/agents/tools.ts",
+              "sha256": "9bb5996f3c7d549798c3c464702d0f67245069c9abd32152a9f0b5c5f1be652f",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/f445c04b73675af84b80c66b4fa9c62a919620a8/packages/api/src/agents/tools.ts",
+              "url": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/packages/api/src/agents/tools.ts"
+            }
+          ],
+          "path": "source-captures/librechat/1047505dd88332a4ce62"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "librechat",
+          "agent": "LibreChat",
+          "repository": "LibreChat-AI/LibreChat",
           "snapshot": "5d3ebd56b15ac21a87f0",
           "selection": "latest-default-branch",
           "archived_at": "2026-12-14T20:53:40.991105+00:00",
@@ -13277,6 +14949,68 @@
         "d0fa9b14d26f1a54349631cdea85c81e83a70529"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "looptroop",
+          "agent": "LoopTroop",
+          "repository": "looptroop-ai/LoopTroop",
+          "snapshot": "56895966e17e6831c735",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:16.985043+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "aba9b4db8cc88d445b50f6865f9a4432252609bc",
+              "path": "server/opencode/toolPolicy.ts",
+              "sha256": "8d703ad44a3f7c3f1f5a191fc0521a787e6b2d2fb1cdfc495a70b457a8d7f6b9",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/aba9b4db8cc88d445b50f6865f9a4432252609bc/server/opencode/toolPolicy.ts",
+              "url": "https://github.com/looptroop-ai/LoopTroop/blob/aba9b4db8cc88d445b50f6865f9a4432252609bc/server/opencode/toolPolicy.ts"
+            },
+            {
+              "commit": "aba9b4db8cc88d445b50f6865f9a4432252609bc",
+              "path": "server/prompts/globalRules.ts",
+              "sha256": "3eb4a76e0f056308f611e5fd67eb73746a4177c6a2dcc84516f1c3faeab90323",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/aba9b4db8cc88d445b50f6865f9a4432252609bc/server/prompts/globalRules.ts",
+              "url": "https://github.com/looptroop-ai/LoopTroop/blob/aba9b4db8cc88d445b50f6865f9a4432252609bc/server/prompts/globalRules.ts"
+            },
+            {
+              "commit": "aba9b4db8cc88d445b50f6865f9a4432252609bc",
+              "path": "server/prompts/index.ts",
+              "sha256": "c032cec4794c393d7a8cdc19c13f871eaa41519dbb35bbde826f29a189b27081",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/aba9b4db8cc88d445b50f6865f9a4432252609bc/server/prompts/index.ts",
+              "url": "https://github.com/looptroop-ai/LoopTroop/blob/aba9b4db8cc88d445b50f6865f9a4432252609bc/server/prompts/index.ts"
+            },
+            {
+              "commit": "aba9b4db8cc88d445b50f6865f9a4432252609bc",
+              "path": "server/workflow/runOpenCodePrompt.ts",
+              "sha256": "602b9a33f635d0e882dec30fc0fc648868538bc71886f8ba065c901dd0f45cf2",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/aba9b4db8cc88d445b50f6865f9a4432252609bc/server/workflow/runOpenCodePrompt.ts",
+              "url": "https://github.com/looptroop-ai/LoopTroop/blob/aba9b4db8cc88d445b50f6865f9a4432252609bc/server/workflow/runOpenCodePrompt.ts"
+            }
+          ],
+          "path": "source-captures/looptroop/56895966e17e6831c735"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -13636,6 +15370,59 @@
           "agent_id": "web3gpt",
           "agent": "web3gpt",
           "repository": "markeljan/web3gpt",
+          "snapshot": "5079a4bcfb724025e86e",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:17.160287+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "08bcb5ac8f26a84fbc4d8c9ce2189f3962589e30",
+              "path": "lib/constants.ts",
+              "sha256": "76516fb7b863fae5d217b72276fcd468b3f0b7a18ec5446175f1743efc0666f8",
+              "roles": [
+                "prompt",
+                "tools"
+              ],
+              "archive_path": "files/08bcb5ac8f26a84fbc4d8c9ce2189f3962589e30/lib/constants.ts",
+              "url": "https://github.com/markeljan/web3gpt/blob/08bcb5ac8f26a84fbc4d8c9ce2189f3962589e30/lib/constants.ts"
+            },
+            {
+              "commit": "08bcb5ac8f26a84fbc4d8c9ce2189f3962589e30",
+              "path": "lib/solidity/deployment-tool-result.ts",
+              "sha256": "658a9d40720b2d015c2d35cc9eb556a8849bd5e7f3047891c87e04ae953c8078",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/08bcb5ac8f26a84fbc4d8c9ce2189f3962589e30/lib/solidity/deployment-tool-result.ts",
+              "url": "https://github.com/markeljan/web3gpt/blob/08bcb5ac8f26a84fbc4d8c9ce2189f3962589e30/lib/solidity/deployment-tool-result.ts"
+            },
+            {
+              "commit": "08bcb5ac8f26a84fbc4d8c9ce2189f3962589e30",
+              "path": "lib/tools.ts",
+              "sha256": "235eba2911354310bb8f3e08b01bafda3bf5b145db5dfa32b91890ac25d0aff6",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/08bcb5ac8f26a84fbc4d8c9ce2189f3962589e30/lib/tools.ts",
+              "url": "https://github.com/markeljan/web3gpt/blob/08bcb5ac8f26a84fbc4d8c9ce2189f3962589e30/lib/tools.ts"
+            }
+          ],
+          "path": "source-captures/web3gpt/5079a4bcfb724025e86e"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "web3gpt",
+          "agent": "web3gpt",
+          "repository": "markeljan/web3gpt",
           "snapshot": "b6376dffb0f794056267",
           "selection": "latest-default-branch",
           "archived_at": "2026-12-07T15:21:56.536846+00:00",
@@ -13898,6 +15685,78 @@
         "72bf7d72474bcf82734753e620f2d0478e80c8e7"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "markus",
+          "agent": "markus",
+          "repository": "markus-global/markus",
+          "snapshot": "9199199687b6cf9e5369",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:18.302184+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "a4813062f60f5b737bdc9b1d576c8a85a932e3de",
+              "path": "packages/core/src/agent-manager.ts",
+              "sha256": "990b46f3fe8e1b8b3559da6bdcd7cf12e5abc7e6e8c3a94c751abe4eb1afb3c8",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/agent-manager.ts",
+              "url": "https://github.com/markus-global/markus/blob/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/agent-manager.ts"
+            },
+            {
+              "commit": "a4813062f60f5b737bdc9b1d576c8a85a932e3de",
+              "path": "packages/core/src/context-engine.ts",
+              "sha256": "82ba3779afe769e222d95f9a1b2aee5e67e2d37fdc75fbc4dba5b3af6f5b89b2",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/context-engine.ts",
+              "url": "https://github.com/markus-global/markus/blob/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/context-engine.ts"
+            },
+            {
+              "commit": "a4813062f60f5b737bdc9b1d576c8a85a932e3de",
+              "path": "packages/core/src/tools/builtin.ts",
+              "sha256": "e938433f6064a3215adabff5bc526900d04d7050292627ee37f974ffe6e44df9",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/tools/builtin.ts",
+              "url": "https://github.com/markus-global/markus/blob/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/tools/builtin.ts"
+            },
+            {
+              "commit": "a4813062f60f5b737bdc9b1d576c8a85a932e3de",
+              "path": "packages/core/src/tools/session.ts",
+              "sha256": "f724160faca374fb21a7a1c59406a9e60749d9b1d0ba3ac805c588311b9ddb1d",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/tools/session.ts",
+              "url": "https://github.com/markus-global/markus/blob/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/tools/session.ts"
+            },
+            {
+              "commit": "a4813062f60f5b737bdc9b1d576c8a85a932e3de",
+              "path": "packages/core/src/tools/subagent.ts",
+              "sha256": "ccf36c8ae371ef4010a45718b75b3aba58e71cf9b9845e16cdb1ece0eb202639",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/tools/subagent.ts",
+              "url": "https://github.com/markus-global/markus/blob/a4813062f60f5b737bdc9b1d576c8a85a932e3de/packages/core/src/tools/subagent.ts"
+            }
+          ],
+          "path": "source-captures/markus/9199199687b6cf9e5369"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -14481,6 +16340,48 @@
           "agent_id": "ctxagent",
           "agent": "CTXAgent",
           "repository": "MatthiasHBusch/CTXAgent",
+          "snapshot": "146f03720fdda4cd1adf",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:17.967134+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "e88292b95aa7711fbcd24c778b883f5b0fd1c308",
+              "path": "ctxagent/agent.py",
+              "sha256": "4f6edbb1b4c5392a4191694c9014333f693ccfb166f7b265620172a2a78bbd4d",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/e88292b95aa7711fbcd24c778b883f5b0fd1c308/ctxagent/agent.py",
+              "url": "https://github.com/MatthiasHBusch/CTXAgent/blob/e88292b95aa7711fbcd24c778b883f5b0fd1c308/ctxagent/agent.py"
+            },
+            {
+              "commit": "e88292b95aa7711fbcd24c778b883f5b0fd1c308",
+              "path": "ctxagent/tools.py",
+              "sha256": "4fee778a883d5e3fe0d8bbc04c885be4c4b130f7a24f4104bef3e1d99358b85e",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/e88292b95aa7711fbcd24c778b883f5b0fd1c308/ctxagent/tools.py",
+              "url": "https://github.com/MatthiasHBusch/CTXAgent/blob/e88292b95aa7711fbcd24c778b883f5b0fd1c308/ctxagent/tools.py"
+            }
+          ],
+          "path": "source-captures/ctxagent/146f03720fdda4cd1adf"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "ctxagent",
+          "agent": "CTXAgent",
+          "repository": "MatthiasHBusch/CTXAgent",
           "snapshot": "755f6046356f48e8875e",
           "selection": "latest-default-branch",
           "archived_at": "2026-11-30T15:27:47.189659+00:00",
@@ -14734,6 +16635,58 @@
         "cbaf3357c7d9810bfa1f91f075cae7f533554f80"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "anything-llm",
+          "agent": "anything-llm",
+          "repository": "Mintplex-Labs/anything-llm",
+          "snapshot": "0f00bb829539671084f0",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:18.493762+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "e08c4e94ba8898acc8b4b42f429b448ffe6c83b1",
+              "path": "server/models/systemSettings.js",
+              "sha256": "869236557e33f130e451069cb449c515044f2ced914ba111d59c8c5b867349f7",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/e08c4e94ba8898acc8b4b42f429b448ffe6c83b1/server/models/systemSettings.js",
+              "url": "https://github.com/Mintplex-Labs/anything-llm/blob/e08c4e94ba8898acc8b4b42f429b448ffe6c83b1/server/models/systemSettings.js"
+            },
+            {
+              "commit": "e08c4e94ba8898acc8b4b42f429b448ffe6c83b1",
+              "path": "server/utils/agents/aibitat/index.js",
+              "sha256": "1fb4a6a66ce5f024690235f402eb162fdf23444fcc356267deafde96583897bc",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/e08c4e94ba8898acc8b4b42f429b448ffe6c83b1/server/utils/agents/aibitat/index.js",
+              "url": "https://github.com/Mintplex-Labs/anything-llm/blob/e08c4e94ba8898acc8b4b42f429b448ffe6c83b1/server/utils/agents/aibitat/index.js"
+            },
+            {
+              "commit": "e08c4e94ba8898acc8b4b42f429b448ffe6c83b1",
+              "path": "server/utils/agents/aibitat/plugins/filesystem/index.js",
+              "sha256": "45c957bdc9aa8200c3d4e8c05c2a3c3df24b6f18768ae528104e18ab7c8cd53a",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/e08c4e94ba8898acc8b4b42f429b448ffe6c83b1/server/utils/agents/aibitat/plugins/filesystem/index.js",
+              "url": "https://github.com/Mintplex-Labs/anything-llm/blob/e08c4e94ba8898acc8b4b42f429b448ffe6c83b1/server/utils/agents/aibitat/plugins/filesystem/index.js"
+            }
+          ],
+          "path": "source-captures/anything-llm/0f00bb829539671084f0"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -15329,6 +17282,78 @@
         "4cc5600403885e1d9bc2cba6750f5c3c42dbed2f"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "octomind",
+          "agent": "octomind",
+          "repository": "Muvon/octomind",
+          "snapshot": "e75d83c171c21652b8bd",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:19.102873+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "840b498dec3741f6efa5f317f76829665db79782",
+              "path": "config-templates/default.toml",
+              "sha256": "f5c94c88ea9f7fc1f21e629071bef2fe1d69d433a7ea867b343b559b655ea35b",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/840b498dec3741f6efa5f317f76829665db79782/config-templates/default.toml",
+              "url": "https://github.com/Muvon/octomind/blob/840b498dec3741f6efa5f317f76829665db79782/config-templates/default.toml"
+            },
+            {
+              "commit": "840b498dec3741f6efa5f317f76829665db79782",
+              "path": "src/mcp/runtime/capability.rs",
+              "sha256": "203a3bce1994a781dc81318de4028e731e4125bdc73cfbd44656bbfc014e7bb0",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/840b498dec3741f6efa5f317f76829665db79782/src/mcp/runtime/capability.rs",
+              "url": "https://github.com/Muvon/octomind/blob/840b498dec3741f6efa5f317f76829665db79782/src/mcp/runtime/capability.rs"
+            },
+            {
+              "commit": "840b498dec3741f6efa5f317f76829665db79782",
+              "path": "src/providers.rs",
+              "sha256": "c8d60d89b9f43aab43b0d91d0eacee987d033a6e41ac4964c040f2891b29f866",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/840b498dec3741f6efa5f317f76829665db79782/src/providers.rs",
+              "url": "https://github.com/Muvon/octomind/blob/840b498dec3741f6efa5f317f76829665db79782/src/providers.rs"
+            },
+            {
+              "commit": "840b498dec3741f6efa5f317f76829665db79782",
+              "path": "src/session/chat/response/tool_result_processor.rs",
+              "sha256": "617e4e60965cd3b7ca774b1731511273df3c4c36672437b7be13fe64199a1611",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/840b498dec3741f6efa5f317f76829665db79782/src/session/chat/response/tool_result_processor.rs",
+              "url": "https://github.com/Muvon/octomind/blob/840b498dec3741f6efa5f317f76829665db79782/src/session/chat/response/tool_result_processor.rs"
+            },
+            {
+              "commit": "840b498dec3741f6efa5f317f76829665db79782",
+              "path": "src/session/prompt.rs",
+              "sha256": "802769f105f559230721801f99025c6303459e88ea462f39372cb62db3c17948",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/840b498dec3741f6efa5f317f76829665db79782/src/session/prompt.rs",
+              "url": "https://github.com/Muvon/octomind/blob/840b498dec3741f6efa5f317f76829665db79782/src/session/prompt.rs"
+            }
+          ],
+          "path": "source-captures/octomind/e75d83c171c21652b8bd"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -17039,6 +19064,78 @@
           "agent_id": "orkas",
           "agent": "Orkas",
           "repository": "Orkas-AI/Orkas",
+          "snapshot": "8497717f373802fd17bb",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:20.100856+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "22246576fcd66899e82a39d3732d323a154b9010",
+              "path": "src/main/model/core-agent/local-tools.ts",
+              "sha256": "0b6326c650bf30abfe38dc4b205536be596a5de19af8fd8350a050ba68b63087",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/22246576fcd66899e82a39d3732d323a154b9010/src/main/model/core-agent/local-tools.ts",
+              "url": "https://github.com/Orkas-AI/Orkas/blob/22246576fcd66899e82a39d3732d323a154b9010/src/main/model/core-agent/local-tools.ts"
+            },
+            {
+              "commit": "22246576fcd66899e82a39d3732d323a154b9010",
+              "path": "src/main/model/core-agent/tool-result-tools.ts",
+              "sha256": "5e2a011768f0d95c42faf0d25c2c8c343317abcf16e04e9e0daaf3f33ed2a1b7",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/22246576fcd66899e82a39d3732d323a154b9010/src/main/model/core-agent/tool-result-tools.ts",
+              "url": "https://github.com/Orkas-AI/Orkas/blob/22246576fcd66899e82a39d3732d323a154b9010/src/main/model/core-agent/tool-result-tools.ts"
+            },
+            {
+              "commit": "22246576fcd66899e82a39d3732d323a154b9010",
+              "path": "src/main/model/core-agent/tool-surface.ts",
+              "sha256": "14be50edcf7fb947585de679aaf7a500e912d18fc40858d982ea948a4f89a53b",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/22246576fcd66899e82a39d3732d323a154b9010/src/main/model/core-agent/tool-surface.ts",
+              "url": "https://github.com/Orkas-AI/Orkas/blob/22246576fcd66899e82a39d3732d323a154b9010/src/main/model/core-agent/tool-surface.ts"
+            },
+            {
+              "commit": "22246576fcd66899e82a39d3732d323a154b9010",
+              "path": "src/main/prompts/chat_commander.md",
+              "sha256": "6461a3b4b8ca4d58dca23132dc477b328c89b44dcf1ca44c22ccbfefe621315a",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/22246576fcd66899e82a39d3732d323a154b9010/src/main/prompts/chat_commander.md",
+              "url": "https://github.com/Orkas-AI/Orkas/blob/22246576fcd66899e82a39d3732d323a154b9010/src/main/prompts/chat_commander.md"
+            },
+            {
+              "commit": "22246576fcd66899e82a39d3732d323a154b9010",
+              "path": "src/main/prompts/chat_shared_rules.md",
+              "sha256": "c10d7f4f4d6da713626afe31075a16d469b3dffcd4a2db9c75b21916183e4096",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/22246576fcd66899e82a39d3732d323a154b9010/src/main/prompts/chat_shared_rules.md",
+              "url": "https://github.com/Orkas-AI/Orkas/blob/22246576fcd66899e82a39d3732d323a154b9010/src/main/prompts/chat_shared_rules.md"
+            }
+          ],
+          "path": "source-captures/orkas/8497717f373802fd17bb"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "orkas",
+          "agent": "Orkas",
+          "repository": "Orkas-AI/Orkas",
           "snapshot": "bf63f1ebd4a029a0b0cd",
           "selection": "latest-default-branch",
           "archived_at": "2026-12-14T20:53:43.366354+00:00",
@@ -17484,6 +19581,39 @@
           "agent_id": "bambooai",
           "agent": "BambooAI",
           "repository": "pgalko/BambooAI",
+          "snapshot": "1b3aecf485c18220d9b8",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:20.779094+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "320f7a326707146cae91ad952348179952ec5fbb",
+              "path": "analyst/contract.md",
+              "sha256": "d847bc2a35e33aea86aa74ccf622e534a43070718a4f4bcf3ef224a8a7cbd221",
+              "roles": [
+                "prompt",
+                "tools"
+              ],
+              "archive_path": "files/320f7a326707146cae91ad952348179952ec5fbb/analyst/contract.md",
+              "url": "https://github.com/pgalko/BambooAI/blob/320f7a326707146cae91ad952348179952ec5fbb/analyst/contract.md"
+            }
+          ],
+          "path": "source-captures/bambooai/1b3aecf485c18220d9b8"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "bambooai",
+          "agent": "BambooAI",
+          "repository": "pgalko/BambooAI",
           "snapshot": "fe3ea6efd8d784dff6cf",
           "selection": "latest-default-branch",
           "archived_at": "2026-12-14T20:53:44.058653+00:00",
@@ -17732,6 +19862,119 @@
         "74591cddef28d11249c3171112114fc4755375d7"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "prime-agent",
+          "agent": "Prime Agent",
+          "repository": "PrimeIntellect-ai/prime-agent",
+          "snapshot": "6476e0fa52beb62f655e",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:21.550384+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "e111589fca69bc5febea606fb7bfdbef1bc82a91",
+              "path": "crates/pa-core/src/prompts/layers.rs",
+              "sha256": "1c52702395ed59de2086d77ee207a23b7c909923da1d582922a7a695fe5c25d1",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/e111589fca69bc5febea606fb7bfdbef1bc82a91/crates/pa-core/src/prompts/layers.rs",
+              "url": "https://github.com/PrimeIntellect-ai/prime-agent/blob/e111589fca69bc5febea606fb7bfdbef1bc82a91/crates/pa-core/src/prompts/layers.rs"
+            },
+            {
+              "commit": "e111589fca69bc5febea606fb7bfdbef1bc82a91",
+              "path": "crates/pa-core/src/prompts/layers/bash-over-subprocess.md",
+              "sha256": "9dc04da6e0359d6f47efecdb3992c89f12d4f7b4c2f05fb0acc90b92019edc13",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/e111589fca69bc5febea606fb7bfdbef1bc82a91/crates/pa-core/src/prompts/layers/bash-over-subprocess.md",
+              "url": "https://github.com/PrimeIntellect-ai/prime-agent/blob/e111589fca69bc5febea606fb7bfdbef1bc82a91/crates/pa-core/src/prompts/layers/bash-over-subprocess.md"
+            },
+            {
+              "commit": "e111589fca69bc5febea606fb7bfdbef1bc82a91",
+              "path": "crates/pa-core/src/prompts/layers/core.md",
+              "sha256": "8f8f74a68242698f350f8b4beb94fdc38c75b98dc5c78c57edecfb57037317c4",
+              "roles": [
+                "prompt",
+                "tools"
+              ],
+              "archive_path": "files/e111589fca69bc5febea606fb7bfdbef1bc82a91/crates/pa-core/src/prompts/layers/core.md",
+              "url": "https://github.com/PrimeIntellect-ai/prime-agent/blob/e111589fca69bc5febea606fb7bfdbef1bc82a91/crates/pa-core/src/prompts/layers/core.md"
+            },
+            {
+              "commit": "e111589fca69bc5febea606fb7bfdbef1bc82a91",
+              "path": "crates/pa-core/src/prompts/layers/model_prompts.toml",
+              "sha256": "b5932b987a9e490ad8b9fd692ed6f373eb49abc91236264afaaa069496606468",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/e111589fca69bc5febea606fb7bfdbef1bc82a91/crates/pa-core/src/prompts/layers/model_prompts.toml",
+              "url": "https://github.com/PrimeIntellect-ai/prime-agent/blob/e111589fca69bc5febea606fb7bfdbef1bc82a91/crates/pa-core/src/prompts/layers/model_prompts.toml"
+            },
+            {
+              "commit": "e111589fca69bc5febea606fb7bfdbef1bc82a91",
+              "path": "crates/pa-core/src/prompts/layers/opinionated.md",
+              "sha256": "abbaee40052f08ddc566f071721ca4b3ea3450f390b84e8e0838efd881eb936c",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/e111589fca69bc5febea606fb7bfdbef1bc82a91/crates/pa-core/src/prompts/layers/opinionated.md",
+              "url": "https://github.com/PrimeIntellect-ai/prime-agent/blob/e111589fca69bc5febea606fb7bfdbef1bc82a91/crates/pa-core/src/prompts/layers/opinionated.md"
+            },
+            {
+              "commit": "e111589fca69bc5febea606fb7bfdbef1bc82a91",
+              "path": "crates/pa-core/src/prompts/layers/usage.md",
+              "sha256": "1649bd0d6d941baef91619f0e00849f83a85f67be71710147c236236c530b445",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/e111589fca69bc5febea606fb7bfdbef1bc82a91/crates/pa-core/src/prompts/layers/usage.md",
+              "url": "https://github.com/PrimeIntellect-ai/prime-agent/blob/e111589fca69bc5febea606fb7bfdbef1bc82a91/crates/pa-core/src/prompts/layers/usage.md"
+            },
+            {
+              "commit": "e111589fca69bc5febea606fb7bfdbef1bc82a91",
+              "path": "crates/pa-core/src/prompts/model_prompts.rs",
+              "sha256": "d5d5eff0ecb5d7f04be139ef332faedf16ece88dd7ea39077878bf2a2ed8e32b",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/e111589fca69bc5febea606fb7bfdbef1bc82a91/crates/pa-core/src/prompts/model_prompts.rs",
+              "url": "https://github.com/PrimeIntellect-ai/prime-agent/blob/e111589fca69bc5febea606fb7bfdbef1bc82a91/crates/pa-core/src/prompts/model_prompts.rs"
+            },
+            {
+              "commit": "e111589fca69bc5febea606fb7bfdbef1bc82a91",
+              "path": "crates/pa-core/src/prompts/system_prompt.rs",
+              "sha256": "1fd24c1cbdd2bffc1fdf72b81fbbea874d0c22f48bb1faea91891e4f569c81cb",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/e111589fca69bc5febea606fb7bfdbef1bc82a91/crates/pa-core/src/prompts/system_prompt.rs",
+              "url": "https://github.com/PrimeIntellect-ai/prime-agent/blob/e111589fca69bc5febea606fb7bfdbef1bc82a91/crates/pa-core/src/prompts/system_prompt.rs"
+            },
+            {
+              "commit": "e111589fca69bc5febea606fb7bfdbef1bc82a91",
+              "path": "crates/pa-core/src/tools/ipython.rs",
+              "sha256": "9c3fbaa6b49d8ab0da8b804d64e67d93bb5bab1d8cb1d17a8eca0e633ce69e6b",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/e111589fca69bc5febea606fb7bfdbef1bc82a91/crates/pa-core/src/tools/ipython.rs",
+              "url": "https://github.com/PrimeIntellect-ai/prime-agent/blob/e111589fca69bc5febea606fb7bfdbef1bc82a91/crates/pa-core/src/tools/ipython.rs"
+            }
+          ],
+          "path": "source-captures/prime-agent/6476e0fa52beb62f655e"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -18420,6 +20663,58 @@
           "agent_id": "empryo",
           "agent": "Empryo",
           "repository": "proxysoul/Empryo",
+          "snapshot": "d1987d016dd93f2b75ee",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:22.110072+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "cc931c4e5ce411bc1a73c9e6ea640c9911bf3293",
+              "path": "src/core/prompts/families/shared-rules.ts",
+              "sha256": "3ee2bab805d338c4586fb6923e752732bac2d7aab9237e7d76d817e053591813",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/cc931c4e5ce411bc1a73c9e6ea640c9911bf3293/src/core/prompts/families/shared-rules.ts",
+              "url": "https://github.com/proxysoul/Empryo/blob/cc931c4e5ce411bc1a73c9e6ea640c9911bf3293/src/core/prompts/families/shared-rules.ts"
+            },
+            {
+              "commit": "cc931c4e5ce411bc1a73c9e6ea640c9911bf3293",
+              "path": "src/core/tools/index.ts",
+              "sha256": "f4ae9ca7a95eacf38bded9deeafb519d9bc1507777b5e36b863cbc44f2bc3ece",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/cc931c4e5ce411bc1a73c9e6ea640c9911bf3293/src/core/tools/index.ts",
+              "url": "https://github.com/proxysoul/Empryo/blob/cc931c4e5ce411bc1a73c9e6ea640c9911bf3293/src/core/tools/index.ts"
+            },
+            {
+              "commit": "cc931c4e5ce411bc1a73c9e6ea640c9911bf3293",
+              "path": "src/core/tools/tee.ts",
+              "sha256": "b39bcb3244a9993e359d65b956fd6351e7b36e12065d9fa34335fc77c5817af6",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/cc931c4e5ce411bc1a73c9e6ea640c9911bf3293/src/core/tools/tee.ts",
+              "url": "https://github.com/proxysoul/Empryo/blob/cc931c4e5ce411bc1a73c9e6ea640c9911bf3293/src/core/tools/tee.ts"
+            }
+          ],
+          "path": "source-captures/empryo/d1987d016dd93f2b75ee"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "empryo",
+          "agent": "Empryo",
+          "repository": "proxysoul/Empryo",
           "snapshot": "95e2bf0368def030c104",
           "selection": "latest-default-branch",
           "archived_at": "2026-11-23T14:39:29.677213+00:00",
@@ -18591,6 +20886,88 @@
         "add0ce3296c722ef99a536c52f8dcddf36494b36"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "ouroboros",
+          "agent": "ouroboros",
+          "repository": "razzant/ouroboros",
+          "snapshot": "c5fdfab78ec0e9b89563",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:22.734672+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "6c21473b74007d93dcd2b13f58215c66f116f217",
+              "path": "ouroboros/tool_result_delivery.py",
+              "sha256": "2c53e32688d6f9d373de851dbed37dccfde7d300815f3a69d2b9aebbb1ae0172",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/6c21473b74007d93dcd2b13f58215c66f116f217/ouroboros/tool_result_delivery.py",
+              "url": "https://github.com/razzant/ouroboros/blob/6c21473b74007d93dcd2b13f58215c66f116f217/ouroboros/tool_result_delivery.py"
+            },
+            {
+              "commit": "6c21473b74007d93dcd2b13f58215c66f116f217",
+              "path": "ouroboros/tools/compact_context.py",
+              "sha256": "da70c7a13d228d4ce565886c3a95d4db935b1985f141f8e3f8830ab7d0fe59ff",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/6c21473b74007d93dcd2b13f58215c66f116f217/ouroboros/tools/compact_context.py",
+              "url": "https://github.com/razzant/ouroboros/blob/6c21473b74007d93dcd2b13f58215c66f116f217/ouroboros/tools/compact_context.py"
+            },
+            {
+              "commit": "6c21473b74007d93dcd2b13f58215c66f116f217",
+              "path": "ouroboros/tools/core.py",
+              "sha256": "a30d26387d8018ca1aa85a4df278d39ae1f8979a8086ef201b5fa08ae9d409fa",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/6c21473b74007d93dcd2b13f58215c66f116f217/ouroboros/tools/core.py",
+              "url": "https://github.com/razzant/ouroboros/blob/6c21473b74007d93dcd2b13f58215c66f116f217/ouroboros/tools/core.py"
+            },
+            {
+              "commit": "6c21473b74007d93dcd2b13f58215c66f116f217",
+              "path": "ouroboros/tools/shell.py",
+              "sha256": "4f7f50e9d9bb9a42b8099ef3ba23b33e3d1da2eef258b02b4b66c9a770491861",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/6c21473b74007d93dcd2b13f58215c66f116f217/ouroboros/tools/shell.py",
+              "url": "https://github.com/razzant/ouroboros/blob/6c21473b74007d93dcd2b13f58215c66f116f217/ouroboros/tools/shell.py"
+            },
+            {
+              "commit": "6c21473b74007d93dcd2b13f58215c66f116f217",
+              "path": "ouroboros/tools/tool_discovery.py",
+              "sha256": "8a5651b82dcfdc8fe3336efe537a408d74bdc996b4677e0e56e5f5954d6b7b74",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/6c21473b74007d93dcd2b13f58215c66f116f217/ouroboros/tools/tool_discovery.py",
+              "url": "https://github.com/razzant/ouroboros/blob/6c21473b74007d93dcd2b13f58215c66f116f217/ouroboros/tools/tool_discovery.py"
+            },
+            {
+              "commit": "6c21473b74007d93dcd2b13f58215c66f116f217",
+              "path": "prompts/SYSTEM.md",
+              "sha256": "6b58d137dd38d546e6428beefc1fb6345ae866374932901b4b87fde1d6d15052",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/6c21473b74007d93dcd2b13f58215c66f116f217/prompts/SYSTEM.md",
+              "url": "https://github.com/razzant/ouroboros/blob/6c21473b74007d93dcd2b13f58215c66f116f217/prompts/SYSTEM.md"
+            }
+          ],
+          "path": "source-captures/ouroboros/c5fdfab78ec0e9b89563"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -19042,6 +21419,58 @@
         "fe7e3360d4b37e2c71269ad1b0cf4a03b422d350"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "agentlink",
+          "agent": "agentlink",
+          "repository": "reefbarman/agentlink",
+          "snapshot": "994a1419d9171cbed31e",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:22.756726+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "eee481c9bb4449502669a1dcce094834290dc282",
+              "path": "packages/core/src/systemPromptSections.ts",
+              "sha256": "bc4421e92a243d18121580cf27fc2e53945c6669c59217c1fa4e9da0b46c95fd",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/eee481c9bb4449502669a1dcce094834290dc282/packages/core/src/systemPromptSections.ts",
+              "url": "https://github.com/reefbarman/agentlink/blob/eee481c9bb4449502669a1dcce094834290dc282/packages/core/src/systemPromptSections.ts"
+            },
+            {
+              "commit": "eee481c9bb4449502669a1dcce094834290dc282",
+              "path": "src/shared/toolRegistry.ts",
+              "sha256": "7d0b55de2f69e2b5e0276fd16d7a6129d7c1f275fc9d20a4f176b2e7c50f9b14",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/eee481c9bb4449502669a1dcce094834290dc282/src/shared/toolRegistry.ts",
+              "url": "https://github.com/reefbarman/agentlink/blob/eee481c9bb4449502669a1dcce094834290dc282/src/shared/toolRegistry.ts"
+            },
+            {
+              "commit": "eee481c9bb4449502669a1dcce094834290dc282",
+              "path": "src/tools/executeCommand.ts",
+              "sha256": "9cda745666ba24248e1ca285654e81d8adef44708a5332981496b7fad3b3b46d",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/eee481c9bb4449502669a1dcce094834290dc282/src/tools/executeCommand.ts",
+              "url": "https://github.com/reefbarman/agentlink/blob/eee481c9bb4449502669a1dcce094834290dc282/src/tools/executeCommand.ts"
+            }
+          ],
+          "path": "source-captures/agentlink/994a1419d9171cbed31e"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -19917,6 +22346,88 @@
           "agent_id": "autogpt",
           "agent": "AutoGPT",
           "repository": "Significant-Gravitas/AutoGPT",
+          "snapshot": "800c767d9174c3bc749b",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:24.110461+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "4fe1e32e4814e7f5f0984c1188d273627c16398c",
+              "path": "autogpt_platform/backend/backend/copilot/baseline/service.py",
+              "sha256": "a1d0f7cff28dc54c3dad6b3ba3a33a96389131551b519096b912a1249bc69998",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/4fe1e32e4814e7f5f0984c1188d273627c16398c/autogpt_platform/backend/backend/copilot/baseline/service.py",
+              "url": "https://github.com/Significant-Gravitas/AutoGPT/blob/4fe1e32e4814e7f5f0984c1188d273627c16398c/autogpt_platform/backend/backend/copilot/baseline/service.py"
+            },
+            {
+              "commit": "4fe1e32e4814e7f5f0984c1188d273627c16398c",
+              "path": "autogpt_platform/backend/backend/copilot/prompting.py",
+              "sha256": "a24c3cc8013f29ac81f9b4bd37a7451b99047cef314a3d407566df0658783a58",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/4fe1e32e4814e7f5f0984c1188d273627c16398c/autogpt_platform/backend/backend/copilot/prompting.py",
+              "url": "https://github.com/Significant-Gravitas/AutoGPT/blob/4fe1e32e4814e7f5f0984c1188d273627c16398c/autogpt_platform/backend/backend/copilot/prompting.py"
+            },
+            {
+              "commit": "4fe1e32e4814e7f5f0984c1188d273627c16398c",
+              "path": "autogpt_platform/backend/backend/copilot/sdk/e2b_file_tools.py",
+              "sha256": "8994cfd20d3a7656c45f7276836682f1772fd1f10e5e8c1267ce8e5af2d3b38e",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/4fe1e32e4814e7f5f0984c1188d273627c16398c/autogpt_platform/backend/backend/copilot/sdk/e2b_file_tools.py",
+              "url": "https://github.com/Significant-Gravitas/AutoGPT/blob/4fe1e32e4814e7f5f0984c1188d273627c16398c/autogpt_platform/backend/backend/copilot/sdk/e2b_file_tools.py"
+            },
+            {
+              "commit": "4fe1e32e4814e7f5f0984c1188d273627c16398c",
+              "path": "autogpt_platform/backend/backend/copilot/tools/bash_exec.py",
+              "sha256": "250a803cc4bb9bee4fa5c0e1e0ae5035e324b3318b5e2ca7773610b356fa15e5",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/4fe1e32e4814e7f5f0984c1188d273627c16398c/autogpt_platform/backend/backend/copilot/tools/bash_exec.py",
+              "url": "https://github.com/Significant-Gravitas/AutoGPT/blob/4fe1e32e4814e7f5f0984c1188d273627c16398c/autogpt_platform/backend/backend/copilot/tools/bash_exec.py"
+            },
+            {
+              "commit": "4fe1e32e4814e7f5f0984c1188d273627c16398c",
+              "path": "autogpt_platform/backend/backend/copilot/tools/find_capability.py",
+              "sha256": "6978c5e9f90a8b6ad46812a89444f5f266b1614c36b484001ac6f73673335763",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/4fe1e32e4814e7f5f0984c1188d273627c16398c/autogpt_platform/backend/backend/copilot/tools/find_capability.py",
+              "url": "https://github.com/Significant-Gravitas/AutoGPT/blob/4fe1e32e4814e7f5f0984c1188d273627c16398c/autogpt_platform/backend/backend/copilot/tools/find_capability.py"
+            },
+            {
+              "commit": "4fe1e32e4814e7f5f0984c1188d273627c16398c",
+              "path": "autogpt_platform/backend/backend/copilot/tools/run_sub_session.py",
+              "sha256": "98a4a36a14d3274b91891d5863d2e47e3c6208dbb3d00325b4be3601a788d9f9",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/4fe1e32e4814e7f5f0984c1188d273627c16398c/autogpt_platform/backend/backend/copilot/tools/run_sub_session.py",
+              "url": "https://github.com/Significant-Gravitas/AutoGPT/blob/4fe1e32e4814e7f5f0984c1188d273627c16398c/autogpt_platform/backend/backend/copilot/tools/run_sub_session.py"
+            }
+          ],
+          "path": "source-captures/autogpt/800c767d9174c3bc749b"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "autogpt",
+          "agent": "AutoGPT",
+          "repository": "Significant-Gravitas/AutoGPT",
           "snapshot": "56259747561946043885",
           "selection": "latest-default-branch",
           "archived_at": "2026-12-14T20:53:46.259800+00:00",
@@ -20368,6 +22879,58 @@
           "agent_id": "agent-s",
           "agent": "Agent-S",
           "repository": "simular-ai/Agent-S",
+          "snapshot": "db757d0104fa4c0ed94f",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:24.097218+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "ca469cb70a134e8777482e812e199f1d0bea4acc",
+              "path": "agent_s4/README.md",
+              "sha256": "ef8ef5c83b7b30d8e0cf9d8e734d1916faf977a1cb998ebcdf9af63c1c253a01",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/ca469cb70a134e8777482e812e199f1d0bea4acc/agent_s4/README.md",
+              "url": "https://github.com/simular-ai/Agent-S/blob/ca469cb70a134e8777482e812e199f1d0bea4acc/agent_s4/README.md"
+            },
+            {
+              "commit": "ca469cb70a134e8777482e812e199f1d0bea4acc",
+              "path": "gui_agents/s3/README.md",
+              "sha256": "fa546fee60bc6431fe98d820fdd4b293bb4b1cdc28a4a1b782643f6f3b90b1f7",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/ca469cb70a134e8777482e812e199f1d0bea4acc/gui_agents/s3/README.md",
+              "url": "https://github.com/simular-ai/Agent-S/blob/ca469cb70a134e8777482e812e199f1d0bea4acc/gui_agents/s3/README.md"
+            },
+            {
+              "commit": "ca469cb70a134e8777482e812e199f1d0bea4acc",
+              "path": "gui_agents/s3/memory/procedural_memory.py",
+              "sha256": "d4cc3aca3ffb390636706e22ff651e02e5db178e06d3e6f21327bd43f6f58575",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/ca469cb70a134e8777482e812e199f1d0bea4acc/gui_agents/s3/memory/procedural_memory.py",
+              "url": "https://github.com/simular-ai/Agent-S/blob/ca469cb70a134e8777482e812e199f1d0bea4acc/gui_agents/s3/memory/procedural_memory.py"
+            }
+          ],
+          "path": "source-captures/agent-s/db757d0104fa4c0ed94f"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "agent-s",
+          "agent": "Agent-S",
+          "repository": "simular-ai/Agent-S",
           "snapshot": "92b0f4c67964a42bcffd",
           "selection": "latest-default-branch",
           "archived_at": "2026-12-14T20:53:46.298114+00:00",
@@ -20678,6 +23241,78 @@
         "73fbad916fe82ca7c4552e062b5e61127cfee98c"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "skyvern",
+          "agent": "skyvern",
+          "repository": "Skyvern-AI/skyvern",
+          "snapshot": "6b5e20976c5d65fdb726",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:24.650275+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "ea1de3a50e6c3888993e644523b7f8194d6c2e1a",
+              "path": "skyvern/forge/prompts/skyvern/extract-action-dynamic.j2",
+              "sha256": "a0f44fa59bf0e9e21ccfb5013c6dd4fc669b0c9c764d5cc152339efbedb173a3",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/ea1de3a50e6c3888993e644523b7f8194d6c2e1a/skyvern/forge/prompts/skyvern/extract-action-dynamic.j2",
+              "url": "https://github.com/Skyvern-AI/skyvern/blob/ea1de3a50e6c3888993e644523b7f8194d6c2e1a/skyvern/forge/prompts/skyvern/extract-action-dynamic.j2"
+            },
+            {
+              "commit": "ea1de3a50e6c3888993e644523b7f8194d6c2e1a",
+              "path": "skyvern/forge/prompts/skyvern/extract-action-static.j2",
+              "sha256": "db7cec95a582832af0bcb798e848e39561327e069457d8cf5d1654a0fca25dd0",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/ea1de3a50e6c3888993e644523b7f8194d6c2e1a/skyvern/forge/prompts/skyvern/extract-action-static.j2",
+              "url": "https://github.com/Skyvern-AI/skyvern/blob/ea1de3a50e6c3888993e644523b7f8194d6c2e1a/skyvern/forge/prompts/skyvern/extract-action-static.j2"
+            },
+            {
+              "commit": "ea1de3a50e6c3888993e644523b7f8194d6c2e1a",
+              "path": "skyvern/utils/prompt_truncation.py",
+              "sha256": "9da03c2fe2860fa6a19341690700fc89a8aaf9fc6c390d0a0e576202d40252ed",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/ea1de3a50e6c3888993e644523b7f8194d6c2e1a/skyvern/utils/prompt_truncation.py",
+              "url": "https://github.com/Skyvern-AI/skyvern/blob/ea1de3a50e6c3888993e644523b7f8194d6c2e1a/skyvern/utils/prompt_truncation.py"
+            },
+            {
+              "commit": "ea1de3a50e6c3888993e644523b7f8194d6c2e1a",
+              "path": "skyvern/webeye/actions/action_types.py",
+              "sha256": "09f999e67d3795bc0d594813c593d49b6cb52312ffbcc1faa5b709bca2906d2c",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/ea1de3a50e6c3888993e644523b7f8194d6c2e1a/skyvern/webeye/actions/action_types.py",
+              "url": "https://github.com/Skyvern-AI/skyvern/blob/ea1de3a50e6c3888993e644523b7f8194d6c2e1a/skyvern/webeye/actions/action_types.py"
+            },
+            {
+              "commit": "ea1de3a50e6c3888993e644523b7f8194d6c2e1a",
+              "path": "skyvern/webeye/actions/actions.py",
+              "sha256": "cde9fab26de36b2aded5cfe7b9063e101f9a894289892203a877049da0b7de8a",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/ea1de3a50e6c3888993e644523b7f8194d6c2e1a/skyvern/webeye/actions/actions.py",
+              "url": "https://github.com/Skyvern-AI/skyvern/blob/ea1de3a50e6c3888993e644523b7f8194d6c2e1a/skyvern/webeye/actions/actions.py"
+            }
+          ],
+          "path": "source-captures/skyvern/6b5e20976c5d65fdb726"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -21220,6 +23855,58 @@
           "agent_id": "mini-swe-agent",
           "agent": "mini-swe-agent",
           "repository": "SWE-agent/mini-swe-agent",
+          "snapshot": "c1c2d60e4192d0235db9",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:24.501227+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "eea7bc9f9c5eed05a176203c4eb8734c95d26e1e",
+              "path": "src/minisweagent/config/default.yaml",
+              "sha256": "112aa58328f478a41cc2630702a4b89ef459e912870e05065157ed221f56701f",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/eea7bc9f9c5eed05a176203c4eb8734c95d26e1e/src/minisweagent/config/default.yaml",
+              "url": "https://github.com/SWE-agent/mini-swe-agent/blob/eea7bc9f9c5eed05a176203c4eb8734c95d26e1e/src/minisweagent/config/default.yaml"
+            },
+            {
+              "commit": "eea7bc9f9c5eed05a176203c4eb8734c95d26e1e",
+              "path": "src/minisweagent/models/litellm_model.py",
+              "sha256": "582cd46795d437a36d82a63e1edb8d270261dba5b561be55ee3ce2c4ae3bbac1",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/eea7bc9f9c5eed05a176203c4eb8734c95d26e1e/src/minisweagent/models/litellm_model.py",
+              "url": "https://github.com/SWE-agent/mini-swe-agent/blob/eea7bc9f9c5eed05a176203c4eb8734c95d26e1e/src/minisweagent/models/litellm_model.py"
+            },
+            {
+              "commit": "eea7bc9f9c5eed05a176203c4eb8734c95d26e1e",
+              "path": "src/minisweagent/models/utils/actions_toolcall.py",
+              "sha256": "47b666412e4f838508b50009cf34c7f63fe15e9e40affc257a17c0829896526f",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/eea7bc9f9c5eed05a176203c4eb8734c95d26e1e/src/minisweagent/models/utils/actions_toolcall.py",
+              "url": "https://github.com/SWE-agent/mini-swe-agent/blob/eea7bc9f9c5eed05a176203c4eb8734c95d26e1e/src/minisweagent/models/utils/actions_toolcall.py"
+            }
+          ],
+          "path": "source-captures/mini-swe-agent/c1c2d60e4192d0235db9"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "mini-swe-agent",
+          "agent": "mini-swe-agent",
+          "repository": "SWE-agent/mini-swe-agent",
           "snapshot": "7e6d57589945309028b7",
           "selection": "latest-default-branch",
           "archived_at": "2026-11-23T14:39:30.964742+00:00",
@@ -21358,6 +24045,58 @@
         "ea553047aa49c567d99da0e2e69c7b456577ed7f"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "openagent",
+          "agent": "openagent",
+          "repository": "the-open-agent/openagent",
+          "snapshot": "bd36e944b59068824663",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:24.595660+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "4537a5a791fb25cb33197786bb0ab71d8dda275d",
+              "path": "model/util.go",
+              "sha256": "8067b46dc215d64717edefd870704be01ba1975f1baa6afa3ef9ba21ad14b1ba",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/4537a5a791fb25cb33197786bb0ab71d8dda275d/model/util.go",
+              "url": "https://github.com/the-open-agent/openagent/blob/4537a5a791fb25cb33197786bb0ab71d8dda275d/model/util.go"
+            },
+            {
+              "commit": "4537a5a791fb25cb33197786bb0ab71d8dda275d",
+              "path": "tool/local_file.go",
+              "sha256": "d52186d045b949685b8719fc86203ae6ee09dd76754f97351cc3ff609260aac2",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/4537a5a791fb25cb33197786bb0ab71d8dda275d/tool/local_file.go",
+              "url": "https://github.com/the-open-agent/openagent/blob/4537a5a791fb25cb33197786bb0ab71d8dda275d/tool/local_file.go"
+            },
+            {
+              "commit": "4537a5a791fb25cb33197786bb0ab71d8dda275d",
+              "path": "tool/shell.go",
+              "sha256": "148f71aec3e40dc0b334da9efaadef9de0e0d6912adf7d99f46ba1d136c1670e",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/4537a5a791fb25cb33197786bb0ab71d8dda275d/tool/shell.go",
+              "url": "https://github.com/the-open-agent/openagent/blob/4537a5a791fb25cb33197786bb0ab71d8dda275d/tool/shell.go"
+            }
+          ],
+          "path": "source-captures/openagent/bd36e944b59068824663"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -21716,6 +24455,39 @@
           "agent_id": "agent-qa",
           "agent": "agent-qa",
           "repository": "vostride/agent-qa",
+          "snapshot": "69794472fab75dfcf951",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:25.064473+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "3b0776b0c7416864795a928780129db13a1c0b77",
+              "path": "packages/runner/src/loop/prompts.ts",
+              "sha256": "f3defb230f43a4ed971e39b863e83c3c9a891f2f2c6146fbbc6ebfe492694f09",
+              "roles": [
+                "prompt",
+                "tools"
+              ],
+              "archive_path": "files/3b0776b0c7416864795a928780129db13a1c0b77/packages/runner/src/loop/prompts.ts",
+              "url": "https://github.com/vostride/agent-qa/blob/3b0776b0c7416864795a928780129db13a1c0b77/packages/runner/src/loop/prompts.ts"
+            }
+          ],
+          "path": "source-captures/agent-qa/69794472fab75dfcf951"
+        },
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "agent-qa",
+          "agent": "agent-qa",
+          "repository": "vostride/agent-qa",
           "snapshot": "d457661fbe5c7200b6ce",
           "selection": "latest-default-branch",
           "archived_at": "2026-12-14T20:53:46.951836+00:00",
@@ -21990,6 +24762,58 @@
         "23c4bb5156ad87466131b435e8cfddbf65c18451"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "wechat-mac-rpa",
+          "agent": "wechat-mac-rpa",
+          "repository": "wq19901103wq/wechat-mac-rpa",
+          "snapshot": "bec8b8d12ed1944715ee",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:26.022940+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "9277b6087ee70c58bd4dd10b75dbcd814e74274e",
+              "path": "src/reply/generator.py",
+              "sha256": "6158dda4e9bbef8c39cac0d7d00be6dbb3c981604655583cecd564a391dc96ed",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/9277b6087ee70c58bd4dd10b75dbcd814e74274e/src/reply/generator.py",
+              "url": "https://github.com/wq19901103wq/wechat-mac-rpa/blob/9277b6087ee70c58bd4dd10b75dbcd814e74274e/src/reply/generator.py"
+            },
+            {
+              "commit": "9277b6087ee70c58bd4dd10b75dbcd814e74274e",
+              "path": "src/tools/builtin_tools.py",
+              "sha256": "beadabedac96919ffa6a5bc58582c69c417e618589c16144254bd9c4553a979f",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/9277b6087ee70c58bd4dd10b75dbcd814e74274e/src/tools/builtin_tools.py",
+              "url": "https://github.com/wq19901103wq/wechat-mac-rpa/blob/9277b6087ee70c58bd4dd10b75dbcd814e74274e/src/tools/builtin_tools.py"
+            },
+            {
+              "commit": "9277b6087ee70c58bd4dd10b75dbcd814e74274e",
+              "path": "src/tools/tool_registry.py",
+              "sha256": "77b509114a6be4acf7c4005829641526c0a0771e825bffacefc25015880dbb93",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/9277b6087ee70c58bd4dd10b75dbcd814e74274e/src/tools/tool_registry.py",
+              "url": "https://github.com/wq19901103wq/wechat-mac-rpa/blob/9277b6087ee70c58bd4dd10b75dbcd814e74274e/src/tools/tool_registry.py"
+            }
+          ],
+          "path": "source-captures/wechat-mac-rpa/bec8b8d12ed1944715ee"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -22309,6 +25133,58 @@
         "024669481dbb63cb7e36694469657ec5683a9d80"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "qm",
+          "agent": "qm",
+          "repository": "yc-software/qm",
+          "snapshot": "4565bcc5eb14cbc1eb74",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:25.585923+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "890591e97c7564264141ec3bb39be29434a03f59",
+              "path": "src/agent/agent-tools/mcp.ts",
+              "sha256": "8bba4262f10f75d9305586aa128ea8f7b3e22eb1c5e0850bc28ae27f9625d398",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/890591e97c7564264141ec3bb39be29434a03f59/src/agent/agent-tools/mcp.ts",
+              "url": "https://github.com/yc-software/qm/blob/890591e97c7564264141ec3bb39be29434a03f59/src/agent/agent-tools/mcp.ts"
+            },
+            {
+              "commit": "890591e97c7564264141ec3bb39be29434a03f59",
+              "path": "src/agent/agent-tools/workspace.ts",
+              "sha256": "c7551e07e26853fb7c992d5cc20432aa46b4820e0fb6e7bb51603a6f29049258",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/890591e97c7564264141ec3bb39be29434a03f59/src/agent/agent-tools/workspace.ts",
+              "url": "https://github.com/yc-software/qm/blob/890591e97c7564264141ec3bb39be29434a03f59/src/agent/agent-tools/workspace.ts"
+            },
+            {
+              "commit": "890591e97c7564264141ec3bb39be29434a03f59",
+              "path": "src/resolution/protocols/shared-core.md",
+              "sha256": "de8aa2611fd26329b5b0d6bff7babbee96cf864ba2cf89819f631012e6ccf83c",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/890591e97c7564264141ec3bb39be29434a03f59/src/resolution/protocols/shared-core.md",
+              "url": "https://github.com/yc-software/qm/blob/890591e97c7564264141ec3bb39be29434a03f59/src/resolution/protocols/shared-core.md"
+            }
+          ],
+          "path": "source-captures/qm/4565bcc5eb14cbc1eb74"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",
@@ -23257,6 +26133,98 @@
         "354bc709bab71cf6e400addfc92a00a0dd2838ff"
       ],
       "snapshots": [
+        {
+          "schema_version": 1,
+          "archive_kind": "source-files",
+          "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+          "agent_id": "cowagent",
+          "agent": "CowAgent",
+          "repository": "zhayujie/CowAgent",
+          "snapshot": "7eec48c57be4c95870e4",
+          "selection": "latest-default-branch",
+          "archived_at": "2026-12-21T11:50:26.195980+00:00",
+          "archive_host": {
+            "system": "Linux",
+            "machine": "x86_64",
+            "github_actions": {
+              "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+              "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+            }
+          },
+          "files": [
+            {
+              "commit": "fcc70a648cd0789c0aff59dfe016a2b8062852f9",
+              "path": "agent/prompt/builder.py",
+              "sha256": "794cd16183b7f38a0eddf28ef47b6243a6fbc2046e7bf9d373d0b391342a2012",
+              "roles": [
+                "prompt"
+              ],
+              "archive_path": "files/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/prompt/builder.py",
+              "url": "https://github.com/zhayujie/CowAgent/blob/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/prompt/builder.py"
+            },
+            {
+              "commit": "fcc70a648cd0789c0aff59dfe016a2b8062852f9",
+              "path": "agent/tools/bash/bash.py",
+              "sha256": "aaaa0baa565929b8ef0e3c8b51cb25fb402e847ff66d0a71c2035ee74d760c70",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/bash/bash.py",
+              "url": "https://github.com/zhayujie/CowAgent/blob/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/bash/bash.py"
+            },
+            {
+              "commit": "fcc70a648cd0789c0aff59dfe016a2b8062852f9",
+              "path": "agent/tools/edit/edit.py",
+              "sha256": "0e3b8d42f4323e878b34ec6b67f3237f57aaa0cb95b0d062588e5248f03e37a2",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/edit/edit.py",
+              "url": "https://github.com/zhayujie/CowAgent/blob/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/edit/edit.py"
+            },
+            {
+              "commit": "fcc70a648cd0789c0aff59dfe016a2b8062852f9",
+              "path": "agent/tools/mcp/tool_retrieval.py",
+              "sha256": "d4e3da07f7466c6c2d073fc679ab5abaa8cb2fcce92135766538ba0ccab4c7e4",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/mcp/tool_retrieval.py",
+              "url": "https://github.com/zhayujie/CowAgent/blob/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/mcp/tool_retrieval.py"
+            },
+            {
+              "commit": "fcc70a648cd0789c0aff59dfe016a2b8062852f9",
+              "path": "agent/tools/read/read.py",
+              "sha256": "7bd6db385e57ba4adf0ff92958d6c36e88ba03253e939ee9bb48cc93eb6e0d34",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/read/read.py",
+              "url": "https://github.com/zhayujie/CowAgent/blob/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/read/read.py"
+            },
+            {
+              "commit": "fcc70a648cd0789c0aff59dfe016a2b8062852f9",
+              "path": "agent/tools/subagent/subagent.py",
+              "sha256": "613bb43d3c8a4ffe8ca4542844c26b415dfb2aae424a20689ff0b01b0dcb8a46",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/subagent/subagent.py",
+              "url": "https://github.com/zhayujie/CowAgent/blob/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/subagent/subagent.py"
+            },
+            {
+              "commit": "fcc70a648cd0789c0aff59dfe016a2b8062852f9",
+              "path": "agent/tools/write/write.py",
+              "sha256": "4474499c8680ebf9b16c419c1bdfaf726e01f9dbf41d0c11e0af4c0dca659662",
+              "roles": [
+                "tools"
+              ],
+              "archive_path": "files/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/write/write.py",
+              "url": "https://github.com/zhayujie/CowAgent/blob/fcc70a648cd0789c0aff59dfe016a2b8062852f9/agent/tools/write/write.py"
+            }
+          ],
+          "path": "source-captures/cowagent/7eec48c57be4c95870e4"
+        },
         {
           "schema_version": 1,
           "archive_kind": "source-files",

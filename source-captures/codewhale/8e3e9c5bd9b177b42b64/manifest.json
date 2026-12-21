@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "codewhale",
+  "agent": "Codewhale",
+  "repository": "codewhale-hq/Codewhale",
+  "snapshot": "8e3e9c5bd9b177b42b64",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-21T11:50:11.668467+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+      "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+    }
+  },
+  "files": [
+    {
+      "commit": "db09d0d98c1fd86c9c7f7d80819478d3e348c170",
+      "path": "crates/engine/src/core/engine/tool_setup.rs",
+      "sha256": "1c8b5d1a48757132a157d7e30d3769247b3ccf43981a4d81339962fabb93018c",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/core/engine/tool_setup.rs",
+      "url": "https://github.com/codewhale-hq/Codewhale/blob/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/core/engine/tool_setup.rs"
+    },
+    {
+      "commit": "db09d0d98c1fd86c9c7f7d80819478d3e348c170",
+      "path": "crates/engine/src/prompts/text.rs",
+      "sha256": "86b0d0597cd7b0a7e15fa48b38810d167e76e7bcbaf7168eea300fc173ff1c58",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/prompts/text.rs",
+      "url": "https://github.com/codewhale-hq/Codewhale/blob/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/prompts/text.rs"
+    },
+    {
+      "commit": "db09d0d98c1fd86c9c7f7d80819478d3e348c170",
+      "path": "crates/engine/src/tools/codemode.rs",
+      "sha256": "d1d208844687fcfb67b4095ce2a082c8ff0c7d7dfbd25a33e0fead1eeb1fc06e",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/tools/codemode.rs",
+      "url": "https://github.com/codewhale-hq/Codewhale/blob/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/tools/codemode.rs"
+    },
+    {
+      "commit": "db09d0d98c1fd86c9c7f7d80819478d3e348c170",
+      "path": "crates/engine/src/tools/registry.rs",
+      "sha256": "277b12c24bb53e63b9deade81cc7402ceb61dbccf0c37b39f461faf822a72ecb",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/tools/registry.rs",
+      "url": "https://github.com/codewhale-hq/Codewhale/blob/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/tools/registry.rs"
+    },
+    {
+      "commit": "db09d0d98c1fd86c9c7f7d80819478d3e348c170",
+      "path": "crates/engine/src/tools/subagent/mod.rs",
+      "sha256": "7c6c3a9e9f4aabece4d5b51d5bd0e0e706907ff16dc8d13376ebdeeff73f3074",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/tools/subagent/mod.rs",
+      "url": "https://github.com/codewhale-hq/Codewhale/blob/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/tools/subagent/mod.rs"
+    },
+    {
+      "commit": "db09d0d98c1fd86c9c7f7d80819478d3e348c170",
+      "path": "crates/engine/src/tools/truncate.rs",
+      "sha256": "23c5cfb2f5c398309f2fcb57b10d3d2186415eed3dfa9d1ca2e143dc329ac44c",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/tools/truncate.rs",
+      "url": "https://github.com/codewhale-hq/Codewhale/blob/db09d0d98c1fd86c9c7f7d80819478d3e348c170/crates/engine/src/tools/truncate.rs"
+    }
+  ]
+}

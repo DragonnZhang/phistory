@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "gpt-researcher",
+  "agent": "gpt-researcher",
+  "repository": "assafelovic/gpt-researcher",
+  "snapshot": "26f1a983bf7051f5381e",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-21T11:50:09.786258+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+      "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+    }
+  },
+  "files": [
+    {
+      "commit": "972de01cdb27dd5008f165d54cf813189b2a2d2e",
+      "path": "deep_agents/agent.py",
+      "sha256": "323c88c80d609a910bdd3599a6922558fe73a27c976a364fb50f12afe3a3302b",
+      "roles": [
+        "prompt",
+        "tools"
+      ],
+      "archive_path": "files/972de01cdb27dd5008f165d54cf813189b2a2d2e/deep_agents/agent.py",
+      "url": "https://github.com/assafelovic/gpt-researcher/blob/972de01cdb27dd5008f165d54cf813189b2a2d2e/deep_agents/agent.py"
+    },
+    {
+      "commit": "972de01cdb27dd5008f165d54cf813189b2a2d2e",
+      "path": "deep_agents/tools.py",
+      "sha256": "43ec85b58ce50b1f897fa6dc2061d5e7331c25d5ccd804ca732871c1709a323a",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/972de01cdb27dd5008f165d54cf813189b2a2d2e/deep_agents/tools.py",
+      "url": "https://github.com/assafelovic/gpt-researcher/blob/972de01cdb27dd5008f165d54cf813189b2a2d2e/deep_agents/tools.py"
+    }
+  ]
+}

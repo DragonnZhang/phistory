@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "wechat-mac-rpa",
+  "agent": "wechat-mac-rpa",
+  "repository": "wq19901103wq/wechat-mac-rpa",
+  "snapshot": "bec8b8d12ed1944715ee",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-21T11:50:26.022940+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+      "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+    }
+  },
+  "files": [
+    {
+      "commit": "9277b6087ee70c58bd4dd10b75dbcd814e74274e",
+      "path": "src/reply/generator.py",
+      "sha256": "6158dda4e9bbef8c39cac0d7d00be6dbb3c981604655583cecd564a391dc96ed",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/9277b6087ee70c58bd4dd10b75dbcd814e74274e/src/reply/generator.py",
+      "url": "https://github.com/wq19901103wq/wechat-mac-rpa/blob/9277b6087ee70c58bd4dd10b75dbcd814e74274e/src/reply/generator.py"
+    },
+    {
+      "commit": "9277b6087ee70c58bd4dd10b75dbcd814e74274e",
+      "path": "src/tools/builtin_tools.py",
+      "sha256": "beadabedac96919ffa6a5bc58582c69c417e618589c16144254bd9c4553a979f",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/9277b6087ee70c58bd4dd10b75dbcd814e74274e/src/tools/builtin_tools.py",
+      "url": "https://github.com/wq19901103wq/wechat-mac-rpa/blob/9277b6087ee70c58bd4dd10b75dbcd814e74274e/src/tools/builtin_tools.py"
+    },
+    {
+      "commit": "9277b6087ee70c58bd4dd10b75dbcd814e74274e",
+      "path": "src/tools/tool_registry.py",
+      "sha256": "77b509114a6be4acf7c4005829641526c0a0771e825bffacefc25015880dbb93",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/9277b6087ee70c58bd4dd10b75dbcd814e74274e/src/tools/tool_registry.py",
+      "url": "https://github.com/wq19901103wq/wechat-mac-rpa/blob/9277b6087ee70c58bd4dd10b75dbcd814e74274e/src/tools/tool_registry.py"
+    }
+  ]
+}

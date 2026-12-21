@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "dyad",
+  "agent": "dyad",
+  "repository": "dyad-sh/dyad",
+  "snapshot": "3208e580ea9a538c3542",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-21T11:50:12.539107+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+      "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+    }
+  },
+  "files": [
+    {
+      "commit": "bbd4588e22a823699c20116d990f2b05bbf66392",
+      "path": "src/pro/main/ipc/handlers/local_agent/tool_definitions.ts",
+      "sha256": "f58f88c12f0b3f93974a3a176d3fb436dadf0a2e86f1e0c0c0767c651587b097",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tool_definitions.ts",
+      "url": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tool_definitions.ts"
+    },
+    {
+      "commit": "bbd4588e22a823699c20116d990f2b05bbf66392",
+      "path": "src/pro/main/ipc/handlers/local_agent/tools/execute_sandbox_script.ts",
+      "sha256": "fa66d8aece5eafc7cece34ef82334eb451f9869079f364777d4ad76ff9238d9c",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/execute_sandbox_script.ts",
+      "url": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/execute_sandbox_script.ts"
+    },
+    {
+      "commit": "bbd4588e22a823699c20116d990f2b05bbf66392",
+      "path": "src/pro/main/ipc/handlers/local_agent/tools/exit_plan.ts",
+      "sha256": "988d41038f32a8c295df5f6b8d4e0f66bb7ec186de3c01c2ed8ef2a218e02816",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/exit_plan.ts",
+      "url": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/exit_plan.ts"
+    },
+    {
+      "commit": "bbd4588e22a823699c20116d990f2b05bbf66392",
+      "path": "src/pro/main/ipc/handlers/local_agent/tools/get_mcp_tool_schema.ts",
+      "sha256": "5172086fa6345470d2ea370fcd9446513f4af8459d2b4f8d2fab1b17f215eb50",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/get_mcp_tool_schema.ts",
+      "url": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/get_mcp_tool_schema.ts"
+    },
+    {
+      "commit": "bbd4588e22a823699c20116d990f2b05bbf66392",
+      "path": "src/pro/main/ipc/handlers/local_agent/tools/run_shell.ts",
+      "sha256": "6dc570ed35dd72896d7b3f1dd7e9c6ae0f381d462997c71ea407e3066cb6b069",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/run_shell.ts",
+      "url": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/run_shell.ts"
+    },
+    {
+      "commit": "bbd4588e22a823699c20116d990f2b05bbf66392",
+      "path": "src/pro/main/ipc/handlers/local_agent/tools/shell_model_result.ts",
+      "sha256": "cd36aac50d18cb3208be08cb2630dfc1d87a291b12382555d055fd01a70c7996",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/shell_model_result.ts",
+      "url": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/shell_model_result.ts"
+    },
+    {
+      "commit": "bbd4588e22a823699c20116d990f2b05bbf66392",
+      "path": "src/pro/main/ipc/handlers/local_agent/tools/shell_process.ts",
+      "sha256": "afaa85280bb04cda4c2efeae9caff2ac793324fb619e48bb84bd46ab4bf72779",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/shell_process.ts",
+      "url": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/shell_process.ts"
+    },
+    {
+      "commit": "bbd4588e22a823699c20116d990f2b05bbf66392",
+      "path": "src/pro/main/ipc/handlers/local_agent/tools/subagent_tools.ts",
+      "sha256": "2fe2ce1def9e33c9e8fb4779c27ad40daa4530936b03d11af05ed078a6699930",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/subagent_tools.ts",
+      "url": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/src/pro/main/ipc/handlers/local_agent/tools/subagent_tools.ts"
+    },
+    {
+      "commit": "bbd4588e22a823699c20116d990f2b05bbf66392",
+      "path": "src/prompts/local_agent_prompt.ts",
+      "sha256": "a4f58ff6153046f4e5abeaf413cbc8dd9dc1ce3f7fa16db64316ec5ceff830f9",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/bbd4588e22a823699c20116d990f2b05bbf66392/src/prompts/local_agent_prompt.ts",
+      "url": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/src/prompts/local_agent_prompt.ts"
+    }
+  ]
+}

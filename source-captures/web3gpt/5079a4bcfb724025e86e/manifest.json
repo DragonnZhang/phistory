@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "web3gpt",
+  "agent": "web3gpt",
+  "repository": "markeljan/web3gpt",
+  "snapshot": "5079a4bcfb724025e86e",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-21T11:50:17.160287+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+      "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+    }
+  },
+  "files": [
+    {
+      "commit": "08bcb5ac8f26a84fbc4d8c9ce2189f3962589e30",
+      "path": "lib/constants.ts",
+      "sha256": "76516fb7b863fae5d217b72276fcd468b3f0b7a18ec5446175f1743efc0666f8",
+      "roles": [
+        "prompt",
+        "tools"
+      ],
+      "archive_path": "files/08bcb5ac8f26a84fbc4d8c9ce2189f3962589e30/lib/constants.ts",
+      "url": "https://github.com/markeljan/web3gpt/blob/08bcb5ac8f26a84fbc4d8c9ce2189f3962589e30/lib/constants.ts"
+    },
+    {
+      "commit": "08bcb5ac8f26a84fbc4d8c9ce2189f3962589e30",
+      "path": "lib/solidity/deployment-tool-result.ts",
+      "sha256": "658a9d40720b2d015c2d35cc9eb556a8849bd5e7f3047891c87e04ae953c8078",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/08bcb5ac8f26a84fbc4d8c9ce2189f3962589e30/lib/solidity/deployment-tool-result.ts",
+      "url": "https://github.com/markeljan/web3gpt/blob/08bcb5ac8f26a84fbc4d8c9ce2189f3962589e30/lib/solidity/deployment-tool-result.ts"
+    },
+    {
+      "commit": "08bcb5ac8f26a84fbc4d8c9ce2189f3962589e30",
+      "path": "lib/tools.ts",
+      "sha256": "235eba2911354310bb8f3e08b01bafda3bf5b145db5dfa32b91890ac25d0aff6",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/08bcb5ac8f26a84fbc4d8c9ce2189f3962589e30/lib/tools.ts",
+      "url": "https://github.com/markeljan/web3gpt/blob/08bcb5ac8f26a84fbc4d8c9ce2189f3962589e30/lib/tools.ts"
+    }
+  ]
+}

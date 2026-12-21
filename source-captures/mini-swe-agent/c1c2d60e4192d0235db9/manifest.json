@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "mini-swe-agent",
+  "agent": "mini-swe-agent",
+  "repository": "SWE-agent/mini-swe-agent",
+  "snapshot": "c1c2d60e4192d0235db9",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-21T11:50:24.501227+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+      "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+    }
+  },
+  "files": [
+    {
+      "commit": "eea7bc9f9c5eed05a176203c4eb8734c95d26e1e",
+      "path": "src/minisweagent/config/default.yaml",
+      "sha256": "112aa58328f478a41cc2630702a4b89ef459e912870e05065157ed221f56701f",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/eea7bc9f9c5eed05a176203c4eb8734c95d26e1e/src/minisweagent/config/default.yaml",
+      "url": "https://github.com/SWE-agent/mini-swe-agent/blob/eea7bc9f9c5eed05a176203c4eb8734c95d26e1e/src/minisweagent/config/default.yaml"
+    },
+    {
+      "commit": "eea7bc9f9c5eed05a176203c4eb8734c95d26e1e",
+      "path": "src/minisweagent/models/litellm_model.py",
+      "sha256": "582cd46795d437a36d82a63e1edb8d270261dba5b561be55ee3ce2c4ae3bbac1",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/eea7bc9f9c5eed05a176203c4eb8734c95d26e1e/src/minisweagent/models/litellm_model.py",
+      "url": "https://github.com/SWE-agent/mini-swe-agent/blob/eea7bc9f9c5eed05a176203c4eb8734c95d26e1e/src/minisweagent/models/litellm_model.py"
+    },
+    {
+      "commit": "eea7bc9f9c5eed05a176203c4eb8734c95d26e1e",
+      "path": "src/minisweagent/models/utils/actions_toolcall.py",
+      "sha256": "47b666412e4f838508b50009cf34c7f63fe15e9e40affc257a17c0829896526f",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/eea7bc9f9c5eed05a176203c4eb8734c95d26e1e/src/minisweagent/models/utils/actions_toolcall.py",
+      "url": "https://github.com/SWE-agent/mini-swe-agent/blob/eea7bc9f9c5eed05a176203c4eb8734c95d26e1e/src/minisweagent/models/utils/actions_toolcall.py"
+    }
+  ]
+}

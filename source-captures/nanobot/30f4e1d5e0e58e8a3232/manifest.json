@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "nanobot",
+  "agent": "nanobot",
+  "repository": "HKUDS/nanobot",
+  "snapshot": "30f4e1d5e0e58e8a3232",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-21T11:50:15.245305+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+      "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+    }
+  },
+  "files": [
+    {
+      "commit": "fd4274586b33af4fa9ffaab8f3e908c6ecec4a03",
+      "path": "nanobot/agent/runner.py",
+      "sha256": "116353afae9aaa84f01cd9a1493bc934f02db5023d20915508bbd7f34ee6ed6c",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/fd4274586b33af4fa9ffaab8f3e908c6ecec4a03/nanobot/agent/runner.py",
+      "url": "https://github.com/HKUDS/nanobot/blob/fd4274586b33af4fa9ffaab8f3e908c6ecec4a03/nanobot/agent/runner.py"
+    },
+    {
+      "commit": "fd4274586b33af4fa9ffaab8f3e908c6ecec4a03",
+      "path": "nanobot/agent/tools/filesystem.py",
+      "sha256": "ffb4d0eec68e8d5ea48fb1d5e7873d4ee8622ab530932a2026d37324330839e8",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/fd4274586b33af4fa9ffaab8f3e908c6ecec4a03/nanobot/agent/tools/filesystem.py",
+      "url": "https://github.com/HKUDS/nanobot/blob/fd4274586b33af4fa9ffaab8f3e908c6ecec4a03/nanobot/agent/tools/filesystem.py"
+    },
+    {
+      "commit": "fd4274586b33af4fa9ffaab8f3e908c6ecec4a03",
+      "path": "nanobot/templates/AGENTS.md",
+      "sha256": "5236aa834de695ee9c95c6ed742106f673d32a3121f85fc6b3a2056c988cb2de",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/fd4274586b33af4fa9ffaab8f3e908c6ecec4a03/nanobot/templates/AGENTS.md",
+      "url": "https://github.com/HKUDS/nanobot/blob/fd4274586b33af4fa9ffaab8f3e908c6ecec4a03/nanobot/templates/AGENTS.md"
+    }
+  ]
+}

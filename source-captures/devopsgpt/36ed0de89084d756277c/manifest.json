@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "devopsgpt",
+  "agent": "DevOpsGPT",
+  "repository": "kuafuai/DevOpsGPT",
+  "snapshot": "36ed0de89084d756277c",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-21T11:50:16.040178+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+      "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+    }
+  },
+  "files": [
+    {
+      "commit": "91ca559e13108d21585e1240ffff008fb8bb8dd8",
+      "path": "backend/app/pkgs/prompt/code_basic.py",
+      "sha256": "4eb1bab4e4edb7d71a95e20a03529f30e5af4e8e73282e6a95b491597616d5eb",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/91ca559e13108d21585e1240ffff008fb8bb8dd8/backend/app/pkgs/prompt/code_basic.py",
+      "url": "https://github.com/kuafuai/DevOpsGPT/blob/91ca559e13108d21585e1240ffff008fb8bb8dd8/backend/app/pkgs/prompt/code_basic.py"
+    },
+    {
+      "commit": "91ca559e13108d21585e1240ffff008fb8bb8dd8",
+      "path": "backend/app/pkgs/tools/llm_basic.py",
+      "sha256": "a894d413d7cf8b303516529139d35755b275c9735040ab58deba9b33d2ba6a93",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/91ca559e13108d21585e1240ffff008fb8bb8dd8/backend/app/pkgs/tools/llm_basic.py",
+      "url": "https://github.com/kuafuai/DevOpsGPT/blob/91ca559e13108d21585e1240ffff008fb8bb8dd8/backend/app/pkgs/tools/llm_basic.py"
+    }
+  ]
+}

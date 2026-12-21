@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "agent-qa",
+  "agent": "agent-qa",
+  "repository": "vostride/agent-qa",
+  "snapshot": "69794472fab75dfcf951",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-21T11:50:25.064473+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+      "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+    }
+  },
+  "files": [
+    {
+      "commit": "3b0776b0c7416864795a928780129db13a1c0b77",
+      "path": "packages/runner/src/loop/prompts.ts",
+      "sha256": "f3defb230f43a4ed971e39b863e83c3c9a891f2f2c6146fbbc6ebfe492694f09",
+      "roles": [
+        "prompt",
+        "tools"
+      ],
+      "archive_path": "files/3b0776b0c7416864795a928780129db13a1c0b77/packages/runner/src/loop/prompts.ts",
+      "url": "https://github.com/vostride/agent-qa/blob/3b0776b0c7416864795a928780129db13a1c0b77/packages/runner/src/loop/prompts.ts"
+    }
+  ]
+}

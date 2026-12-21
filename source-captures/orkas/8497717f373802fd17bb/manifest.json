@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "orkas",
+  "agent": "Orkas",
+  "repository": "Orkas-AI/Orkas",
+  "snapshot": "8497717f373802fd17bb",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-21T11:50:20.100856+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/50794062466",
+      "sha": "3e773d69b8a72278d7aa41491b61e33f23426b90"
+    }
+  },
+  "files": [
+    {
+      "commit": "22246576fcd66899e82a39d3732d323a154b9010",
+      "path": "src/main/model/core-agent/local-tools.ts",
+      "sha256": "0b6326c650bf30abfe38dc4b205536be596a5de19af8fd8350a050ba68b63087",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/22246576fcd66899e82a39d3732d323a154b9010/src/main/model/core-agent/local-tools.ts",
+      "url": "https://github.com/Orkas-AI/Orkas/blob/22246576fcd66899e82a39d3732d323a154b9010/src/main/model/core-agent/local-tools.ts"
+    },
+    {
+      "commit": "22246576fcd66899e82a39d3732d323a154b9010",
+      "path": "src/main/model/core-agent/tool-result-tools.ts",
+      "sha256": "5e2a011768f0d95c42faf0d25c2c8c343317abcf16e04e9e0daaf3f33ed2a1b7",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/22246576fcd66899e82a39d3732d323a154b9010/src/main/model/core-agent/tool-result-tools.ts",
+      "url": "https://github.com/Orkas-AI/Orkas/blob/22246576fcd66899e82a39d3732d323a154b9010/src/main/model/core-agent/tool-result-tools.ts"
+    },
+    {
+      "commit": "22246576fcd66899e82a39d3732d323a154b9010",
+      "path": "src/main/model/core-agent/tool-surface.ts",
+      "sha256": "14be50edcf7fb947585de679aaf7a500e912d18fc40858d982ea948a4f89a53b",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/22246576fcd66899e82a39d3732d323a154b9010/src/main/model/core-agent/tool-surface.ts",
+      "url": "https://github.com/Orkas-AI/Orkas/blob/22246576fcd66899e82a39d3732d323a154b9010/src/main/model/core-agent/tool-surface.ts"
+    },
+    {
+      "commit": "22246576fcd66899e82a39d3732d323a154b9010",
+      "path": "src/main/prompts/chat_commander.md",
+      "sha256": "6461a3b4b8ca4d58dca23132dc477b328c89b44dcf1ca44c22ccbfefe621315a",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/22246576fcd66899e82a39d3732d323a154b9010/src/main/prompts/chat_commander.md",
+      "url": "https://github.com/Orkas-AI/Orkas/blob/22246576fcd66899e82a39d3732d323a154b9010/src/main/prompts/chat_commander.md"
+    },
+    {
+      "commit": "22246576fcd66899e82a39d3732d323a154b9010",
+      "path": "src/main/prompts/chat_shared_rules.md",
+      "sha256": "c10d7f4f4d6da713626afe31075a16d469b3dffcd4a2db9c75b21916183e4096",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/22246576fcd66899e82a39d3732d323a154b9010/src/main/prompts/chat_shared_rules.md",
+      "url": "https://github.com/Orkas-AI/Orkas/blob/22246576fcd66899e82a39d3732d323a154b9010/src/main/prompts/chat_shared_rules.md"
+    }
+  ]
+}
