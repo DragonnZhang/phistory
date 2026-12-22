@@ -1,0 +1,250 @@
+stdout:
+[claude-tap] 'python' is not a built-in client; running in generic forward-proxy mode with native HTTP protocol detection
+[claude-tap] python target: https://openrouter.ai  (from --target)  protocols: anthropic,openai,gemini,ollama,passthrough
+[claude-tap] warning: 
+[claude-tap] capture-only: exporting prompt without calling upstream
+[claude-tap] v0.2.0 listening on http://172.17.0.1:43619
+[claude-tap] trace: /home/runner/work/phistory/phistory/captures/autogpt/autogpt-platform-beta-v0.12.6/variants/native-baseline-copilot/.tap/2026-12-22/trace_095035.jsonl
+
+[claude-tap] launching python: python -c 
+import json
+import os
+import subprocess
+import time
+from pathlib import Path
+name = os.environ["PHISTORY_DOCKER_APP_NAME"]
+port = os.environ["PHISTORY_SERVER_PORT"]
+gateway = "http://" + os.environ["PHISTORY_DOCKER_HOST"] + ":" + os.environ["PHISTORY_TAP_PORT"] + "/v1"
+values = {"AUTOGPT_PUBLIC_URL": "http://localhost:" + port, "AUTH_ALLOW_NEW_ACCOUNTS": "true", "AUTH_REQUIRE_EMAIL_VERIFICATION": "false", "CHAT_API_KEY": os.environ["OPENAI_API_KEY"], "OPENAI_API_KEY": os.environ["OPENAI_API_KEY"], "CHAT_USE_CLAUDE_AGENT_SDK": "false", "CHAT_USE_CLAUDE_CODE_SUBSCRIPTION": "false", "FORCE_FLAG_COPILOT_SDK": "false", "CHAT_USE_OPENROUTER": "true", "CHAT_USE_LOCAL": "false", "CHAT_BASE_URL": gateway, "CHAT_AUX_BASE_URL": gateway, "GRAPHITI_LLM_BASE_URL": gateway, "GRAPHITI_EMBEDDER_BASE_URL": gateway}
+args = ["docker", "run", "-d", "--name", name, "--shm-size", "2g", "--ulimit", "nofile=65536:65536", "-p", "127.0.0.1:" + port + ":3000"]
+for key, value in values.items():
+    args.extend(["-e", key + "=" + value])
+subprocess.run([*args, os.environ["PHISTORY_DOCKER_IMAGE"]], check=True)
+deadline = time.monotonic() + 900
+while time.monotonic() < deadline:
+    state = json.loads(subprocess.check_output(["docker", "inspect", name], text=True))[0]["State"]
+    if state.get("Health", {}).get("Status") == "healthy":
+        Path(os.environ["PHISTORY_NATIVE_READY"]).touch()
+        while True:
+            time.sleep(1)
+    if not state.get("Running"):
+        raise RuntimeError("native AutoGPT appliance exited during full startup")
+    time.sleep(2)
+raise TimeoutError("native AutoGPT appliance did not become healthy")
+
+7349634b11d874dc20c4f4729bd9ba07cea57cc612d5434c72863277207bbabd
+
+[claude-tap] shutting down python... (Ctrl+C again to force)
+
+[claude-tap] python stopped
+exported prompt snapshot to /home/runner/work/phistory/phistory/captures/autogpt/autogpt-platform-beta-v0.12.6/variants/native-baseline-copilot/prompt.md
+
+[claude-tap] summary:
+  api_calls:    3
+  trace:        /home/runner/work/phistory/phistory/captures/autogpt/autogpt-platform-beta-v0.12.6/variants/native-baseline-copilot/.tap/2026-12-22/trace_095035.jsonl
+  log:          /home/runner/work/phistory/phistory/captures/autogpt/autogpt-platform-beta-v0.12.6/variants/native-baseline-copilot/.tap/2026-12-22/trace_095035.log
+  view:         /home/runner/work/phistory/phistory/captures/autogpt/autogpt-platform-beta-v0.12.6/variants/native-baseline-copilot/.tap/2026-12-22/trace_095035.html
+  prompt:       /home/runner/work/phistory/phistory/captures/autogpt/autogpt-platform-beta-v0.12.6/variants/native-baseline-copilot/prompt.md
+2026-12-22 09:52:01,374 INFO  Successfully patched IntegrationCredentialsStore.get_all_creds
+2026-12-22T09:52:01Z [single-container] watchdog waiting for initial healthy state
+probe failed: <urlopen error [Errno 111] Connection refused>
+2026-12-22T09:52:01Z [single-container] ERROR: one or more application health probes failed
+2026-12-22 09:52:01,740 WARNING  [Scheduler] [APScheduler] Execution of job "deliver_background_subtasks (trigger: interval[0:00:05], next run at: 2026-12-22 09:52:01 UTC)" skipped: maximum number of running instances reached (1)
+2026-12-22 09:52:01,743 WARNING  [Scheduler] Job deliver_background_subtasks execution was SKIPPED - max instances limit reached. Previous execution(s) are still running. Consider increasing max_instances or check why previous executions are taking too long.
+2026-12-22 09:52:02,381 WARNING  Provider WORDPRESS implements OAuth but the required env vars WORDPRESS_CLIENT_ID and WORDPRESS_CLIENT_SECRET are not both set
+2026-12-22 09:52:02,644 WARNING  Block QuickBooksFindPaymentsBlock credential input 'credentials' provider 'quickbooks' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,644 WARNING  Block QuickBooksFindBillsBlock credential input 'credentials' provider 'quickbooks' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,644 WARNING  Block QuickBooksGetBillBlock credential input 'credentials' provider 'quickbooks' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,644 WARNING  Block QuickBooksFindInvoicesBlock credential input 'credentials' provider 'quickbooks' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,644 WARNING  Block QuickBooksGetInvoiceBlock credential input 'credentials' provider 'quickbooks' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,644 WARNING  Block QuickBooksCreateInvoiceBlock credential input 'credentials' provider 'quickbooks' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,645 WARNING  Block QuickBooksSendInvoiceBlock credential input 'credentials' provider 'quickbooks' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,645 WARNING  Block QuickBooksFindCustomersBlock credential input 'credentials' provider 'quickbooks' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,645 WARNING  Block QuickBooksFindVendorsBlock credential input 'credentials' provider 'quickbooks' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,645 WARNING  Block QuickBooksFindItemsBlock credential input 'credentials' provider 'quickbooks' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,649 WARNING  Block ZendeskSearchTicketsBlock credential input 'credentials' provider 'zendesk' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,649 WARNING  Block ZendeskListViewTicketsBlock credential input 'credentials' provider 'zendesk' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,649 WARNING  Block ZendeskGetTicketBlock credential input 'credentials' provider 'zendesk' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,649 WARNING  Block ZendeskCreateTicketBlock credential input 'credentials' provider 'zendesk' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,649 WARNING  Block ZendeskUpdateTicketBlock credential input 'credentials' provider 'zendesk' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,650 WARNING  Block ZendeskReplyToTicketBlock credential input 'credentials' provider 'zendesk' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,650 WARNING  Block ZendeskAddInternalNoteBlock credential input 'credentials' provider 'zendesk' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,650 WARNING  Block ZendeskGetUserBlock credential input 'credentials' provider 'zendesk' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,728 WARNING  Block WordPressCreatePostBlock credential input 'credentials' provider 'wordpress' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,728 WARNING  Block WordPressGetAllPostsBlock credential input 'credentials' provider 'wordpress' has no authentication methods configured - Disabling
+2026-12-22 09:52:02,738 INFO  Syncing provider costs to blocks...
+2026-12-22 09:52:02,753 INFO  Synced 123 costs to 123 blocks
+2026-12-22 09:52:02.832668+00:00 [info] <0.1196.0> accepting AMQP connection 127.0.0.1:51652 -> 127.0.0.1:5672
+2026-12-22 09:52:02.834039+00:00 [info] <0.1196.0> User 'autogpt' authenticated successfully
+2026-12-22 09:52:02.834459+00:00 [info] <0.1196.0> connection 127.0.0.1:51652 -> 127.0.0.1:5672: user 'autogpt' authenticated and granted access to vhost '/'
+2026-12-22 09:52:02.834860+00:00 [info] <0.1196.0> closing AMQP connection (127.0.0.1:51652 -> 127.0.0.1:5672, vhost: '/', user: 'autogpt', duration: '2ms')
+2026-12-22T09:52:03Z [single-container] watchdog waiting for initial healthy state
+probe failed: <urlopen error [Errno 111] Connection refused>
+2026-12-22T09:52:03Z [single-container] ERROR: one or more application health probes failed
+2026-12-22 09:52:03.374972+00:00 [info] <0.1205.0> accepting AMQP connection 127.0.0.1:51668 -> 127.0.0.1:5672
+2026-12-22 09:52:03.376303+00:00 [info] <0.1205.0> User 'autogpt' authenticated successfully
+2026-12-22 09:52:03.376739+00:00 [info] <0.1205.0> connection 127.0.0.1:51668 -> 127.0.0.1:5672: user 'autogpt' authenticated and granted access to vhost '/'
+2026-12-22 09:52:03.379244+00:00 [info] <0.1205.0> closing AMQP connection (127.0.0.1:51668 -> 127.0.0.1:5672, vhost: '/', user: 'autogpt', duration: '5ms')
+2026-12-22 09:52:03,578 INFO  Started the direct block run parent (pid 2138)
+2026-12-22 09:52:03,579 INFO  Successfully patched IntegrationCredentialsStore.get_all_creds
+2026-12-22 09:52:03,579 WARNING  PostHog API key not configured; flag reads will not resolve
+2026-12-22 09:52:03,582 INFO  LLM catalog loaded: 166 models, 5 routing cells
+2026-12-22 09:52:03,616 INFO  Started server process [141]
+2026-12-22 09:52:03,617 INFO  Waiting for application startup.
+2026-12-22 09:52:03,619 INFO  [PID-141|THREAD-141|AgentServer|Prisma-aa2a7f25-47cb-4466-801b-2859ffae6be4] Acquiring connection started...
+2026-12-22 09:52:03,738 INFO  [PID-141|THREAD-141|AgentServer|Prisma-aa2a7f25-47cb-4466-801b-2859ffae6be4] Acquiring connection completed successfully.
+2026-12-22 09:52:03,738 INFO  [PID-141|THREAD-141|AgentServer|AsyncRedis-8b504cfb-1bcc-41d2-b8c2-6ea67c63727c] Acquiring connection started...
+2026-12-22 09:52:03,769 INFO  [PID-141|THREAD-141|AgentServer|AsyncRedis-8b504cfb-1bcc-41d2-b8c2-6ea67c63727c] Acquiring connection completed successfully.
+2026-12-22 09:52:03,793 INFO  Thread pool size set to 60 for sync endpoint/dependency performance
+2026-12-22 09:52:03,794 INFO  Successfully patched IntegrationCredentialsStore.get_all_creds
+2026-12-22 09:52:04,019 INFO  Job "deliver_background_subtasks (trigger: interval[0:00:05], next run at: 2026-12-22 09:51:51 UTC)" executed successfully
+2026-12-22 09:52:04,019 INFO  [Scheduler] Job deliver_background_subtasks completed successfully.
+2026-12-22 09:52:04.505142+00:00 [info] <0.1220.0> accepting AMQP connection 127.0.0.1:38962 -> 127.0.0.1:5672
+2026-12-22 09:52:04.506405+00:00 [info] <0.1220.0> User 'autogpt' authenticated successfully
+2026-12-22 09:52:04.506794+00:00 [info] <0.1220.0> connection 127.0.0.1:38962 -> 127.0.0.1:5672: user 'autogpt' authenticated and granted access to vhost '/'
+2026-12-22 09:52:04.507236+00:00 [info] <0.1220.0> closing AMQP connection (127.0.0.1:38962 -> 127.0.0.1:5672, vhost: '/', user: 'autogpt', duration: '2ms')
+2026-12-22T09:52:04Z [single-container] watchdog waiting for initial healthy state
+probe failed: <urlopen error [Errno 111] Connection refused>
+2026-12-22T09:52:04Z [single-container] ERROR: one or more application health probes failed
+2026-12-22 09:52:06.174865+00:00 [info] <0.1247.0> accepting AMQP connection 127.0.0.1:38968 -> 127.0.0.1:5672
+2026-12-22 09:52:06.176265+00:00 [info] <0.1247.0> User 'autogpt' authenticated successfully
+2026-12-22 09:52:06.176734+00:00 [info] <0.1247.0> connection 127.0.0.1:38968 -> 127.0.0.1:5672: user 'autogpt' authenticated and granted access to vhost '/'
+2026-12-22 09:52:06.177080+00:00 [info] <0.1247.0> closing AMQP connection (127.0.0.1:38968 -> 127.0.0.1:5672, vhost: '/', user: 'autogpt', duration: '3ms')
+2026-12-22T09:52:06Z [single-container] watchdog waiting for initial healthy state
+probe failed: <urlopen error [Errno 111] Connection refused>
+2026-12-22T09:52:06Z [single-container] ERROR: one or more application health probes failed
+2026-12-22 09:52:06,740 INFO  Running job "deliver_background_subtasks (trigger: interval[0:00:05], next run at: 2026-12-22 09:52:11 UTC)" (scheduled at 2026-12-22 09:52:06.738909+00:00)
+2026-12-22 09:52:06,746 INFO  Job "deliver_background_subtasks (trigger: interval[0:00:05], next run at: 2026-12-22 09:52:11 UTC)" executed successfully
+2026-12-22 09:52:06,746 INFO  [Scheduler] Job deliver_background_subtasks completed successfully.
+2026-12-22 09:52:07,133 INFO  [Scheduler] BLOCK: 515 items without embeddings (0.0% coverage)
+2026-12-22 09:52:07,133 INFO  [Scheduler] DOCUMENTATION: 6853 items without embeddings (0.0% coverage)
+2026-12-22 09:52:07,133 INFO  [Scheduler] Total: 7368 items without embeddings (0.0% coverage) - processing all
+2026-12-22 09:52:07,135 INFO  Processing BLOCK content type...
+2026-12-22 09:52:07,143 INFO  BLOCK: processed 100, success 0, failed 100
+2026-12-22 09:52:07,143 INFO  Processing STORE_AGENT content type...
+2026-12-22 09:52:07,146 INFO  Processing DOCUMENTATION content type...
+2026-12-22 09:52:07,253 INFO  DOCUMENTATION: processed 100, success 0, failed 100
+2026-12-22 09:52:07,253 INFO  Processing LIBRARY_AGENT content type...
+2026-12-22 09:52:07,256 INFO  Processing WORKSPACE_FILE content type...
+2026-12-22 09:52:07,258 INFO  Processing CHAT_SESSION content type...
+2026-12-22 09:52:07,260 ERROR  Embedding backfill errors: RuntimeError: No embedding-capable LLM client configured. Set ONE of: OPENAI_INTERNAL_API_KEY, OPEN_ROUTER_API_KEY, or CHAT_USE_LOCAL=true with a CHAT_BASE_URL that exposes /v1/embeddings (vLLM / LiteLLM proxy / Azure OpenAI / Ollama with an embedding model pulled). Override the model via STORE_EMBEDDING_MODEL (must emit 1536-dim vectors to match the pgvector column). (200x)
+2026-12-22 09:52:07,264 ERROR  [Scheduler] All 200 embedding attempts failed - stopping backfill
+2026-12-22 09:52:07,275 INFO  [Scheduler] Embedding backfill completed: 0/200 succeeded, 200 failed
+2026-12-22 09:52:07,275 INFO  [Scheduler] Running cleanup for orphaned embeddings (blocks/docs)...
+2026-12-22 09:52:07,278 INFO  BLOCK: No orphaned embeddings found
+2026-12-22 09:52:07,281 INFO  STORE_AGENT: No orphaned embeddings found
+2026-12-22 09:52:07,340 INFO  DOCUMENTATION: No orphaned embeddings found
+2026-12-22 09:52:07,343 INFO  LIBRARY_AGENT: No orphaned embeddings found
+2026-12-22 09:52:07,346 INFO  WORKSPACE_FILE: No orphaned embeddings found
+2026-12-22 09:52:07,350 INFO  CHAT_SESSION: No orphaned embeddings found
+2026-12-22 09:52:07,351 INFO  [Scheduler] Cleanup completed: no orphaned embeddings found
+2026-12-22 09:52:07,351 INFO  Job "ensure_embeddings_coverage (trigger: interval[6:00:00], next run at: 2026-12-22 15:51:41 UTC)" executed successfully
+2026-12-22 09:52:07,351 INFO  [Scheduler] Job ensure_embeddings_coverage completed successfully.
+2026-12-22 09:52:07,673 INFO  Migrating integration credentials for 0 users
+2026-12-22 09:52:07,673 INFO  Migrating LLM models
+2026-12-22 09:52:07,703 INFO  Migrated 0 node triggers to triggered presets
+2026-12-22 09:52:07,705 INFO  Org migration: starting personal org bootstrap
+2026-12-22 09:52:07,707 INFO  Org migration: all users already have personal orgs
+2026-12-22 09:52:07,710 INFO  Org migration: migrated 0 org balances
+2026-12-22 09:52:07,712 INFO  Org migration: migrated 0 credit transactions
+2026-12-22 09:52:07,743 INFO  Org migration: complete in 0.04s — 0 orgs created, 0 resources assigned
+2026-12-22 09:52:07,758 INFO  LLM catalog loaded: 166 models, 5 routing cells
+2026-12-22 09:52:07.818546+00:00 [info] <0.1256.0> accepting AMQP connection 127.0.0.1:38978 -> 127.0.0.1:5672
+2026-12-22 09:52:07.819929+00:00 [info] <0.1256.0> User 'autogpt' authenticated successfully
+2026-12-22 09:52:07.820456+00:00 [info] <0.1256.0> connection 127.0.0.1:38978 -> 127.0.0.1:5672: user 'autogpt' authenticated and granted access to vhost '/'
+2026-12-22 09:52:07.820881+00:00 [info] <0.1256.0> closing AMQP connection (127.0.0.1:38978 -> 127.0.0.1:5672, vhost: '/', user: 'autogpt', duration: '2ms')
+2026-12-22 09:52:07,931 INFO  [AgentServer] Froze 1523647 startup objects out of full garbage collections in 0.2s
+2026-12-22 09:52:07,934 INFO  MCP server created with 31 tools: ['create_agent', 'customize_agent', 'edit_agent', 'find_agent', 'find_library_agent', 'create_folder', 'list_folders', 'update_folder', 'move_folder', 'delete_folder', 'move_agents_to_folder', 'run_agent', 'list_schedules', 'delete_schedule', 'pause_schedule', 'resume_schedule', 'list_agent_triggers', 'setup_agent_webhook_trigger', 'list_presets', 'update_preset', 'delete_preset', 'view_agent_output', 'search_docs', 'get_doc_page', 'get_agent_building_guide', 'get_platform_info', 'validate_agent_graph', 'list_workspace_files', 'read_workspace_file', 'write_workspace_file', 'delete_workspace_file']
+2026-12-22 09:52:07,949 INFO  StreamableHTTP session manager started
+2026-12-22 09:52:07,951 INFO  Application startup complete.
+2026-12-22 09:52:07,951 INFO  Uvicorn running on http://127.0.0.1:8006 (Press CTRL+C to quit)
+2026-12-22T09:52:08Z [single-container] watchdog armed after initial healthy state; automatic fatal recovery requires a Docker restart policy
+2026-12-22 09:52:08.998033+00:00 [info] <0.1271.0> accepting AMQP connection 127.0.0.1:38986 -> 127.0.0.1:5672
+2026-12-22 09:52:08.999648+00:00 [info] <0.1271.0> User 'autogpt' authenticated successfully
+2026-12-22 09:52:09.000159+00:00 [info] <0.1271.0> connection 127.0.0.1:38986 -> 127.0.0.1:5672: user 'autogpt' authenticated and granted access to vhost '/'
+2026-12-22 09:52:09.000785+00:00 [info] <0.1271.0> closing AMQP connection (127.0.0.1:38986 -> 127.0.0.1:5672, vhost: '/', user: 'autogpt', duration: '3ms')
+2026-12-22 09:52:10.906 UTC [2352] ERROR:  permission denied for function is_auth_access_blocked
+2026-12-22 09:52:10.906 UTC [2352] STATEMENT:  SELECT is_auth_access_blocked($1, $2::text[]) AS blocked
+Failed to read access blocks (pg 42501)
+2026-12-22T09:52:11.179Z WARN [Better Auth]: Rate limiting could not determine a client IP and is falling back to a single shared per-path bucket. Ensure your runtime forwards a trusted client IP header, then set `advanced.ipAddress.ipAddressHeaders` or `advanced.ipAddress.trustedProxies` so the address can be resolved.
+2026-12-22 09:52:11.347 UTC [2353] ERROR:  permission denied for function is_auth_access_blocked
+2026-12-22 09:52:11.347 UTC [2353] STATEMENT:  SELECT is_auth_access_blocked($1, $2::text[]) AS blocked
+Failed to read access blocks (pg 42501)
+2026-12-22 09:52:11.352 UTC [2354] ERROR:  permission denied for function record_auth_ip_event
+2026-12-22 09:52:11.352 UTC [2354] STATEMENT:  SELECT record_auth_ip_event($1, $2, $3, $4)
+Failed to record a sign-in IP {
+  userId: '4ad5f8f6-8305-4c08-bb2a-89cb9af2158a',
+  error: 'permission denied for function record_auth_ip_event'
+}
+2026-12-22 09:52:11.356 UTC [2357] ERROR:  permission denied for function record_auth_ip_event
+2026-12-22 09:52:11.356 UTC [2357] STATEMENT:  SELECT record_auth_ip_event($1, $2, $3, $4)
+Failed to record a sign-in IP {
+  userId: '4ad5f8f6-8305-4c08-bb2a-89cb9af2158a',
+  error: 'permission denied for function record_auth_ip_event'
+}
+2026-12-22 09:52:11,563 INFO  [PID-141|THREAD-141|AgentServer|Redis-e4b51f87-c655-4a78-b378-08276957af2b] Acquiring cache connection started...
+2026-12-22 09:52:11,579 INFO  [PID-141|THREAD-141|AgentServer|Redis-e4b51f87-c655-4a78-b378-08276957af2b] Acquiring cache connection completed successfully.
+2026-12-22 09:52:11,608 INFO  Creating session with user_id: ...9af2158a
+2026-12-22 09:52:11,644 INFO  [TIMING] stream_chat_post STARTED, session=e3576ce9-ce16-46e9-b374-f20cadb1a6d9, user=4ad5f8f6-8305-4c08-bb2a-89cb9af2158a, message_len=30
+2026-12-22 09:52:11,650 INFO  [PID-141|THREAD-141|AgentServer|AppService client-5b510a77-6124-4551-81d4-27f491dbbe6a] Creating service client started...
+2026-12-22 09:52:11,650 INFO  [PID-141|THREAD-141|AgentServer|AppService client-5b510a77-6124-4551-81d4-27f491dbbe6a] Creating service client completed successfully.
+2026-12-22 09:52:11,663 INFO  [Scheduler] [APScheduler] Added job "Morning briefing for 4ad5f8f6-830" to job store "execution"
+2026-12-22 09:52:11,663 INFO  [Scheduler] Registered morning briefing job morning_briefing_4ad5f8f6-8305-4c08-bb2a-89cb9af2158a for user 4ad5f8f6-830 in tz UTC
+2026-12-22 09:52:11,665 INFO  Morning briefing: registered cron for user 4ad5f8f6-830 (tz=UTC)
+2026-12-22 09:52:11,666 INFO  [TIMING] session validated in 22.4ms
+2026-12-22 09:52:11,722 INFO  Loading session e3576ce9-ce16-46e9-b374-f20cadb1a6d9 from cache: message_count=0, roles=[]
+2026-12-22 09:52:11,724 INFO  Saving 1 new messages to DB for session e3576ce9-ce16-46e9-b374-f20cadb1a6d9: roles=['user'], start_sequence=0
+2026-12-22 09:52:11,740 INFO  Running job "deliver_background_subtasks (trigger: interval[0:00:05], next run at: 2026-12-22 09:52:16 UTC)" (scheduled at 2026-12-22 09:52:11.738909+00:00)
+2026-12-22 09:52:11,745 INFO  Job "deliver_background_subtasks (trigger: interval[0:00:05], next run at: 2026-12-22 09:52:16 UTC)" executed successfully
+2026-12-22 09:52:11,745 INFO  [Scheduler] Job deliver_background_subtasks completed successfully.
+2026-12-22 09:52:11,807 INFO  [TIMING] create_session STARTED, session=e3576ce9-ce16-46e9-b374-f20cadb1a6d9, user=4ad5f8f6-8305-4c08-bb2a-89cb9af2158a, turn_id=449b1c57-f189-4fc4-8b30-95dfe283cf1f
+2026-12-22 09:52:11,808 INFO  [TIMING] get_redis_async took 0.0ms
+2026-12-22 09:52:11,808 INFO  [TIMING] redis.hset took 0.3ms
+2026-12-22 09:52:11,809 INFO  [TIMING] create_session COMPLETED in 1.3ms; session=e3576ce9-ce16-46e9-b374-f20cadb1a6d9
+2026-12-22 09:52:11,814 INFO  [PID-141|THREAD-141|AgentServer|AsyncRabbitMQ-5a6e1da2-ce4c-4ac4-8a43-a5676d33cce8] Acquiring async connection started...
+2026-12-22 09:52:11.815378+00:00 [info] <0.1298.0> accepting AMQP connection 127.0.0.1:38990 -> 127.0.0.1:5672
+2026-12-22 09:52:11.816660+00:00 [info] <0.1298.0> User 'autogpt' authenticated successfully
+2026-12-22 09:52:11.817086+00:00 [info] <0.1298.0> connection 127.0.0.1:38990 -> 127.0.0.1:5672: user 'autogpt' authenticated and granted access to vhost '/'
+2026-12-22 09:52:11,820 INFO  [PID-141|THREAD-141|AgentServer|AsyncRabbitMQ-5a6e1da2-ce4c-4ac4-8a43-a5676d33cce8] Acquiring async connection completed successfully.
+2026-12-22 09:52:11,826 INFO  [PID-120|THREAD-1974|CoPilotExecutor|Redis-6fe81f24-d84e-4879-b972-5a1985519efd] Acquiring connection started...
+2026-12-22 09:52:11,827 INFO  [TIMING] Task enqueued to RabbitMQ, setup=182.9ms
+2026-12-22 09:52:11,827 INFO  [PID-141|THREAD-141|AgentServer|AppService client-5b510a77-6124-4551-81d4-27f491dbbe6a] Creating service client started...
+2026-12-22 09:52:11,828 INFO  [PID-141|THREAD-141|AgentServer|AppService client-5b510a77-6124-4551-81d4-27f491dbbe6a] Creating service client completed successfully.
+2026-12-22 09:52:11,836 INFO  [TIMING] event_generator STARTED, turn=449b1c57-f189-4fc4-8b30-95dfe283cf1f, session=e3576ce9-ce16-46e9-b374-f20cadb1a6d9, user=4ad5f8f6-8305-4c08-bb2a-89cb9af2158a
+2026-12-22 09:52:11,839 INFO  [TIMING] subscribe_to_session COMPLETED in 3.2ms; session=e3576ce9-ce16-46e9-b374-f20cadb1a6d9, status=running, n_messages_replayed=1, last_id=1797933131826-0
+2026-12-22 09:52:11,839 INFO  [TIMING] Starting to read from subscriber_queue
+2026-12-22 09:52:11,839 INFO  [TIMING] FIRST CHUNK from queue at 0.00s, type=StreamStatus
+2026-12-22 09:52:11,839 INFO  [TIMING] _stream_listener STARTED, session=e3576ce9-ce16-46e9-b374-f20cadb1a6d9, last_id=1797933131826-0
+2026-12-22 09:52:11,842 INFO  [PID-105|THREAD-1395|Scheduler|AsyncRedis-7517c302-74dc-4a20-8eab-cf8aa0746a30] Acquiring connection started...
+2026-12-22 09:52:11,846 INFO  [PID-120|THREAD-1974|CoPilotExecutor|Redis-6fe81f24-d84e-4879-b972-5a1985519efd] Acquiring connection completed successfully.
+2026-12-22 09:52:11,847 INFO  [CoPilotExecutor] Acquired cluster lock for e3576ce9-ce16-46e9-b374-f20cadb1a6d9, executor_id=7db9d186-cda5-41e6-83e7-d153ae815a51 
+2026-12-22 09:52:11,849 INFO  [CoPilotExecutor] Worker 140018181985984 started 
+2026-12-22 09:52:11,849 INFO  [CoPilotExecutor|session_id:e3576ce9-ce16-46e9-b374-f20cadb1a6d9|user_id:4ad5f8f6-8305-4c08-bb2a-89cb9af2158a] Starting execution 
+2026-12-22 09:52:11,877 INFO  [PID-105|THREAD-1395|Scheduler|AsyncRedis-7517c302-74dc-4a20-8eab-cf8aa0746a30] Acquiring connection completed successfully.
+2026-12-22 09:52:12,137 INFO  [PID-120|THREAD-2370|CoPilotExecutor|AppService client-33bd7caf-9441-40d9-a4c9-f76ec67146b7] Creating service client started...
+2026-12-22 09:52:12,138 INFO  [PID-120|THREAD-2370|CoPilotExecutor|AppService client-33bd7caf-9441-40d9-a4c9-f76ec67146b7] Creating service client completed successfully.
+2026-12-22 09:52:12,441 INFO  [PID-120|THREAD-2370|CoPilotExecutor|AsyncRedis-b1881cda-a07d-4f37-8620-3683570d6b9d] Acquiring connection started...
+2026-12-22 09:52:12,469 INFO  [PID-120|THREAD-2370|CoPilotExecutor|AsyncRedis-b1881cda-a07d-4f37-8620-3683570d6b9d] Acquiring connection completed successfully.
+2026-12-22 09:52:12,472 INFO  [TIMING] xread #1 returned 1 messages in 632.2ms
+2026-12-22 09:52:12,472 INFO  [TIMING] FIRST live message at 632.6ms, type=StreamStatus
+2026-12-22 09:52:12,473 INFO  Loading session e3576ce9-ce16-46e9-b374-f20cadb1a6d9 from cache: message_count=1, roles=['user']
+2026-12-22 09:52:12,480 INFO  Loading session e3576ce9-ce16-46e9-b374-f20cadb1a6d9 from cache: message_count=1, roles=['user']
+2026-12-22 09:52:12,480 INFO  [CoPilotExecutor|session_id:e3576ce9-ce16-46e9-b374-f20cadb1a6d9|user_id:4ad5f8f6-8305-4c08-bb2a-89cb9af2158a] Using baseline service 
+2026-12-22 09:52:12,515 INFO  Loading session e3576ce9-ce16-46e9-b374-f20cadb1a6d9 from cache: message_count=1, roles=['user']
+2026-12-22 09:52:12,520 WARNING  Failed to ensure chat session embedding for e3576ce9-ce16-46e9-b374-f20cadb1a6d9: No embedding-capable LLM client configured. Set ONE of: OPENAI_INTERNAL_API_KEY, OPEN_ROUTER_API_KEY, or CHAT_USE_LOCAL=true with a CHAT_BASE_URL that exposes /v1/embeddings (vLLM / LiteLLM proxy / Azure OpenAI / Ollama with an embedding model pulled). Override the model via STORE_EMBEDDING_MODEL (must emit 1536-dim vectors to match the pgvector column).
+2026-12-22 09:52:13,343 INFO  [PID-120|THREAD-2370|CoPilotExecutor|AppService client-33bd7caf-9441-40d9-a4c9-f76ec67146b7] Creating service client started...
+2026-12-22 09:52:13,343 INFO  [PID-120|THREAD-2370|CoPilotExecutor|AppService client-33bd7caf-9441-40d9-a4c9-f76ec67146b7] Creating service client completed successfully.
+2026-12-22 09:52:13,553 INFO  [TIMING] xread #2 returned 1 messages in 1080.8ms
+2026-12-22 09:52:13,557 INFO  [TIMING] publish_chunk StreamStart in 4.5ms (xadd=3.1ms)
+2026-12-22 09:52:13,557 INFO  [TIMING] xread #3 returned 1 messages in 4.3ms
+2026-12-22 09:52:13,563 INFO  [TIMING] xread #4 returned 1 messages in 5.6ms
+2026-12-22 09:52:13,565 INFO  [TIMING] _stream_listener CANCELLED after 1726.0ms, delivered=4
+2026-12-22 09:52:13,565 INFO  [TIMING] _stream_listener FINISHED in 1.7s; session=e3576ce9-ce16-46e9-b374-f20cadb1a6d9, delivered=4, xread_count=5
+2026-12-22 09:52:13,566 INFO  [TIMING] event_generator FINISHED in 1.73s; turn=449b1c57-f189-4fc4-8b30-95dfe283cf1f, session=e3576ce9-ce16-46e9-b374-f20cadb1a6d9, n_chunks=5
+2026-12-22 09:52:13,567 INFO  [Baseline] No streaming usage reported; estimated tokens: prompt=13986, completion=3
+2026-12-22 09:52:13,567 INFO  [Baseline] Turn usage: prompt=13986, completion=3, total=13989, cost_usd=None
+2026-12-22 09:52:13,569 INFO  [TIMING] publish_chunk StreamTextStart in 6.0ms (xadd=5.4ms)
+2026-12-22 09:52:13,572 INFO  [TIMING] publish_chunk StreamTextEnd in 1.1ms (xadd=0.2ms)
+phistory-a1eae09d7b6ab282
+
+stderr:

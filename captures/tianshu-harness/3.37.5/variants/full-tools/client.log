@@ -1,0 +1,27 @@
+stdout:
+[claude-tap] 'tianshu' is not a built-in client; running in generic forward-proxy mode with native HTTP protocol detection
+[claude-tap] tianshu target: https://api.anthropic.com  (default)  protocols: anthropic,openai,gemini,ollama,passthrough
+[claude-tap] capture-only: exporting prompt without calling upstream
+[claude-tap] v0.2.0 forward proxy on http://127.0.0.1:46735
+[claude-tap] CA cert: /tmp/phistory-home-c8mhmohf/.local/share/claude-tap/ca.pem
+[claude-tap] trace: /home/runner/work/phistory/phistory/captures/tianshu-harness/3.37.5/variants/full-tools/.tap/2026-12-22/trace_093146.jsonl
+
+[claude-tap] launching tianshu: tianshu -p Reply with one short sentence. --json
+[claude-tap] HTTPS_PROXY=http://127.0.0.1:46735
+[claude-tap] NODE_EXTRA_CA_CERTS=/tmp/phistory-home-c8mhmohf/.local/share/claude-tap/ca.pem
+{"success":true,"text":"captured","usage":{"input_tokens":0,"output_tokens":0,"cache_read_input_tokens":0,"cache_creation_input_tokens":0,"reasoning_tokens":0,"cacheCoverage":{"input":0,"read":0,"observed":0,"unknown":1,"creationUnknown":1}}}
+
+[claude-tap] tianshu exited with code 0
+exported prompt snapshot to /home/runner/work/phistory/phistory/captures/tianshu-harness/3.37.5/variants/full-tools/prompt.md
+
+[claude-tap] summary:
+  api_calls:    1
+  trace:        /home/runner/work/phistory/phistory/captures/tianshu-harness/3.37.5/variants/full-tools/.tap/2026-12-22/trace_093146.jsonl
+  log:          /home/runner/work/phistory/phistory/captures/tianshu-harness/3.37.5/variants/full-tools/.tap/2026-12-22/trace_093146.log
+  view:         /home/runner/work/phistory/phistory/captures/tianshu-harness/3.37.5/variants/full-tools/.tap/2026-12-22/trace_093146.html
+  prompt:       /home/runner/work/phistory/phistory/captures/tianshu-harness/3.37.5/variants/full-tools/prompt.md
+
+stderr:
+[claude-tap] warning: 
+[rivet] 工具注册覆盖：「related_tests」被新实例替换（非 mcp__/lsp_ 的预期刷新）。若这不是插件热重载等已知路径，请检查同名注册来源——注册表为 Map.set 后到者赢。
+[rivet] 检测到项目 hooks（/tmp/phistory-work-4_abx1ov/.rivet/hooks.json），项目未授信，已跳过执行——TUI 执行 /trust 授信（或启动加 --trust / 设 RIVET_TRUST_PROJECT=1）。信任决策存于 /tmp/phistory-home-c8mhmohf/.tianshu/project-trust.json，绝不写回仓库。
