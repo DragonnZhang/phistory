@@ -14,10 +14,12 @@ on:
           - official-fable-5-2
           - official-fable-5-1
           - official-fable
+          - official-opus-5-6
           - official-opus-5-5
           - official-opus
           - official-opus-4-8
           - official-opus-4-7
+          - official-sonnet-5-6
           - official-sonnet-5-5
           - official
           - official-haiku-5-5

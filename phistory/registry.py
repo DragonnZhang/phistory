@@ -185,6 +185,22 @@ CLAUDE_CODE = AgentSpec(
             tap_mode="forward",
         ),
         _variant(
+            "official-opus-5-6",
+            "Official API · Opus 5.6",
+            (
+                "--no-yolo",
+                "--",
+                "--no-session-persistence",
+                "--model",
+                "claude-opus-5-6[1m]",
+                "-p",
+                "Reply with one short sentence.",
+            ),
+            dimensions={"api": "official", "model": "claude-opus-5-6[1m]"},
+            tap_mode="forward",
+            min_version="2.1.354",
+        ),
+        _variant(
             "official-opus-5-5",
             "Official API · Opus 5.5",
             (
@@ -243,6 +259,22 @@ CLAUDE_CODE = AgentSpec(
             ),
             dimensions={"api": "official", "model": "claude-opus-4-7[1m]"},
             tap_mode="forward",
+        ),
+        _variant(
+            "official-sonnet-5-6",
+            "Official API · Sonnet 5.6",
+            (
+                "--no-yolo",
+                "--",
+                "--no-session-persistence",
+                "--model",
+                "claude-sonnet-5-6",
+                "-p",
+                "Reply with one short sentence.",
+            ),
+            dimensions={"api": "official", "model": "claude-sonnet-5-6"},
+            tap_mode="forward",
+            min_version="2.1.354",
         ),
         _variant(
             "official-sonnet-5-5",

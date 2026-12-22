@@ -136,8 +136,10 @@ def _readme_markdown(rows: list[dict[str, Any]], base: Path) -> str:
                 "Claude Code's `default` snapshot uses the official API path without pinning a model; the previous "
                 "custom-API capture is preserved as `non-official`. Its additional fixed-model official "
                 "API snapshots pin `claude-fable-5-1` in `official-fable-5-1`, `claude-fable-5` in `official-fable`, "
+                "`claude-opus-5-6[1m]` in `official-opus-5-6`, "
                 "`claude-opus-5-5[1m]` in `official-opus-5-5`, `claude-opus-5[1m]` in `official-opus`, "
                 "`claude-opus-4-8[1m]` in `official-opus-4-8`, `claude-opus-4-7[1m]` in `official-opus-4-7`, "
+                "`claude-sonnet-5-6` in `official-sonnet-5-6`, "
                 "`claude-sonnet-5-5` in `official-sonnet-5-5`, `claude-sonnet-5` in `official`, "
                 "`claude-haiku-5-5` in `official-haiku-5-5`, and `claude-haiku-4-5` in `official-haiku`; default and all fixed-model lanes use "
                 "transparent forward-proxy capture so "
@@ -145,6 +147,7 @@ def _readme_markdown(rows: list[dict[str, Any]], base: Path) -> str:
                 "of calling the model provider. Historical entries in these lanes run each old CLI against the "
                 "same explicit model; they do not reconstruct the model that was the official default "
                 "when that CLI was released. Each lane keeps its verified model-support floor; Haiku 5.5 starts at the earliest verified release 2.1.293. "
+                "Opus 5.6 and Sonnet 5.6 start at the verified 2.1.354 release. "
                 "The verification-required Mythos 5.1 and Mythos 5 lanes pin `claude-mythos-5-1` and `claude-mythos-5` "
                 "from the earliest verified release 2.1.296. These capture-only archives do not verify account access."
             ),
@@ -185,7 +188,7 @@ def _readme_markdown(rows: list[dict[str, Any]], base: Path) -> str:
             "uv run phistory capture --latest --agents codex --variants default,gpt-5.6-sol,gpt-5.6-terra,gpt-5.6-luna,gpt-5.5",
             "",
             "# Capture Claude Code's actual default, custom-API, and fixed-model official snapshots.",
-            "uv run phistory capture --latest --agents claude-code --variants default,non-official,official-fable-5-1,official-fable,official-opus-5-5,official-opus,official-opus-4-8,official-opus-4-7,official-sonnet-5-5,official,official-haiku-5-5,official-haiku,official-mythos-5-1,official-mythos",
+            f"uv run phistory capture --latest --agents claude-code --variants {','.join(variant.id for variant in AGENTS['claude-code'].capture_variants)}",
             "",
             "# Capture a historical version range for one agent.",
             "uv run phistory backfill claude-code --from 2.1.113 --to latest",
@@ -308,14 +311,15 @@ def _readme_zh_markdown(rows: list[dict[str, Any]], base: Path) -> str:
                 "Claude Code 的 `default` 快照使用官方 API 路径且不指定模型；旧的非官方／自定义 API 路径保留为 `non-official`。"
                 "固定模型的官方 API 快照按 Fable、Opus、Sonnet、Haiku 排列："
                 "在 `official-fable-5-1` 中固定使用 `claude-fable-5-1`，在 `official-fable` 中固定使用 `claude-fable-5`，"
+                "在 `official-opus-5-6` 中固定使用 `claude-opus-5-6[1m]`，"
                 "在 `official-opus-5-5` 中固定使用 `claude-opus-5-5[1m]`，在 `official-opus` 中固定使用 `claude-opus-5[1m]`，"
                 "在 `official-opus-4-8` 中固定使用 `claude-opus-4-8[1m]`，在 `official-opus-4-7` 中固定使用 "
-                "`claude-opus-4-7[1m]`，在 `official-sonnet-5-5` 中固定使用 `claude-sonnet-5-5`，在 `official` 中固定使用 `claude-sonnet-5`，"
+                "`claude-opus-4-7[1m]`，在 `official-sonnet-5-6` 中固定使用 `claude-sonnet-5-6`，在 `official-sonnet-5-5` 中固定使用 `claude-sonnet-5-5`，在 `official` 中固定使用 `claude-sonnet-5`，"
                 "在 `official-haiku-5-5` 中固定使用 `claude-haiku-5-5`，在 `official-haiku` 中固定使用 "
                 "`claude-haiku-4-5`。默认线路与固定模型线路都通过透明正向代理抓取，"
                 "使 `ANTHROPIC_BASE_URL` 保持未设置。capture-only 模式会在本地返回虚拟响应，不会调用真实模型服务。"
                 "这些通道的历史条目会让每个旧版 CLI 显式使用同一个模型，并不还原该版本发布时的官方默认模型。"
-                "每条线路保留已验证的模型支持起点；Haiku 5.5 从最早已验证的 2.1.293 开始。"
+                "每条线路保留已验证的模型支持起点；Haiku 5.5 从最早已验证的 2.1.293 开始。Opus 5.6 和 Sonnet 5.6 从已验证的 2.1.354 开始。"
                 "另有需要组织验证的 Mythos 5.1 与 Mythos 5 线路，分别固定 `claude-mythos-5-1` 与 `claude-mythos-5`，"
                 "从最早已验证的 2.1.296 开始；这些仅捕获请求的归档不验证账号访问资格。"
             ),
@@ -353,7 +357,7 @@ def _readme_zh_markdown(rows: list[dict[str, Any]], base: Path) -> str:
             "uv run phistory capture --latest --agents codex --variants default,gpt-5.6-sol,gpt-5.6-terra,gpt-5.6-luna,gpt-5.5",
             "",
             "# 抓取 Claude Code 的真实默认、非官方与全部固定模型官方快照。",
-            "uv run phistory capture --latest --agents claude-code --variants default,non-official,official-fable-5-1,official-fable,official-opus-5-5,official-opus,official-opus-4-8,official-opus-4-7,official-sonnet-5-5,official,official-haiku-5-5,official-haiku,official-mythos-5-1,official-mythos",
+            f"uv run phistory capture --latest --agents claude-code --variants {','.join(variant.id for variant in AGENTS['claude-code'].capture_variants)}",
             "",
             "# 回填某个 agent 的历史版本区间。",
             "uv run phistory backfill claude-code --from 2.1.113 --to latest",

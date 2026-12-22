@@ -79,6 +79,8 @@ Static prompt extraction is separate from request capture. It parses installed p
 
 Current agents are defined in `phistory/registry.py`:
 
+Claude Code tracks `official-opus-5-6` and `official-sonnet-5-6` from the verified 2.1.354 release. See `docs/research/trace-atlas-models-2026-12-22.md`.
+
 Claude Code also tracks `official-fable-5-2` and `official-mythos-5-2` from `2.1.321`, with the latter retaining `availability=verification-required`. The exact-binary evidence and scoped support boundaries are in `docs/research/trace-atlas-models-2026-11-16.md`.
 
 - `claude-code`: npm package `@anthropic-ai/claude-code`, tap client `claude`; `default` uses transparent
@@ -192,9 +194,9 @@ the directory and variant classification, retaining the original variant/request
 raw traces, capture times, and available host provenance stay intact. Early archives did not yet annotate the API path.
 
 The dedicated Claude Code history recapture workflow accepts `default`, `non-official`, `official-fable-5-2`, `official-fable-5-1`, `official-fable`,
-`official-opus-5-5`, `official-opus`, `official-opus-4-8`, `official-opus-4-7`, `official-sonnet-5-5`, `official`, `official-haiku-5-5`, `official-haiku`, `official-mythos-5-2`, `official-mythos-5-1`, or `official-mythos` and defaults to `default`.
-Select `official-fable-5-1` for Fable 5.1, `official-fable` for Fable 5, `official-opus-5-5` for Opus 5.5 1M, `official-opus` for Opus 5 1M, `official-opus-4-8` for Opus 4.8 1M,
-`official-opus-4-7` for Opus 4.7 1M, `official-sonnet-5-5` for Sonnet 5.5, `official` for Sonnet 5, `official-haiku-5-5` for Haiku 5.5, `official-haiku` for Haiku 4.5, `official-mythos-5-1` for Mythos 5.1, or `official-mythos` for the same-CLI Mythos 5 comparison.
+`official-opus-5-6`, `official-opus-5-5`, `official-opus`, `official-opus-4-8`, `official-opus-4-7`, `official-sonnet-5-6`, `official-sonnet-5-5`, `official`, `official-haiku-5-5`, `official-haiku`, `official-mythos-5-2`, `official-mythos-5-1`, or `official-mythos` and defaults to `default`.
+Select `official-fable-5-1` for Fable 5.1, `official-fable` for Fable 5, `official-opus-5-6` for Opus 5.6 1M, `official-opus-5-5` for Opus 5.5 1M, `official-opus` for Opus 5 1M, `official-opus-4-8` for Opus 4.8 1M,
+`official-opus-4-7` for Opus 4.7 1M, `official-sonnet-5-6` for Sonnet 5.6, `official-sonnet-5-5` for Sonnet 5.5, `official` for Sonnet 5, `official-haiku-5-5` for Haiku 5.5, `official-haiku` for Haiku 4.5, `official-mythos-5-1` for Mythos 5.1, or `official-mythos` for the same-CLI Mythos 5 comparison.
 Each official lane is a compatibility snapshot of every historical CLI explicitly targeting its configured model, not a
 reconstruction of the model that was the official default at the time. For older releases that cannot consume inline `--settings` JSON,
 the oneshot driver detects the CLI capability and temporarily strips claude-tap's redundant settings argument while keeping

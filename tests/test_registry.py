@@ -213,6 +213,11 @@ def test_claude_code_uses_full_prompt_surface_with_isolated_sessions():
             {"api": "official", "model": "claude-fable-5"},
         ),
         (
+            "official-opus-5-6",
+            "Official API · Opus 5.6",
+            {"api": "official", "model": "claude-opus-5-6[1m]"},
+        ),
+        (
             "official-opus-5-5",
             "Official API · Opus 5.5",
             {"api": "official", "model": "claude-opus-5-5[1m]"},
@@ -231,6 +236,11 @@ def test_claude_code_uses_full_prompt_surface_with_isolated_sessions():
             "official-opus-4-7",
             "Official API · Opus 4.7",
             {"api": "official", "model": "claude-opus-4-7[1m]"},
+        ),
+        (
+            "official-sonnet-5-6",
+            "Official API · Sonnet 5.6",
+            {"api": "official", "model": "claude-sonnet-5-6"},
         ),
         (
             "official-sonnet-5-5",
@@ -289,10 +299,12 @@ def test_claude_code_default_uses_forward_capture_without_pinning_a_model(tmp_pa
         ("official-fable-5-2", "claude-fable-5-2"),
         ("official-fable-5-1", "claude-fable-5-1"),
         ("official-fable", "claude-fable-5"),
+        ("official-opus-5-6", "claude-opus-5-6[1m]"),
         ("official-opus-5-5", "claude-opus-5-5[1m]"),
         ("official-opus", "claude-opus-5[1m]"),
         ("official-opus-4-8", "claude-opus-4-8[1m]"),
         ("official-opus-4-7", "claude-opus-4-7[1m]"),
+        ("official-sonnet-5-6", "claude-sonnet-5-6"),
         ("official-sonnet-5-5", "claude-sonnet-5-5"),
         ("official", "claude-sonnet-5"),
         ("official-haiku-5-5", "claude-haiku-5-5"),

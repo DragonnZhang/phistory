@@ -58,6 +58,8 @@ def test_capture_paths_and_index(tmp_path: Path):
     assert "`CLAUDE_CODE_TOTAL_TOKENS_REMINDER=off`" in text
     assert "without pinning a model" in text
     assert "preserved as `non-official`" in text
+    assert "`claude-opus-5-6[1m]` in `official-opus-5-6`" in text
+    assert "`claude-sonnet-5-6` in `official-sonnet-5-6`" in text
     assert "`claude-opus-5[1m]` in `official-opus`" in text
     assert "`claude-opus-4-8[1m]` in `official-opus-4-8`" in text
     assert "`claude-opus-4-7[1m]` in `official-opus-4-7`" in text
@@ -72,10 +74,9 @@ def test_capture_paths_and_index(tmp_path: Path):
     assert "## Local Development" in text
     assert "# Capture the latest release and every configured snapshot for each active CLI (Linux CI)." in text
     assert "--variants default,gpt-5.6-sol,gpt-5.6-terra,gpt-5.6-luna,gpt-5.5" in text
-    assert (
-        "--agents claude-code --variants "
-        "default,non-official,official-fable-5-1,official-fable,official-opus-5-5,official-opus,official-opus-4-8,official-opus-4-7,official-sonnet-5-5,official,official-haiku-5-5,official-haiku"
-    ) in text
+    variants = ",".join(variant.id for variant in get_agent("claude-code").capture_variants)
+    assert f"--agents claude-code --variants {variants}" in text
+    assert f"--agents claude-code --variants {variants}" in zh_text
     assert "--agents claude-code,codex,qwen-code,dsh,antigravity" in text
     assert "## Web UI" not in text
     assert "## For AI Agents" not in text

@@ -62,6 +62,8 @@ def test_prerelease_capture_floor_allows_the_following_stable_release():
 @pytest.mark.parametrize(
     ("agent_id", "variant_id", "before", "first"),
     [
+        ("claude-code", "official-opus-5-6", "2.1.353", "2.1.354"),
+        ("claude-code", "official-sonnet-5-6", "2.1.353", "2.1.354"),
         ("claude-code", "official-sonnet-5-5", "2.1.283", "2.1.284"),
         ("claude-code", "official-haiku-5-5", "2.1.292", "2.1.293"),
         ("codex", "gpt-6.3-astra", "0.177.1", "0.177.3"),
