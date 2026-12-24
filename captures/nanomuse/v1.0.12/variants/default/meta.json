@@ -1,0 +1,67 @@
+{
+  "agent_id": "nanomuse",
+  "agent": "nanoMuse",
+  "package": "nano-muse/nanoMuse",
+  "python_runtime": "3.12",
+  "version": "v1.0.12",
+  "variant": {
+    "id": "default",
+    "label": "Default",
+    "dimensions": {
+      "entry": "native app task loop",
+      "model": "native DeepSeek default",
+      "tools": "native auto"
+    }
+  },
+  "requested": {
+    "entry": "native app task loop",
+    "model": "native DeepSeek default",
+    "tools": "native auto"
+  },
+  "observed": {
+    "model": "deepseek-flash",
+    "tool_count": 16
+  },
+  "published_at": "2026-12-23T09:54:01Z",
+  "tarball_url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.12",
+  "binary_version": "v1.0.12",
+  "captured_at": "2026-12-24T10:00:21.183858+00:00",
+  "capture_host": {
+    "platform": "Linux",
+    "architecture": "x86_64",
+    "runner": "github-actions",
+    "workflow": "Capture prompts",
+    "run_id": "51553039517",
+    "run_attempt": "1",
+    "job": "capture",
+    "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/51553039517"
+  },
+  "tap_client": "nanomuse",
+  "target": "claude-tap capture-only",
+  "client_exit_code": 0,
+  "client_log": "client.log",
+  "duration_seconds": 10.479,
+  "command": [
+    "python",
+    "-m",
+    "claude_tap",
+    "run",
+    "nanomuse",
+    "--no-yolo",
+    "--export-prompt",
+    "prompt.md",
+    "--no-live",
+    "--no-open",
+    "--no-update-check",
+    "--output-dir",
+    ".tap",
+    "--mode",
+    "forward",
+    "--",
+    "run",
+    "Reply with one short sentence."
+  ],
+  "capture_environment": {
+    "NANOMUSE_NO_UPDATE_CHECK": "1"
+  }
+}

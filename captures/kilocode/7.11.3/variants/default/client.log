@@ -1,0 +1,27 @@
+stdout:
+[claude-tap] 'kilo' is not a built-in client; running in generic forward-proxy mode with native HTTP protocol detection
+[claude-tap] kilo target: https://api.anthropic.com  (default)  protocols: anthropic,openai,gemini,ollama,passthrough
+[claude-tap] capture-only: exporting prompt without calling upstream
+[claude-tap] v0.2.0 forward proxy on http://127.0.0.1:39257
+[claude-tap] CA cert: /tmp/phistory-home-uh1vrbj3/.local/share/claude-tap/ca.pem
+[claude-tap] trace: /home/runner/work/phistory/phistory/captures/kilocode/7.11.3/variants/default/.tap/2026-12-24/trace_091716.jsonl
+
+[claude-tap] launching kilo: kilo run --format json Reply with one short sentence.
+[claude-tap] HTTPS_PROXY=http://127.0.0.1:39257
+[claude-tap] NODE_EXTRA_CA_CERTS=/tmp/phistory-home-uh1vrbj3/.local/share/claude-tap/ca.pem
+{"type":"step_start","timestamp":1798103841715,"sessionID":"ses_d58a8d1e1ffektktyus6J7s5Gl","part":{"id":"prt_2a7573ba9001KatHJ0VGIRHf0k","sessionID":"ses_d58a8d1e1ffektktyus6J7s5Gl","messageID":"msg_2a7573b0c001ysBF2qW3kqTexe","type":"step-start"}}
+{"type":"text","timestamp":1798103841715,"sessionID":"ses_d58a8d1e1ffektktyus6J7s5Gl","part":{"id":"prt_2a7573bab001O7GaMQM4yFDToa","sessionID":"ses_d58a8d1e1ffektktyus6J7s5Gl","messageID":"msg_2a7573b0c001ysBF2qW3kqTexe","type":"text","text":"captured","time":{"start":1798103841707,"end":1798103841710}}}
+{"type":"step_finish","timestamp":1798103841739,"sessionID":"ses_d58a8d1e1ffektktyus6J7s5Gl","part":{"id":"prt_2a7573bb7001O1yHHjhuPUu31Q","sessionID":"ses_d58a8d1e1ffektktyus6J7s5Gl","messageID":"msg_2a7573b0c001ysBF2qW3kqTexe","type":"step-finish","reason":"stop","time":{"start":1798103841703,"end":1798103841718,"elapsed":15},"cost":0,"tokens":{"input":0,"output":0,"reasoning":0,"cache":{"read":0,"write":0}}}}
+
+[claude-tap] kilo exited with code 0
+exported prompt snapshot to /home/runner/work/phistory/phistory/captures/kilocode/7.11.3/variants/default/prompt.md
+
+[claude-tap] summary:
+  api_calls:    3
+  trace:        /home/runner/work/phistory/phistory/captures/kilocode/7.11.3/variants/default/.tap/2026-12-24/trace_091716.jsonl
+  log:          /home/runner/work/phistory/phistory/captures/kilocode/7.11.3/variants/default/.tap/2026-12-24/trace_091716.log
+  view:         /home/runner/work/phistory/phistory/captures/kilocode/7.11.3/variants/default/.tap/2026-12-24/trace_091716.html
+  prompt:       /home/runner/work/phistory/phistory/captures/kilocode/7.11.3/variants/default/prompt.md
+
+stderr:
+[claude-tap] warning: 

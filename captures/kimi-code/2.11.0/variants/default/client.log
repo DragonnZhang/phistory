@@ -1,0 +1,26 @@
+stdout:
+[claude-tap] Kimi Code target: https://api.kimi.com/coding/v1  (from Kimi Code config)  protocols: anthropic,openai,gemini,passthrough
+[claude-tap] capture-only: exporting prompt without calling upstream
+[claude-tap] v0.2.0 forward proxy on http://127.0.0.1:40683
+[claude-tap] CA cert: /tmp/phistory-home-j5zpm837/.local/share/claude-tap/ca.pem
+[claude-tap] trace: /home/runner/work/phistory/phistory/captures/kimi-code/2.11.0/variants/default/.tap/2026-12-24/trace_091533.jsonl
+
+[claude-tap] launching Kimi Code: kimi --prompt Reply with one short sentence. --output-format text
+[claude-tap] HTTPS_PROXY=http://127.0.0.1:40683
+[claude-tap] NODE_EXTRA_CA_CERTS=/tmp/phistory-home-j5zpm837/.local/share/claude-tap/ca.pem
+• captured
+
+
+[claude-tap] Kimi Code exited with code 0
+exported prompt snapshot to /home/runner/work/phistory/phistory/captures/kimi-code/2.11.0/variants/default/prompt.md
+
+[claude-tap] summary:
+  api_calls:    2
+  trace:        /home/runner/work/phistory/phistory/captures/kimi-code/2.11.0/variants/default/.tap/2026-12-24/trace_091533.jsonl
+  log:          /home/runner/work/phistory/phistory/captures/kimi-code/2.11.0/variants/default/.tap/2026-12-24/trace_091533.log
+  view:         /home/runner/work/phistory/phistory/captures/kimi-code/2.11.0/variants/default/.tap/2026-12-24/trace_091533.html
+  prompt:       /home/runner/work/phistory/phistory/captures/kimi-code/2.11.0/variants/default/prompt.md
+
+stderr:
+kimi version 2.11.0
+To resume this session: kimi -r session_65a11496-663f-4d13-8964-ed33825f6120
