@@ -1,0 +1,61 @@
+{
+  "agent_id": "bub",
+  "agent": "Bub",
+  "package": "bub",
+  "package_extras": [
+    "app"
+  ],
+  "version": "0.6.3",
+  "variant": {
+    "id": "default",
+    "label": "Default",
+    "dimensions": {}
+  },
+  "requested": {},
+  "observed": {
+    "model": "openrouter/free",
+    "tool_count": 18
+  },
+  "published_at": "2026-12-26T01:10:58.773849Z",
+  "tarball_url": "https://files.pythonhosted.org/packages/6f/c5/9f5cb6ab10838887d1930ffc635b2e2b5783ae9da449f1650992e4dcf441/bub-0.6.3-py3-none-any.whl",
+  "binary_version": "bub 0.6.3",
+  "captured_at": "2026-12-26T09:01:00.288001+00:00",
+  "capture_host": {
+    "platform": "Linux",
+    "architecture": "x86_64",
+    "runner": "github-actions",
+    "workflow": "Capture prompts",
+    "run_id": "51924852342",
+    "run_attempt": "1",
+    "job": "capture",
+    "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/51924852342"
+  },
+  "tap_client": "bub",
+  "target": "claude-tap capture-only",
+  "client_exit_code": 0,
+  "client_log": "client.log",
+  "duration_seconds": 4.675,
+  "command": [
+    "python",
+    "-m",
+    "claude_tap",
+    "run",
+    "bub",
+    "--no-yolo",
+    "--export-prompt",
+    "prompt.md",
+    "--no-live",
+    "--no-open",
+    "--no-update-check",
+    "--output-dir",
+    ".tap",
+    "--mode",
+    "forward",
+    "--",
+    "run",
+    "Reply with one short sentence."
+  ],
+  "capture_environment": {
+    "BUB_MAX_STEPS": "1"
+  }
+}
