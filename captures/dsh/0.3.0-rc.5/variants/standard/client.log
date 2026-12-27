@@ -1,0 +1,27 @@
+stdout:
+[claude-tap] DeepSeek Harness target: https://api.deepseek.com  (auto: DEEPSEEK_API_KEY env var)  protocols: openai,anthropic,gemini,passthrough
+[claude-tap] capture-only: exporting prompt without calling upstream
+[claude-tap] v0.2.0 forward proxy on http://127.0.0.1:36781
+[claude-tap] CA cert: /tmp/phistory-home-mcqut8q5/.local/share/claude-tap/ca.pem
+[claude-tap] trace: /home/runner/work/phistory/phistory/captures/dsh/0.3.0-rc.5/variants/standard/.tap/2026-12-27/trace_092315.jsonl
+
+[claude-tap] launching DeepSeek Harness: dsh web --host 127.0.0.1 --port 37797
+[claude-tap] HTTPS_PROXY=http://127.0.0.1:36781
+[claude-tap] NODE_EXTRA_CA_CERTS=/tmp/phistory-home-mcqut8q5/.local/share/claude-tap/ca.pem
+dsh web: http://127.0.0.1:37797/?token=1evsQu3vv1lfvpL-EvO7m4TgREau-9LTfEegU0wp3z4
+dsh web: opening the default browser; pass --no-open to disable
+[llm-deepseek-api-key] model listing from https://api.deepseek.com/models loaded 1 model(s), skipped 0 row(s)
+
+[claude-tap] shutting down DeepSeek Harness... (Ctrl+C again to force)
+
+[claude-tap] DeepSeek Harness exited with code 0
+exported prompt snapshot to /home/runner/work/phistory/phistory/captures/dsh/0.3.0-rc.5/variants/standard/prompt.md
+
+[claude-tap] summary:
+  api_calls:    3
+  trace:        /home/runner/work/phistory/phistory/captures/dsh/0.3.0-rc.5/variants/standard/.tap/2026-12-27/trace_092315.jsonl
+  log:          /home/runner/work/phistory/phistory/captures/dsh/0.3.0-rc.5/variants/standard/.tap/2026-12-27/trace_092315.log
+  view:         /home/runner/work/phistory/phistory/captures/dsh/0.3.0-rc.5/variants/standard/.tap/2026-12-27/trace_092315.html
+  prompt:       /home/runner/work/phistory/phistory/captures/dsh/0.3.0-rc.5/variants/standard/prompt.md
+
+stderr:
