@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "cuga-agent",
+  "agent": "cuga-agent",
+  "repository": "cuga-project/cuga-agent",
+  "snapshot": "c48a4abe681072ff8d86",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-28T13:07:03.749481+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/52301157119",
+      "sha": "45aeb635304e8c694725f878ab621d297dffc846"
+    }
+  },
+  "files": [
+    {
+      "commit": "25c5632ea9f71f17f03bbcfdbb45500399c1286e",
+      "path": "src/cuga/backend/agent_spawn/tools.py",
+      "sha256": "25e3793cd6dcbc43f9d68e873ee898c1e72637d85ee41710b15141153b68c964",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/25c5632ea9f71f17f03bbcfdbb45500399c1286e/src/cuga/backend/agent_spawn/tools.py",
+      "url": "https://github.com/cuga-project/cuga-agent/blob/25c5632ea9f71f17f03bbcfdbb45500399c1286e/src/cuga/backend/agent_spawn/tools.py"
+    },
+    {
+      "commit": "25c5632ea9f71f17f03bbcfdbb45500399c1286e",
+      "path": "src/cuga/backend/cuga_graph/nodes/cuga_lite/executors/execd/tool_callback.py",
+      "sha256": "df7ebd86754bfd2ddfe73628b300eb58e9d7c221e030184e3846aed9c44c4747",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/25c5632ea9f71f17f03bbcfdbb45500399c1286e/src/cuga/backend/cuga_graph/nodes/cuga_lite/executors/execd/tool_callback.py",
+      "url": "https://github.com/cuga-project/cuga-agent/blob/25c5632ea9f71f17f03bbcfdbb45500399c1286e/src/cuga/backend/cuga_graph/nodes/cuga_lite/executors/execd/tool_callback.py"
+    },
+    {
+      "commit": "25c5632ea9f71f17f03bbcfdbb45500399c1286e",
+      "path": "src/cuga/backend/cuga_graph/nodes/cuga_lite/prompts/fc_prompt.jinja2",
+      "sha256": "9d4565440e4ac5b2e23bea2758e88cb53882baa3dfafa1350a4ff72a6be508eb",
+      "roles": [
+        "prompt",
+        "tools"
+      ],
+      "archive_path": "files/25c5632ea9f71f17f03bbcfdbb45500399c1286e/src/cuga/backend/cuga_graph/nodes/cuga_lite/prompts/fc_prompt.jinja2",
+      "url": "https://github.com/cuga-project/cuga-agent/blob/25c5632ea9f71f17f03bbcfdbb45500399c1286e/src/cuga/backend/cuga_graph/nodes/cuga_lite/prompts/fc_prompt.jinja2"
+    },
+    {
+      "commit": "25c5632ea9f71f17f03bbcfdbb45500399c1286e",
+      "path": "src/cuga/backend/cuga_graph/nodes/cuga_lite/prompts/mcp_prompt.jinja2",
+      "sha256": "06aeb1b20253779be69a1c98f0c8ca5f29a414d44dfd1863cba4e06550935eae",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/25c5632ea9f71f17f03bbcfdbb45500399c1286e/src/cuga/backend/cuga_graph/nodes/cuga_lite/prompts/mcp_prompt.jinja2",
+      "url": "https://github.com/cuga-project/cuga-agent/blob/25c5632ea9f71f17f03bbcfdbb45500399c1286e/src/cuga/backend/cuga_graph/nodes/cuga_lite/prompts/mcp_prompt.jinja2"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "jev-social",
+  "agent": "jev-social",
+  "repository": "socai-io/jev-social",
+  "snapshot": "c61c3b9fd0e0cbff2c8f",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-28T13:07:18.131836+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/52301157119",
+      "sha": "45aeb635304e8c694725f878ab621d297dffc846"
+    }
+  },
+  "files": [
+    {
+      "commit": "285f9d92e8ca85a0de094321e9abc37513ac1ce1",
+      "path": "src/actions.js",
+      "sha256": "c4757a67dab04ce4f1cbd9b0cb5089e4410cbb7f88ffa0bbd3f3d510a1ad598e",
+      "roles": [
+        "prompt",
+        "tools"
+      ],
+      "archive_path": "files/285f9d92e8ca85a0de094321e9abc37513ac1ce1/src/actions.js",
+      "url": "https://github.com/socai-io/jev-social/blob/285f9d92e8ca85a0de094321e9abc37513ac1ce1/src/actions.js"
+    }
+  ]
+}

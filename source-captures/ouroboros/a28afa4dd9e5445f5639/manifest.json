@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "ouroboros",
+  "agent": "ouroboros",
+  "repository": "razzant/ouroboros",
+  "snapshot": "a28afa4dd9e5445f5639",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-28T13:07:16.198982+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/52301157119",
+      "sha": "45aeb635304e8c694725f878ab621d297dffc846"
+    }
+  },
+  "files": [
+    {
+      "commit": "fd9f5a479be6ee529b17df4e0e6ca9909e20b2ba",
+      "path": "ouroboros/tool_result_delivery.py",
+      "sha256": "c2ea1c53fbc2487501f169803112d0a3357643527e48fc7430bf870d23a6f9d6",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/fd9f5a479be6ee529b17df4e0e6ca9909e20b2ba/ouroboros/tool_result_delivery.py",
+      "url": "https://github.com/razzant/ouroboros/blob/fd9f5a479be6ee529b17df4e0e6ca9909e20b2ba/ouroboros/tool_result_delivery.py"
+    },
+    {
+      "commit": "fd9f5a479be6ee529b17df4e0e6ca9909e20b2ba",
+      "path": "ouroboros/tools/compact_context.py",
+      "sha256": "c24aa443ecbc5bfbdad03a65c8f9b193d54edf96f7c4657ee5b8fa3b125c5056",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/fd9f5a479be6ee529b17df4e0e6ca9909e20b2ba/ouroboros/tools/compact_context.py",
+      "url": "https://github.com/razzant/ouroboros/blob/fd9f5a479be6ee529b17df4e0e6ca9909e20b2ba/ouroboros/tools/compact_context.py"
+    },
+    {
+      "commit": "fd9f5a479be6ee529b17df4e0e6ca9909e20b2ba",
+      "path": "ouroboros/tools/core.py",
+      "sha256": "e6763b99905886777247acbb50c848440b32dcd94ec9b94658971129235b70ef",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/fd9f5a479be6ee529b17df4e0e6ca9909e20b2ba/ouroboros/tools/core.py",
+      "url": "https://github.com/razzant/ouroboros/blob/fd9f5a479be6ee529b17df4e0e6ca9909e20b2ba/ouroboros/tools/core.py"
+    },
+    {
+      "commit": "fd9f5a479be6ee529b17df4e0e6ca9909e20b2ba",
+      "path": "ouroboros/tools/shell.py",
+      "sha256": "553c1115a517cf97bcd929948dc0d1957618699294f65ac0bab74cae7ff3ef85",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/fd9f5a479be6ee529b17df4e0e6ca9909e20b2ba/ouroboros/tools/shell.py",
+      "url": "https://github.com/razzant/ouroboros/blob/fd9f5a479be6ee529b17df4e0e6ca9909e20b2ba/ouroboros/tools/shell.py"
+    },
+    {
+      "commit": "fd9f5a479be6ee529b17df4e0e6ca9909e20b2ba",
+      "path": "ouroboros/tools/tool_discovery.py",
+      "sha256": "5ad8dc89472a1e1f836f1b84704c06fff77176fda0c7d68fe151005491e2f88e",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/fd9f5a479be6ee529b17df4e0e6ca9909e20b2ba/ouroboros/tools/tool_discovery.py",
+      "url": "https://github.com/razzant/ouroboros/blob/fd9f5a479be6ee529b17df4e0e6ca9909e20b2ba/ouroboros/tools/tool_discovery.py"
+    },
+    {
+      "commit": "fd9f5a479be6ee529b17df4e0e6ca9909e20b2ba",
+      "path": "prompts/SYSTEM.md",
+      "sha256": "2d382c6b7d26b3b9ed97579d7948161a8de9ade2cca032c0e936ccd898592b20",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/fd9f5a479be6ee529b17df4e0e6ca9909e20b2ba/prompts/SYSTEM.md",
+      "url": "https://github.com/razzant/ouroboros/blob/fd9f5a479be6ee529b17df4e0e6ca9909e20b2ba/prompts/SYSTEM.md"
+    }
+  ]
+}

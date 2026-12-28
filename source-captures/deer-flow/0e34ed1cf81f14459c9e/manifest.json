@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "deer-flow",
+  "agent": "DeerFlow",
+  "repository": "bytedance/deer-flow",
+  "snapshot": "0e34ed1cf81f14459c9e",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-28T13:07:02.968260+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/52301157119",
+      "sha": "45aeb635304e8c694725f878ab621d297dffc846"
+    }
+  },
+  "files": [
+    {
+      "commit": "7cb7a238b90ffbc57cd4f932f3966e9e413dc7a6",
+      "path": "backend/packages/harness/deerflow/agents/lead_agent/prompt.py",
+      "sha256": "ff4b372abe43edcb5e1238c2a1059dc246d427f6ad946124138d0de676f536b8",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/7cb7a238b90ffbc57cd4f932f3966e9e413dc7a6/backend/packages/harness/deerflow/agents/lead_agent/prompt.py",
+      "url": "https://github.com/bytedance/deer-flow/blob/7cb7a238b90ffbc57cd4f932f3966e9e413dc7a6/backend/packages/harness/deerflow/agents/lead_agent/prompt.py"
+    },
+    {
+      "commit": "7cb7a238b90ffbc57cd4f932f3966e9e413dc7a6",
+      "path": "backend/packages/harness/deerflow/agents/task_continuity/tools.py",
+      "sha256": "80706c0871bcaa48a6b73ca34d3457b432fdc94e636f9e57331fce9fb096e600",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/7cb7a238b90ffbc57cd4f932f3966e9e413dc7a6/backend/packages/harness/deerflow/agents/task_continuity/tools.py",
+      "url": "https://github.com/bytedance/deer-flow/blob/7cb7a238b90ffbc57cd4f932f3966e9e413dc7a6/backend/packages/harness/deerflow/agents/task_continuity/tools.py"
+    },
+    {
+      "commit": "7cb7a238b90ffbc57cd4f932f3966e9e413dc7a6",
+      "path": "backend/packages/harness/deerflow/sandbox/tools.py",
+      "sha256": "8964d74a2d64a51557d321131c0c8acbb6b634b0effdc5e7201c7979e2cc2f1a",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/7cb7a238b90ffbc57cd4f932f3966e9e413dc7a6/backend/packages/harness/deerflow/sandbox/tools.py",
+      "url": "https://github.com/bytedance/deer-flow/blob/7cb7a238b90ffbc57cd4f932f3966e9e413dc7a6/backend/packages/harness/deerflow/sandbox/tools.py"
+    },
+    {
+      "commit": "7cb7a238b90ffbc57cd4f932f3966e9e413dc7a6",
+      "path": "backend/packages/harness/deerflow/tools/builtins/tool_search.py",
+      "sha256": "bf0e54e80121ad8678b0ffd12b7fc96b3af89e2e71f5275b9b107b0398e6f9eb",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/7cb7a238b90ffbc57cd4f932f3966e9e413dc7a6/backend/packages/harness/deerflow/tools/builtins/tool_search.py",
+      "url": "https://github.com/bytedance/deer-flow/blob/7cb7a238b90ffbc57cd4f932f3966e9e413dc7a6/backend/packages/harness/deerflow/tools/builtins/tool_search.py"
+    }
+  ]
+}

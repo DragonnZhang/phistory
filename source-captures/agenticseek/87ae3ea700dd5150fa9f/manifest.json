@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "agenticseek",
+  "agent": "agenticSeek",
+  "repository": "Fosowl/agenticSeek",
+  "snapshot": "87ae3ea700dd5150fa9f",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-28T13:07:07.164470+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/52301157119",
+      "sha": "45aeb635304e8c694725f878ab621d297dffc846"
+    }
+  },
+  "files": [
+    {
+      "commit": "1f8ec230f9db334edb55d1b90b7442e0760cf63f",
+      "path": "prompts/base/coder_agent.txt",
+      "sha256": "34a7cd61d9b73b21aa2837e59cf0bf8a39c8e9151c3ef654ee8f8b0ef6d3c135",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/1f8ec230f9db334edb55d1b90b7442e0760cf63f/prompts/base/coder_agent.txt",
+      "url": "https://github.com/Fosowl/agenticSeek/blob/1f8ec230f9db334edb55d1b90b7442e0760cf63f/prompts/base/coder_agent.txt"
+    },
+    {
+      "commit": "1f8ec230f9db334edb55d1b90b7442e0760cf63f",
+      "path": "sources/agents/code_agent.py",
+      "sha256": "ae5d322ca9e6687e2ee651f2b781f1224b568b4deba9ddd4b4170e76163ff63f",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/1f8ec230f9db334edb55d1b90b7442e0760cf63f/sources/agents/code_agent.py",
+      "url": "https://github.com/Fosowl/agenticSeek/blob/1f8ec230f9db334edb55d1b90b7442e0760cf63f/sources/agents/code_agent.py"
+    }
+  ]
+}

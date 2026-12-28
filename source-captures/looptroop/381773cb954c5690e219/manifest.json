@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "looptroop",
+  "agent": "LoopTroop",
+  "repository": "looptroop-ai/LoopTroop",
+  "snapshot": "381773cb954c5690e219",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-28T13:07:10.386159+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/52301157119",
+      "sha": "45aeb635304e8c694725f878ab621d297dffc846"
+    }
+  },
+  "files": [
+    {
+      "commit": "4044cf53484cdb7bfbe004c37ba62003ebc97550",
+      "path": "server/opencode/toolPolicy.ts",
+      "sha256": "75f21dd8cdb31ed3aba6e3fc5c9494d1a01707542f6a85eeb57a2cff4b0fbc04",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/4044cf53484cdb7bfbe004c37ba62003ebc97550/server/opencode/toolPolicy.ts",
+      "url": "https://github.com/looptroop-ai/LoopTroop/blob/4044cf53484cdb7bfbe004c37ba62003ebc97550/server/opencode/toolPolicy.ts"
+    },
+    {
+      "commit": "4044cf53484cdb7bfbe004c37ba62003ebc97550",
+      "path": "server/prompts/globalRules.ts",
+      "sha256": "3eb4a76e0f056308f611e5fd67eb73746a4177c6a2dcc84516f1c3faeab90323",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/4044cf53484cdb7bfbe004c37ba62003ebc97550/server/prompts/globalRules.ts",
+      "url": "https://github.com/looptroop-ai/LoopTroop/blob/4044cf53484cdb7bfbe004c37ba62003ebc97550/server/prompts/globalRules.ts"
+    },
+    {
+      "commit": "4044cf53484cdb7bfbe004c37ba62003ebc97550",
+      "path": "server/prompts/index.ts",
+      "sha256": "c5d27a6d544c431d293b508cbe56c9be5ece16e7df21b73dcb477510c8d7cd80",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/4044cf53484cdb7bfbe004c37ba62003ebc97550/server/prompts/index.ts",
+      "url": "https://github.com/looptroop-ai/LoopTroop/blob/4044cf53484cdb7bfbe004c37ba62003ebc97550/server/prompts/index.ts"
+    },
+    {
+      "commit": "4044cf53484cdb7bfbe004c37ba62003ebc97550",
+      "path": "server/workflow/runOpenCodePrompt.ts",
+      "sha256": "22742e157da3c34dcd4a72f83647903cd61d7420c2ebf6f8a33e33a2e47fbfd9",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/4044cf53484cdb7bfbe004c37ba62003ebc97550/server/workflow/runOpenCodePrompt.ts",
+      "url": "https://github.com/looptroop-ai/LoopTroop/blob/4044cf53484cdb7bfbe004c37ba62003ebc97550/server/workflow/runOpenCodePrompt.ts"
+    }
+  ]
+}

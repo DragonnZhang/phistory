@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "dark-moon",
+  "agent": "Dark-Moon",
+  "repository": "ASCIT31/Dark-Moon",
+  "snapshot": "355ca63fd0826ae89b9b",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-28T13:07:01.989339+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/52301157119",
+      "sha": "45aeb635304e8c694725f878ab621d297dffc846"
+    }
+  },
+  "files": [
+    {
+      "commit": "d2f1ad13b2f5179ade220d96fe032ad5158d9bb2",
+      "path": "conf/agents/golang.md",
+      "sha256": "cae0c0a491c452fa19bc41692b49083a907c6bcb37b90bb5eed8ae691ff2aa82",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/d2f1ad13b2f5179ade220d96fe032ad5158d9bb2/conf/agents/golang.md",
+      "url": "https://github.com/ASCIT31/Dark-Moon/blob/d2f1ad13b2f5179ade220d96fe032ad5158d9bb2/conf/agents/golang.md"
+    },
+    {
+      "commit": "d2f1ad13b2f5179ade220d96fe032ad5158d9bb2",
+      "path": "conf/entrypoint-opencode.sh",
+      "sha256": "dbe198be2085f722e65c0dbf086867334ab2ea45ea93370bcdd687e1e0c6d7a0",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/d2f1ad13b2f5179ade220d96fe032ad5158d9bb2/conf/entrypoint-opencode.sh",
+      "url": "https://github.com/ASCIT31/Dark-Moon/blob/d2f1ad13b2f5179ade220d96fe032ad5158d9bb2/conf/entrypoint-opencode.sh"
+    },
+    {
+      "commit": "d2f1ad13b2f5179ade220d96fe032ad5158d9bb2",
+      "path": "mcp/src/tools/core/executor.py",
+      "sha256": "5c8b423f4419769b86b260fd5b8a37a23fd42b0a11716e10f41347c2023446fd",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/d2f1ad13b2f5179ade220d96fe032ad5158d9bb2/mcp/src/tools/core/executor.py",
+      "url": "https://github.com/ASCIT31/Dark-Moon/blob/d2f1ad13b2f5179ade220d96fe032ad5158d9bb2/mcp/src/tools/core/executor.py"
+    }
+  ]
+}

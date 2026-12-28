@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "jcode",
+  "agent": "Jcode",
+  "repository": "1jehuang/jcode",
+  "snapshot": "f468dc640157d013871b",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-28T13:07:00.964375+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/52301157119",
+      "sha": "45aeb635304e8c694725f878ab621d297dffc846"
+    }
+  },
+  "files": [
+    {
+      "commit": "3cfcccca63d7eb20ec082931964bf35c00a71dd2",
+      "path": "crates/jcode-app-core/src/tool/codemode.rs",
+      "sha256": "e950da3355d7dd2924e9019cac38f25f21ec395d1e450f104ee9d83885e840c6",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/3cfcccca63d7eb20ec082931964bf35c00a71dd2/crates/jcode-app-core/src/tool/codemode.rs",
+      "url": "https://github.com/1jehuang/jcode/blob/3cfcccca63d7eb20ec082931964bf35c00a71dd2/crates/jcode-app-core/src/tool/codemode.rs"
+    },
+    {
+      "commit": "3cfcccca63d7eb20ec082931964bf35c00a71dd2",
+      "path": "crates/jcode-app-core/src/tool/mod.rs",
+      "sha256": "cb5d61900b8b7ac95e295ad84acbe6d46abcfecddec1e8cb02d21df05ad8c9b1",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/3cfcccca63d7eb20ec082931964bf35c00a71dd2/crates/jcode-app-core/src/tool/mod.rs",
+      "url": "https://github.com/1jehuang/jcode/blob/3cfcccca63d7eb20ec082931964bf35c00a71dd2/crates/jcode-app-core/src/tool/mod.rs"
+    },
+    {
+      "commit": "3cfcccca63d7eb20ec082931964bf35c00a71dd2",
+      "path": "crates/jcode-base/src/prompt/system_prompt.md",
+      "sha256": "38000413e968dd9f4b0f96cec22abef8448e1a63a5c4b7bed4740451cca9891e",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/3cfcccca63d7eb20ec082931964bf35c00a71dd2/crates/jcode-base/src/prompt/system_prompt.md",
+      "url": "https://github.com/1jehuang/jcode/blob/3cfcccca63d7eb20ec082931964bf35c00a71dd2/crates/jcode-base/src/prompt/system_prompt.md"
+    }
+  ]
+}

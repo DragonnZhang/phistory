@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "nanomuse",
+  "agent": "nanoMuse",
+  "repository": "nano-muse/nanoMuse",
+  "snapshot": "9ae4bf06720a1a61898a",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-28T13:07:12.409419+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/52301157119",
+      "sha": "45aeb635304e8c694725f878ab621d297dffc846"
+    }
+  },
+  "files": [
+    {
+      "commit": "8560c928ea54096ffe21efb364ea1d37aa3a7996",
+      "path": "nanomuse/agent/core.py",
+      "sha256": "8c2d1c7ef918060057a81aa87d5711d6144d7196a751065499d9695f61f3f980",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/8560c928ea54096ffe21efb364ea1d37aa3a7996/nanomuse/agent/core.py",
+      "url": "https://github.com/nano-muse/nanoMuse/blob/8560c928ea54096ffe21efb364ea1d37aa3a7996/nanomuse/agent/core.py"
+    },
+    {
+      "commit": "8560c928ea54096ffe21efb364ea1d37aa3a7996",
+      "path": "nanomuse/prompts.py",
+      "sha256": "6d2458ae15ed59b0535f24ec8aa08ae35759b7fa45910319c0db7913854d60fb",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/8560c928ea54096ffe21efb364ea1d37aa3a7996/nanomuse/prompts.py",
+      "url": "https://github.com/nano-muse/nanoMuse/blob/8560c928ea54096ffe21efb364ea1d37aa3a7996/nanomuse/prompts.py"
+    },
+    {
+      "commit": "8560c928ea54096ffe21efb364ea1d37aa3a7996",
+      "path": "nanomuse/tools/coding_tool.py",
+      "sha256": "3ab4372158cd6b6f6e132008c998d514511c903129609a889583044e845b031e",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/8560c928ea54096ffe21efb364ea1d37aa3a7996/nanomuse/tools/coding_tool.py",
+      "url": "https://github.com/nano-muse/nanoMuse/blob/8560c928ea54096ffe21efb364ea1d37aa3a7996/nanomuse/tools/coding_tool.py"
+    },
+    {
+      "commit": "8560c928ea54096ffe21efb364ea1d37aa3a7996",
+      "path": "nanomuse/tools/files.py",
+      "sha256": "5cbefb38f367226ee1b11373a7e1bc3ba68c40c3b248b670f24bf0ee215049de",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/8560c928ea54096ffe21efb364ea1d37aa3a7996/nanomuse/tools/files.py",
+      "url": "https://github.com/nano-muse/nanoMuse/blob/8560c928ea54096ffe21efb364ea1d37aa3a7996/nanomuse/tools/files.py"
+    },
+    {
+      "commit": "8560c928ea54096ffe21efb364ea1d37aa3a7996",
+      "path": "nanomuse/tools/shell.py",
+      "sha256": "4f3475ba5be0933147b7aa8b13bccccaff0274c6e1944538457251eb811fc31c",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/8560c928ea54096ffe21efb364ea1d37aa3a7996/nanomuse/tools/shell.py",
+      "url": "https://github.com/nano-muse/nanoMuse/blob/8560c928ea54096ffe21efb364ea1d37aa3a7996/nanomuse/tools/shell.py"
+    }
+  ]
+}

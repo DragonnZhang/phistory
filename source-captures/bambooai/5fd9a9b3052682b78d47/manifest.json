@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "bambooai",
+  "agent": "BambooAI",
+  "repository": "pgalko/BambooAI",
+  "snapshot": "5fd9a9b3052682b78d47",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-28T13:07:13.906774+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/52301157119",
+      "sha": "45aeb635304e8c694725f878ab621d297dffc846"
+    }
+  },
+  "files": [
+    {
+      "commit": "7afd1d26d0737e585ecf981b0623494470bd51b0",
+      "path": "analyst/contract.md",
+      "sha256": "d847bc2a35e33aea86aa74ccf622e534a43070718a4f4bcf3ef224a8a7cbd221",
+      "roles": [
+        "prompt",
+        "tools"
+      ],
+      "archive_path": "files/7afd1d26d0737e585ecf981b0623494470bd51b0/analyst/contract.md",
+      "url": "https://github.com/pgalko/BambooAI/blob/7afd1d26d0737e585ecf981b0623494470bd51b0/analyst/contract.md"
+    }
+  ]
+}

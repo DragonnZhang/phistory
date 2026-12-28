@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "self-operating-computer",
+  "agent": "self-operating-computer",
+  "repository": "OthersideAI/self-operating-computer",
+  "snapshot": "c54f4cf9e04d520820fb",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-28T13:07:13.709435+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/52301157119",
+      "sha": "45aeb635304e8c694725f878ab621d297dffc846"
+    }
+  },
+  "files": [
+    {
+      "commit": "653dcdd1817c3ef701afb2aeed1c368eea397f0b",
+      "path": "operate/models/prompts.py",
+      "sha256": "92039e58ccf580503df57bff3a0d8ea131fb1d64445f61005e3e4ef89aa8aadf",
+      "roles": [
+        "prompt",
+        "tools"
+      ],
+      "archive_path": "files/653dcdd1817c3ef701afb2aeed1c368eea397f0b/operate/models/prompts.py",
+      "url": "https://github.com/OthersideAI/self-operating-computer/blob/653dcdd1817c3ef701afb2aeed1c368eea397f0b/operate/models/prompts.py"
+    }
+  ]
+}

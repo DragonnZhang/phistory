@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "archive_kind": "source-files",
+  "scope": "Complete copies of the selected upstream source files, including prompt templates and tool registration code. These are source archives, not assembled system messages or captured API tool schemas. No CLI or model request was executed.",
+  "agent_id": "eigent",
+  "agent": "eigent",
+  "repository": "eigent-ai/eigent",
+  "snapshot": "723566aeac232f7572d9",
+  "selection": "latest-default-branch",
+  "archived_at": "2026-12-28T13:07:04.751196+00:00",
+  "archive_host": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "github_actions": {
+      "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/52301157119",
+      "sha": "45aeb635304e8c694725f878ab621d297dffc846"
+    }
+  },
+  "files": [
+    {
+      "commit": "399a93611211f3a3ac67dc4dafa01e438abff63a",
+      "path": "backend/app/agent/factory/toolkit_assembler.py",
+      "sha256": "9efeb08212e765ef460b3fb3502fc6f1f22d105dae713e2be183e4a41782b07c",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/399a93611211f3a3ac67dc4dafa01e438abff63a/backend/app/agent/factory/toolkit_assembler.py",
+      "url": "https://github.com/eigent-ai/eigent/blob/399a93611211f3a3ac67dc4dafa01e438abff63a/backend/app/agent/factory/toolkit_assembler.py"
+    },
+    {
+      "commit": "399a93611211f3a3ac67dc4dafa01e438abff63a",
+      "path": "backend/app/agent/prompt.py",
+      "sha256": "be20e66cc3e3d3d3ca211bcea1d6fb1c1d7e04193bfac46b9114e9544e9c6da3",
+      "roles": [
+        "prompt"
+      ],
+      "archive_path": "files/399a93611211f3a3ac67dc4dafa01e438abff63a/backend/app/agent/prompt.py",
+      "url": "https://github.com/eigent-ai/eigent/blob/399a93611211f3a3ac67dc4dafa01e438abff63a/backend/app/agent/prompt.py"
+    },
+    {
+      "commit": "399a93611211f3a3ac67dc4dafa01e438abff63a",
+      "path": "backend/app/agent/toolkit/depth_limited_agent_toolkit.py",
+      "sha256": "70c6d2cc237e95467f3d1caaefdb8686bd956c036bbf5ddd1c344fe2776d9daf",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/399a93611211f3a3ac67dc4dafa01e438abff63a/backend/app/agent/toolkit/depth_limited_agent_toolkit.py",
+      "url": "https://github.com/eigent-ai/eigent/blob/399a93611211f3a3ac67dc4dafa01e438abff63a/backend/app/agent/toolkit/depth_limited_agent_toolkit.py"
+    },
+    {
+      "commit": "399a93611211f3a3ac67dc4dafa01e438abff63a",
+      "path": "backend/app/agent/toolkit/file_write_toolkit.py",
+      "sha256": "b7c29cb6f442f579161b1ffa3838ef9119ce9d2fdbc9cd7b26a1ed28232b164b",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/399a93611211f3a3ac67dc4dafa01e438abff63a/backend/app/agent/toolkit/file_write_toolkit.py",
+      "url": "https://github.com/eigent-ai/eigent/blob/399a93611211f3a3ac67dc4dafa01e438abff63a/backend/app/agent/toolkit/file_write_toolkit.py"
+    },
+    {
+      "commit": "399a93611211f3a3ac67dc4dafa01e438abff63a",
+      "path": "backend/app/agent/toolkit/note_taking_toolkit.py",
+      "sha256": "032aa712ca2de3cf64c5e3407d2c7d3d411a2cc7e19499ccdfccd393959b22dc",
+      "roles": [
+        "tools"
+      ],
+      "archive_path": "files/399a93611211f3a3ac67dc4dafa01e438abff63a/backend/app/agent/toolkit/note_taking_toolkit.py",
+      "url": "https://github.com/eigent-ai/eigent/blob/399a93611211f3a3ac67dc4dafa01e438abff63a/backend/app/agent/toolkit/note_taking_toolkit.py"
+    }
+  ]
+}
