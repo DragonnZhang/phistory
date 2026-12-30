@@ -1,7 +1,7 @@
 {
   "description": "Phistory automatically archives versioned system prompt snapshots from agent CLIs like Claude Code, Codex, Qwen Code, Qoder CLI, DeepSeek Harness, Antigravity, Grok Build, MiniMax Code, Kimi Code, MiMo Code, OpenClaw, Hermes, Kimi CLI, opencode, Pi, and Oh My Pi.",
   "site": "https://phistory.cc/",
-  "updated_at": "2026-12-29T10:16:03.449072Z",
+  "updated_at": "2026-12-30T10:05:56.836255Z",
   "agents": [
     {
       "agent_id": "claude-code",
@@ -24,20 +24,20 @@
     {
       "agent_id": "dsh",
       "agent": "DeepSeek Harness",
-      "latest_version": "0.4.0-rc.1",
-      "latest_published_at": "2026-12-26T16:31:22.367Z",
-      "latest_captured_at": "2026-12-28T10:17:01.771675+00:00",
-      "versions": 24,
-      "snapshots": 135
+      "latest_version": "0.4.0-rc.2",
+      "latest_published_at": "2026-12-29T11:51:58.925Z",
+      "latest_captured_at": "2026-12-30T09:48:09.973539+00:00",
+      "versions": 25,
+      "snapshots": 141
     },
     {
       "agent_id": "antigravity",
       "agent": "Antigravity CLI",
-      "latest_version": "1.6.5",
-      "latest_published_at": "2026-12-29T03:24:10Z",
-      "latest_captured_at": "2026-12-29T09:57:24.500205+00:00",
-      "versions": 112,
-      "snapshots": 112
+      "latest_version": "1.6.6",
+      "latest_published_at": "2026-12-30T05:03:22Z",
+      "latest_captured_at": "2026-12-30T09:48:37.291797+00:00",
+      "versions": 113,
+      "snapshots": 113
     },
     {
       "agent_id": "grok",
@@ -69,11 +69,11 @@
     {
       "agent_id": "qwen-code",
       "agent": "Qwen Code",
-      "latest_version": "0.34.0",
-      "latest_published_at": "2026-12-29T01:19:32.753Z",
-      "latest_captured_at": "2026-12-29T09:16:59.430130+00:00",
-      "versions": 184,
-      "snapshots": 184
+      "latest_version": "0.35.0",
+      "latest_published_at": "2026-12-30T05:15:55.985Z",
+      "latest_captured_at": "2026-12-30T09:48:45.419102+00:00",
+      "versions": 185,
+      "snapshots": 185
     },
     {
       "agent_id": "qoder",
@@ -96,11 +96,11 @@
     {
       "agent_id": "openclaw",
       "agent": "OpenClaw",
-      "latest_version": "2026.12.23",
-      "latest_published_at": "2026-12-29T06:13:29.781Z",
-      "latest_captured_at": "2026-12-29T09:17:26.605246+00:00",
-      "versions": 126,
-      "snapshots": 126
+      "latest_version": "2026.12.24",
+      "latest_published_at": "2026-12-30T03:43:56.468Z",
+      "latest_captured_at": "2026-12-30T09:49:36.185356+00:00",
+      "versions": 127,
+      "snapshots": 127
     },
     {
       "agent_id": "hermes",
@@ -141,11 +141,11 @@
     {
       "agent_id": "omp",
       "agent": "Oh My Pi",
-      "latest_version": "19.8.16",
-      "latest_published_at": "2026-12-29T04:23:21.754Z",
-      "latest_captured_at": "2026-12-29T09:58:12.575859+00:00",
-      "versions": 172,
-      "snapshots": 172
+      "latest_version": "19.9.0",
+      "latest_published_at": "2026-12-29T22:45:14.260Z",
+      "latest_captured_at": "2026-12-30T09:49:41.940090+00:00",
+      "versions": 173,
+      "snapshots": 173
     },
     {
       "agent_id": "gemini-cli",
@@ -222,11 +222,11 @@
     {
       "agent_id": "codewhale",
       "agent": "Codewhale",
-      "latest_version": "0.10.5",
-      "latest_published_at": "2026-12-09T22:52:47.255Z",
-      "latest_captured_at": "2026-12-10T17:14:44.266439+00:00",
-      "versions": 4,
-      "snapshots": 8
+      "latest_version": "0.10.6",
+      "latest_published_at": "2026-12-30T02:10:48.679Z",
+      "latest_captured_at": "2026-12-30T09:49:55.530735+00:00",
+      "versions": 5,
+      "snapshots": 10
     },
     {
       "agent_id": "opendev",
@@ -258,11 +258,11 @@
     {
       "agent_id": "letta-code",
       "agent": "Letta Code",
-      "latest_version": "0.34.128",
-      "latest_published_at": "2026-12-29T04:48:40.160Z",
-      "latest_captured_at": "2026-12-29T09:59:19.810512+00:00",
-      "versions": 29,
-      "snapshots": 29
+      "latest_version": "0.34.130",
+      "latest_published_at": "2026-12-29T23:59:05.014Z",
+      "latest_captured_at": "2026-12-30T09:50:31.220418+00:00",
+      "versions": 30,
+      "snapshots": 30
     },
     {
       "agent_id": "prime-agent",
@@ -321,11 +321,11 @@
     {
       "agent_id": "tianshu-harness",
       "agent": "Tianshu Harness",
-      "latest_version": "3.37.9",
-      "latest_published_at": "2026-12-26T10:51:53.290Z",
-      "latest_captured_at": "2026-12-27T09:25:37.528871+00:00",
-      "versions": 5,
-      "snapshots": 10
+      "latest_version": "3.37.10",
+      "latest_published_at": "2026-12-29T10:01:34.335Z",
+      "latest_captured_at": "2026-12-30T09:50:51.182356+00:00",
+      "versions": 6,
+      "snapshots": 12
     },
     {
       "agent_id": "octomind",
@@ -468,8 +468,8 @@
       "latest_version": "94707095c46a8b656f3a0e37ea8829fc5dbababe",
       "latest_published_at": "",
       "latest_captured_at": "2026-12-26T09:06:06.592390+00:00",
-      "versions": 17,
-      "snapshots": 17
+      "versions": 18,
+      "snapshots": 18
     },
     {
       "agent_id": "vibesdk",
@@ -492,11 +492,11 @@
     {
       "agent_id": "autogpt",
       "agent": "AutoGPT",
-      "latest_version": "autogpt-platform-beta-v0.12.27",
-      "latest_published_at": "2026-12-28T04:12:14Z",
-      "latest_captured_at": "2026-12-28T10:32:16.986687+00:00",
-      "versions": 13,
-      "snapshots": 13
+      "latest_version": "autogpt-platform-beta-v0.12.29",
+      "latest_published_at": "2026-12-30T05:34:08Z",
+      "latest_captured_at": "2026-12-30T10:01:10.181991+00:00",
+      "versions": 14,
+      "snapshots": 14
     },
     {
       "agent_id": "qm",
@@ -531,8 +531,8 @@
       "latest_version": "684714554a7b3701c5b703fe83e3cd105e63e4e9",
       "latest_published_at": "",
       "latest_captured_at": "2026-12-14T18:22:56.282615+00:00",
-      "versions": 32,
-      "snapshots": 32
+      "versions": 33,
+      "snapshots": 33
     },
     {
       "agent_id": "ufo",
@@ -603,8 +603,8 @@
       "latest_version": "2398522ca3d4f321da241a9f67781d63587283b1",
       "latest_published_at": "",
       "latest_captured_at": "2026-12-27T09:38:56.435418+00:00",
-      "versions": 30,
-      "snapshots": 30
+      "versions": 31,
+      "snapshots": 31
     },
     {
       "agent_id": "devopsgpt",
@@ -738,8 +738,8 @@
       "latest_version": "4803109dc02f1521450fc4ef30cfd8a4f270c782",
       "latest_published_at": "",
       "latest_captured_at": "2026-12-21T09:58:04.544934+00:00",
-      "versions": 33,
-      "snapshots": 33
+      "versions": 34,
+      "snapshots": 34
     },
     {
       "agent_id": "deer-flow",
@@ -747,8 +747,8 @@
       "latest_version": "7691782931d70c034069436aabec411895463c84",
       "latest_published_at": "",
       "latest_captured_at": "2026-12-29T10:15:52.962415+00:00",
-      "versions": 42,
-      "snapshots": 42
+      "versions": 43,
+      "snapshots": 43
     },
     {
       "agent_id": "omni-rewriter",
@@ -819,8 +819,8 @@
       "latest_version": "81122b2c1e64e6bfedd5d11e4f6298ef61e39b4e",
       "latest_published_at": "",
       "latest_captured_at": "2026-12-24T10:00:27.913282+00:00",
-      "versions": 38,
-      "snapshots": 38
+      "versions": 39,
+      "snapshots": 39
     }
   ],
   "captures": [
@@ -105680,6 +105680,130 @@
     {
       "agent_id": "dsh",
       "agent": "DeepSeek Harness",
+      "version": "0.4.0-rc.2",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {
+        "surface": "web"
+      },
+      "observed": {
+        "model": "deepseek-flash",
+        "tool_count": 32
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-29T11:51:58.925Z",
+      "captured_at": "2026-12-30T09:48:09.973539+00:00",
+      "prompt": "captures/dsh/0.4.0-rc.2/variants/default/prompt.md",
+      "trace": "captures/dsh/0.4.0-rc.2/variants/default/trace.jsonl",
+      "meta": "captures/dsh/0.4.0-rc.2/variants/default/meta.json"
+    },
+    {
+      "agent_id": "dsh",
+      "agent": "DeepSeek Harness",
+      "version": "0.4.0-rc.2",
+      "variant_id": "standard",
+      "variant_label": "Standard",
+      "variant_dimensions": {
+        "surface": "web",
+        "mode": "standard"
+      },
+      "observed": {
+        "model": "deepseek-flash",
+        "tool_count": 32
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-29T11:51:58.925Z",
+      "captured_at": "2026-12-30T09:48:14.890427+00:00",
+      "prompt": "captures/dsh/0.4.0-rc.2/variants/standard/prompt.md",
+      "trace": "captures/dsh/0.4.0-rc.2/variants/standard/trace.jsonl",
+      "meta": "captures/dsh/0.4.0-rc.2/variants/standard/meta.json"
+    },
+    {
+      "agent_id": "dsh",
+      "agent": "DeepSeek Harness",
+      "version": "0.4.0-rc.2",
+      "variant_id": "minimal",
+      "variant_label": "Minimal",
+      "variant_dimensions": {
+        "surface": "web",
+        "mode": "minimal"
+      },
+      "observed": {
+        "model": "deepseek-flash",
+        "tool_count": 2
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-29T11:51:58.925Z",
+      "captured_at": "2026-12-30T09:48:21.226003+00:00",
+      "prompt": "captures/dsh/0.4.0-rc.2/variants/minimal/prompt.md",
+      "trace": "captures/dsh/0.4.0-rc.2/variants/minimal/trace.jsonl",
+      "meta": "captures/dsh/0.4.0-rc.2/variants/minimal/meta.json"
+    },
+    {
+      "agent_id": "dsh",
+      "agent": "DeepSeek Harness",
+      "version": "0.4.0-rc.2",
+      "variant_id": "headless",
+      "variant_label": "Headless",
+      "variant_dimensions": {
+        "surface": "headless"
+      },
+      "observed": {
+        "model": "deepseek-flash",
+        "tool_count": 23
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-29T11:51:58.925Z",
+      "captured_at": "2026-12-30T09:48:11.825408+00:00",
+      "prompt": "captures/dsh/0.4.0-rc.2/variants/headless/prompt.md",
+      "trace": "captures/dsh/0.4.0-rc.2/variants/headless/trace.jsonl",
+      "meta": "captures/dsh/0.4.0-rc.2/variants/headless/meta.json"
+    },
+    {
+      "agent_id": "dsh",
+      "agent": "DeepSeek Harness",
+      "version": "0.4.0-rc.2",
+      "variant_id": "cordis",
+      "variant_label": "Creator",
+      "variant_dimensions": {
+        "surface": "web",
+        "mode": "cordis"
+      },
+      "observed": {
+        "model": "deepseek-flash",
+        "tool_count": 32
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-29T11:51:58.925Z",
+      "captured_at": "2026-12-30T09:48:24.302775+00:00",
+      "prompt": "captures/dsh/0.4.0-rc.2/variants/cordis/prompt.md",
+      "trace": "captures/dsh/0.4.0-rc.2/variants/cordis/trace.jsonl",
+      "meta": "captures/dsh/0.4.0-rc.2/variants/cordis/meta.json"
+    },
+    {
+      "agent_id": "dsh",
+      "agent": "DeepSeek Harness",
+      "version": "0.4.0-rc.2",
+      "variant_id": "code",
+      "variant_label": "PTC",
+      "variant_dimensions": {
+        "surface": "web",
+        "mode": "ptc"
+      },
+      "observed": {
+        "model": "deepseek-flash",
+        "tool_count": 1
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-29T11:51:58.925Z",
+      "captured_at": "2026-12-30T09:48:18.173865+00:00",
+      "prompt": "captures/dsh/0.4.0-rc.2/variants/code/prompt.md",
+      "trace": "captures/dsh/0.4.0-rc.2/variants/code/trace.jsonl",
+      "meta": "captures/dsh/0.4.0-rc.2/variants/code/meta.json"
+    },
+    {
+      "agent_id": "dsh",
+      "agent": "DeepSeek Harness",
       "version": "0.4.0-rc.1",
       "variant_id": "default",
       "variant_label": "Default",
@@ -108464,6 +108588,24 @@
       "prompt": "captures/dsh/0.0.1-rc.2/variants/headless/prompt.md",
       "trace": "captures/dsh/0.0.1-rc.2/variants/headless/trace.jsonl",
       "meta": "captures/dsh/0.0.1-rc.2/variants/headless/meta.json"
+    },
+    {
+      "agent_id": "antigravity",
+      "agent": "Antigravity CLI",
+      "version": "1.6.6",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "model": "MODEL_GOOGLE_GEMINI_2_5_FLASH",
+        "tool_count": 10
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-30T05:03:22Z",
+      "captured_at": "2026-12-30T09:48:37.291797+00:00",
+      "prompt": "captures/antigravity/1.6.6/variants/default/prompt.md",
+      "trace": "captures/antigravity/1.6.6/variants/default/trace.jsonl",
+      "meta": "captures/antigravity/1.6.6/variants/default/meta.json"
     },
     {
       "agent_id": "antigravity",
@@ -116261,6 +116403,24 @@
     {
       "agent_id": "qwen-code",
       "agent": "Qwen Code",
+      "version": "0.35.0",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "model": "qwen3.8-max",
+        "tool_count": 10
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-30T05:15:55.985Z",
+      "captured_at": "2026-12-30T09:48:45.419102+00:00",
+      "prompt": "captures/qwen-code/0.35.0/variants/default/prompt.md",
+      "trace": "captures/qwen-code/0.35.0/variants/default/trace.jsonl",
+      "meta": "captures/qwen-code/0.35.0/variants/default/meta.json"
+    },
+    {
+      "agent_id": "qwen-code",
+      "agent": "Qwen Code",
       "version": "0.34.0",
       "variant_id": "default",
       "variant_label": "Default",
@@ -123912,6 +124072,24 @@
     {
       "agent_id": "openclaw",
       "agent": "OpenClaw",
+      "version": "2026.12.24",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "model": "phistory-dummy",
+        "tool_count": 18
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-30T03:43:56.468Z",
+      "captured_at": "2026-12-30T09:49:36.185356+00:00",
+      "prompt": "captures/openclaw/2026.12.24/variants/default/prompt.md",
+      "trace": "captures/openclaw/2026.12.24/variants/default/trace.jsonl",
+      "meta": "captures/openclaw/2026.12.24/variants/default/meta.json"
+    },
+    {
+      "agent_id": "openclaw",
+      "agent": "OpenClaw",
       "version": "2026.12.23",
       "variant_id": "default",
       "variant_label": "Default",
@@ -131256,6 +131434,24 @@
     {
       "agent_id": "omp",
       "agent": "Oh My Pi",
+      "version": "19.9.0",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "model": "gpt-4.1",
+        "tool_count": 11
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-29T22:45:14.260Z",
+      "captured_at": "2026-12-30T09:49:41.940090+00:00",
+      "prompt": "captures/omp/19.9.0/variants/default/prompt.md",
+      "trace": "captures/omp/19.9.0/variants/default/trace.jsonl",
+      "meta": "captures/omp/19.9.0/variants/default/meta.json"
+    },
+    {
+      "agent_id": "omp",
+      "agent": "Oh My Pi",
       "version": "19.8.16",
       "variant_id": "default",
       "variant_label": "Default",
@@ -135710,6 +135906,47 @@
     {
       "agent_id": "codewhale",
       "agent": "Codewhale",
+      "version": "0.10.6",
+      "variant_id": "default",
+      "variant_label": "Default · exec without tools",
+      "variant_dimensions": {
+        "mode": "exec",
+        "tools": "none"
+      },
+      "observed": {
+        "model": "deepseek-flash",
+        "tool_count": 12
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-30T02:10:48.679Z",
+      "captured_at": "2026-12-30T09:49:55.530735+00:00",
+      "prompt": "captures/codewhale/0.10.6/variants/default/prompt.md",
+      "trace": "captures/codewhale/0.10.6/variants/default/trace.jsonl",
+      "meta": "captures/codewhale/0.10.6/variants/default/meta.json"
+    },
+    {
+      "agent_id": "codewhale",
+      "agent": "Codewhale",
+      "version": "0.10.6",
+      "variant_id": "auto",
+      "variant_label": "Auto · agent tools",
+      "variant_dimensions": {
+        "mode": "auto"
+      },
+      "observed": {
+        "model": "deepseek-flash",
+        "tool_count": 14
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-30T02:10:48.679Z",
+      "captured_at": "2026-12-30T09:49:56.847169+00:00",
+      "prompt": "captures/codewhale/0.10.6/variants/auto/prompt.md",
+      "trace": "captures/codewhale/0.10.6/variants/auto/trace.jsonl",
+      "meta": "captures/codewhale/0.10.6/variants/auto/meta.json"
+    },
+    {
+      "agent_id": "codewhale",
+      "agent": "Codewhale",
       "version": "0.10.5",
       "variant_id": "default",
       "variant_label": "Default · exec without tools",
@@ -136073,6 +136310,27 @@
       "prompt": "captures/cline/3.0.74/variants/anthropic/prompt.md",
       "trace": "captures/cline/3.0.74/variants/anthropic/trace.jsonl",
       "meta": "captures/cline/3.0.74/variants/anthropic/meta.json"
+    },
+    {
+      "agent_id": "letta-code",
+      "agent": "Letta Code",
+      "version": "0.34.130",
+      "variant_id": "local",
+      "variant_label": "Local backend",
+      "variant_dimensions": {
+        "backend": "local",
+        "provider": "anthropic"
+      },
+      "observed": {
+        "model": "claude-opus-5-5",
+        "tool_count": 26
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-29T23:59:05.014Z",
+      "captured_at": "2026-12-30T09:50:31.220418+00:00",
+      "prompt": "captures/letta-code/0.34.130/variants/local/prompt.md",
+      "trace": "captures/letta-code/0.34.130/variants/local/trace.jsonl",
+      "meta": "captures/letta-code/0.34.130/variants/local/meta.json"
     },
     {
       "agent_id": "letta-code",
@@ -137065,6 +137323,44 @@
       "prompt": "captures/quorum-cli/1.5.1/variants/standard-api/prompt.md",
       "trace": "captures/quorum-cli/1.5.1/variants/standard-api/trace.jsonl",
       "meta": "captures/quorum-cli/1.5.1/variants/standard-api/meta.json"
+    },
+    {
+      "agent_id": "tianshu-harness",
+      "agent": "Tianshu Harness",
+      "version": "3.37.10",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "model": "deepseek-flash",
+        "tool_count": 26
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-29T10:01:34.335Z",
+      "captured_at": "2026-12-30T09:50:51.182356+00:00",
+      "prompt": "captures/tianshu-harness/3.37.10/variants/default/prompt.md",
+      "trace": "captures/tianshu-harness/3.37.10/variants/default/trace.jsonl",
+      "meta": "captures/tianshu-harness/3.37.10/variants/default/meta.json"
+    },
+    {
+      "agent_id": "tianshu-harness",
+      "agent": "Tianshu Harness",
+      "version": "3.37.10",
+      "variant_id": "full-tools",
+      "variant_label": "Full tool preset",
+      "variant_dimensions": {
+        "tool_preset": "full"
+      },
+      "observed": {
+        "model": "deepseek-flash",
+        "tool_count": 43
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-29T10:01:34.335Z",
+      "captured_at": "2026-12-30T09:50:52.324869+00:00",
+      "prompt": "captures/tianshu-harness/3.37.10/variants/full-tools/prompt.md",
+      "trace": "captures/tianshu-harness/3.37.10/variants/full-tools/trace.jsonl",
+      "meta": "captures/tianshu-harness/3.37.10/variants/full-tools/meta.json"
     },
     {
       "agent_id": "tianshu-harness",
@@ -138414,6 +138710,30 @@
     {
       "agent_id": "librechat",
       "agent": "LibreChat",
+      "version": "1587bdc6226d5f812e98844c5f25fcec46e3d11a",
+      "variant_id": "native-calculator-agent",
+      "variant_label": "Native authenticated agent / calculator",
+      "variant_dimensions": {
+        "entry": "real MongoDB, registration, agent and chat APIs",
+        "model": "configured OpenAI gpt-6.1-sol",
+        "tools": "native calculator",
+        "control_client": "native authenticated web-task API with recognized browser-compatible User-Agent",
+        "scope": "configured calculator agent; optional external integrations are not configured"
+      },
+      "observed": {
+        "model": "gpt-6.1-sol",
+        "tool_count": 1
+      },
+      "capture_status": "captured",
+      "published_at": "",
+      "captured_at": "2026-12-30T09:54:02.530248+00:00",
+      "prompt": "captures/librechat/1587bdc6226d5f812e98844c5f25fcec46e3d11a/variants/native-calculator-agent/prompt.md",
+      "trace": "captures/librechat/1587bdc6226d5f812e98844c5f25fcec46e3d11a/variants/native-calculator-agent/trace.jsonl",
+      "meta": "captures/librechat/1587bdc6226d5f812e98844c5f25fcec46e3d11a/variants/native-calculator-agent/meta.json"
+    },
+    {
+      "agent_id": "librechat",
+      "agent": "LibreChat",
       "version": "991b5a5fd23f88feb8afcfec9cd2ff79a30ae7af",
       "variant_id": "native-calculator-agent",
       "variant_label": "Native authenticated agent / calculator",
@@ -138870,6 +139190,30 @@
       "prompt": "captures/dark-moon/bb1b70cef54c01344e90b373d48bd9a7f91e5dfe/variants/native-compatible-pentest/prompt.md",
       "trace": "captures/dark-moon/bb1b70cef54c01344e90b373d48bd9a7f91e5dfe/variants/native-compatible-pentest/trace.jsonl",
       "meta": "captures/dark-moon/bb1b70cef54c01344e90b373d48bd9a7f91e5dfe/variants/native-compatible-pentest/meta.json"
+    },
+    {
+      "agent_id": "autogpt",
+      "agent": "AutoGPT",
+      "version": "autogpt-platform-beta-v0.12.29",
+      "variant_id": "native-baseline-copilot",
+      "variant_label": "Native appliance / baseline Copilot",
+      "variant_dimensions": {
+        "entry": "official full appliance; native Better Auth and chat session",
+        "engine": "native baseline Copilot; server-owned per-flag configuration",
+        "model": "native standard OpenRouter model",
+        "tools": "complete native baseline registry and Graphiti memory",
+        "scope": "first ordinary Copilot request"
+      },
+      "observed": {
+        "model": "anthropic/claude-sonnet-5-6",
+        "tool_count": 21
+      },
+      "capture_status": "captured",
+      "published_at": "2026-12-30T05:34:08Z",
+      "captured_at": "2026-12-30T10:01:10.181991+00:00",
+      "prompt": "captures/autogpt/autogpt-platform-beta-v0.12.29/variants/native-baseline-copilot/prompt.md",
+      "trace": "captures/autogpt/autogpt-platform-beta-v0.12.29/variants/native-baseline-copilot/trace.jsonl",
+      "meta": "captures/autogpt/autogpt-platform-beta-v0.12.29/variants/native-baseline-copilot/meta.json"
     },
     {
       "agent_id": "autogpt",
@@ -139972,6 +140316,30 @@
       "prompt": "captures/agentlink/6e399b5d83c0243c0acf1871d45e944b943e1128/variants/native-tui-openai/prompt.md",
       "trace": "captures/agentlink/6e399b5d83c0243c0acf1871d45e944b943e1128/variants/native-tui-openai/trace.jsonl",
       "meta": "captures/agentlink/6e399b5d83c0243c0acf1871d45e944b943e1128/variants/native-tui-openai/meta.json"
+    },
+    {
+      "agent_id": "agentlink",
+      "agent": "AgentLink",
+      "version": "6aba24d9a31ffc4a35a7ac99d2519708a974620b",
+      "variant_id": "native-tui-openai",
+      "variant_label": "Native TUI / configured OpenAI",
+      "variant_dimensions": {
+        "entry": "source-built CLI TUI / native WorkspaceHost",
+        "model": "configured direct OpenAI gpt-5.6-sol",
+        "provider_config": "native API-only model inventory; HTTP transport; no Codex OAuth lane",
+        "terminal": "owned POSIX PTY 100x30; actual Enter after native ready prompt",
+        "scope": "initial CLI task; default Codex OAuth not claimed"
+      },
+      "observed": {
+        "model": "gpt-5.6-sol",
+        "tool_count": 28
+      },
+      "capture_status": "captured",
+      "published_at": "",
+      "captured_at": "2026-12-30T10:04:09.498341+00:00",
+      "prompt": "captures/agentlink/6aba24d9a31ffc4a35a7ac99d2519708a974620b/variants/native-tui-openai/prompt.md",
+      "trace": "captures/agentlink/6aba24d9a31ffc4a35a7ac99d2519708a974620b/variants/native-tui-openai/trace.jsonl",
+      "meta": "captures/agentlink/6aba24d9a31ffc4a35a7ac99d2519708a974620b/variants/native-tui-openai/meta.json"
     },
     {
       "agent_id": "agentlink",
@@ -141564,6 +141932,30 @@
       "prompt": "captures/agent-s/ddf7faad737160c3656a11ce447aae2040a99087/variants/s3-linux-desktop/prompt.md",
       "trace": "captures/agent-s/ddf7faad737160c3656a11ce447aae2040a99087/variants/s3-linux-desktop/trace.jsonl",
       "meta": "captures/agent-s/ddf7faad737160c3656a11ce447aae2040a99087/variants/s3-linux-desktop/meta.json"
+    },
+    {
+      "agent_id": "agent-s",
+      "agent": "Agent-S S3",
+      "version": "dbd44b4b9ad7a317d37446baa3ccafbc0d8e32aa",
+      "variant_id": "s3-linux-desktop",
+      "variant_label": "Native S3 first action / owned Linux screenshot",
+      "variant_dimensions": {
+        "entry": "native agent_s --task",
+        "model": "native OpenAI gpt-5-2025-08-07",
+        "display": "actual owned Xvfb 1280x800",
+        "grounding": "configured capture-only UI-TARS HuggingFace endpoint; no live deployment claimed",
+        "reflection": "native enabled",
+        "scope": "first main action request before execution"
+      },
+      "observed": {
+        "model": "gpt-6.1-sol"
+      },
+      "capture_status": "captured",
+      "published_at": "",
+      "captured_at": "2026-12-30T10:05:12.112126+00:00",
+      "prompt": "captures/agent-s/dbd44b4b9ad7a317d37446baa3ccafbc0d8e32aa/variants/s3-linux-desktop/prompt.md",
+      "trace": "captures/agent-s/dbd44b4b9ad7a317d37446baa3ccafbc0d8e32aa/variants/s3-linux-desktop/trace.jsonl",
+      "meta": "captures/agent-s/dbd44b4b9ad7a317d37446baa3ccafbc0d8e32aa/variants/s3-linux-desktop/meta.json"
     },
     {
       "agent_id": "agent-s",
@@ -143634,6 +144026,27 @@
     {
       "agent_id": "openevolve",
       "agent": "OpenEvolve",
+      "version": "b9cf0b54eaec0c4dc17b2f2340d70b3d4c322047",
+      "variant_id": "function-minimization",
+      "variant_label": "Official function-minimization example",
+      "variant_dimensions": {
+        "entry": "official example / native controller",
+        "iterations": "1",
+        "model": "native weighted Gemini ensemble"
+      },
+      "observed": {
+        "model": "gemini-2.5-flash-lite"
+      },
+      "capture_status": "captured",
+      "published_at": "",
+      "captured_at": "2026-12-30T10:05:27.895066+00:00",
+      "prompt": "captures/openevolve/b9cf0b54eaec0c4dc17b2f2340d70b3d4c322047/variants/function-minimization/prompt.md",
+      "trace": "captures/openevolve/b9cf0b54eaec0c4dc17b2f2340d70b3d4c322047/variants/function-minimization/trace.jsonl",
+      "meta": "captures/openevolve/b9cf0b54eaec0c4dc17b2f2340d70b3d4c322047/variants/function-minimization/meta.json"
+    },
+    {
+      "agent_id": "openevolve",
+      "agent": "OpenEvolve",
       "version": "ae6f527f60ec0c60f14d42a079ebc2b4b67fb882",
       "variant_id": "function-minimization",
       "variant_label": "Official function-minimization example",
@@ -144154,6 +144567,28 @@
       "prompt": "captures/deer-flow/9e62330c920c62519910a37b94dcf725cf342e7b/variants/embedded-openai/prompt.md",
       "trace": "captures/deer-flow/9e62330c920c62519910a37b94dcf725cf342e7b/variants/embedded-openai/trace.jsonl",
       "meta": "captures/deer-flow/9e62330c920c62519910a37b94dcf725cf342e7b/variants/embedded-openai/meta.json"
+    },
+    {
+      "agent_id": "deer-flow",
+      "agent": "DeerFlow",
+      "version": "9e30379a5581e3fa4c3b468732de9edc9f1b3ddb",
+      "variant_id": "embedded-openai",
+      "variant_label": "Configured embedded SDK · OpenAI",
+      "variant_dimensions": {
+        "entry": "DeerFlowClient.chat",
+        "model": "gpt-4.1",
+        "config": "complete official example with one enabled model"
+      },
+      "observed": {
+        "model": "gpt-4.1",
+        "tool_count": 16
+      },
+      "capture_status": "captured",
+      "published_at": "",
+      "captured_at": "2026-12-30T10:05:45.995039+00:00",
+      "prompt": "captures/deer-flow/9e30379a5581e3fa4c3b468732de9edc9f1b3ddb/variants/embedded-openai/prompt.md",
+      "trace": "captures/deer-flow/9e30379a5581e3fa4c3b468732de9edc9f1b3ddb/variants/embedded-openai/trace.jsonl",
+      "meta": "captures/deer-flow/9e30379a5581e3fa4c3b468732de9edc9f1b3ddb/variants/embedded-openai/meta.json"
     },
     {
       "agent_id": "deer-flow",
@@ -145525,6 +145960,28 @@
       "prompt": "captures/cowagent/7b2d820c3e1b7b1220344555bf714a536a1523d9/variants/bridge-api/prompt.md",
       "trace": "captures/cowagent/7b2d820c3e1b7b1220344555bf714a536a1523d9/variants/bridge-api/trace.jsonl",
       "meta": "captures/cowagent/7b2d820c3e1b7b1220344555bf714a536a1523d9/variants/bridge-api/meta.json"
+    },
+    {
+      "agent_id": "cowagent",
+      "agent": "CowAgent",
+      "version": "5da2360d59c1347a8a8acd807c5e94c2d6f8a07f",
+      "variant_id": "bridge-api",
+      "variant_label": "Native Bridge API · default agent profile",
+      "variant_dimensions": {
+        "entry": "Bridge.fetch_agent_reply",
+        "model": "native DeepSeek default",
+        "config": "complete config template with fake credential"
+      },
+      "observed": {
+        "model": "deepseek-flash",
+        "tool_count": 20
+      },
+      "capture_status": "captured",
+      "published_at": "",
+      "captured_at": "2026-12-30T10:05:56.836255+00:00",
+      "prompt": "captures/cowagent/5da2360d59c1347a8a8acd807c5e94c2d6f8a07f/variants/bridge-api/prompt.md",
+      "trace": "captures/cowagent/5da2360d59c1347a8a8acd807c5e94c2d6f8a07f/variants/bridge-api/trace.jsonl",
+      "meta": "captures/cowagent/5da2360d59c1347a8a8acd807c5e94c2d6f8a07f/variants/bridge-api/meta.json"
     },
     {
       "agent_id": "cowagent",

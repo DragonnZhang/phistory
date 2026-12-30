@@ -1,0 +1,64 @@
+{
+  "agent_id": "dsh",
+  "agent": "DeepSeek Harness",
+  "package": "@deepseek-ai/dsh",
+  "version": "0.4.0-rc.2",
+  "variant": {
+    "id": "code",
+    "label": "PTC",
+    "dimensions": {
+      "surface": "web",
+      "mode": "ptc"
+    }
+  },
+  "requested": {
+    "surface": "web",
+    "mode": "ptc"
+  },
+  "observed": {
+    "model": "deepseek-flash",
+    "tool_count": 1
+  },
+  "published_at": "2026-12-29T11:51:58.925Z",
+  "tarball_url": "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.4.0-rc.2.tgz",
+  "binary_version": "0.4.0-rc.2",
+  "captured_at": "2026-12-30T09:48:18.173865+00:00",
+  "capture_host": {
+    "platform": "Linux",
+    "architecture": "x86_64",
+    "runner": "github-actions",
+    "workflow": "Capture prompts",
+    "run_id": "52724097837",
+    "run_attempt": "1",
+    "job": "capture",
+    "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/52724097837"
+  },
+  "tap_client": "dsh",
+  "target": "claude-tap capture-only",
+  "client_exit_code": 0,
+  "client_log": "client.log",
+  "duration_seconds": 3.283,
+  "command": [
+    "python",
+    "-m",
+    "claude_tap",
+    "run",
+    "dsh",
+    "--no-yolo",
+    "--export-prompt",
+    "prompt.md",
+    "--no-live",
+    "--no-open",
+    "--no-update-check",
+    "--output-dir",
+    ".tap",
+    "--mode",
+    "forward",
+    "--",
+    "web",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "46131"
+  ]
+}

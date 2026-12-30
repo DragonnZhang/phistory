@@ -1,0 +1,63 @@
+{
+  "agent_id": "tianshu-harness",
+  "agent": "Tianshu Harness",
+  "package": "tianshu-harness",
+  "version": "3.37.10",
+  "variant": {
+    "id": "full-tools",
+    "label": "Full tool preset",
+    "dimensions": {
+      "tool_preset": "full"
+    }
+  },
+  "requested": {
+    "tool_preset": "full"
+  },
+  "observed": {
+    "model": "deepseek-flash",
+    "tool_count": 43
+  },
+  "published_at": "2026-12-29T10:01:34.335Z",
+  "tarball_url": "https://registry.npmjs.org/tianshu-harness/-/tianshu-harness-3.37.10.tgz",
+  "binary_version": "tianshu-harness v3.37.10",
+  "captured_at": "2026-12-30T09:50:52.324869+00:00",
+  "capture_host": {
+    "platform": "Linux",
+    "architecture": "x86_64",
+    "runner": "github-actions",
+    "workflow": "Capture prompts",
+    "run_id": "52724097837",
+    "run_attempt": "1",
+    "job": "capture",
+    "run_url": "https://github.com/DragonnZhang/phistory/actions/runs/52724097837"
+  },
+  "tap_client": "tianshu",
+  "target": "claude-tap capture-only",
+  "client_exit_code": 0,
+  "client_log": "client.log",
+  "duration_seconds": 1.142,
+  "command": [
+    "python",
+    "-m",
+    "claude_tap",
+    "run",
+    "tianshu",
+    "--no-yolo",
+    "--export-prompt",
+    "prompt.md",
+    "--no-live",
+    "--no-open",
+    "--no-update-check",
+    "--output-dir",
+    ".tap",
+    "--mode",
+    "forward",
+    "--",
+    "-p",
+    "Reply with one short sentence.",
+    "--json"
+  ],
+  "capture_environment": {
+    "RIVET_NO_UPDATE_CHECK": "1"
+  }
+}
