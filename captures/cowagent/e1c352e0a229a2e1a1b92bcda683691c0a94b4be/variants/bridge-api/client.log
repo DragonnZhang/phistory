@@ -1,0 +1,68 @@
+stdout:
+[claude-tap] 'python' is not a built-in client; running in generic forward-proxy mode with native HTTP protocol detection
+[claude-tap] python target: https://api.anthropic.com  (default)  protocols: anthropic,openai,gemini,ollama,passthrough
+[claude-tap] capture-only: exporting prompt without calling upstream
+[claude-tap] v0.2.0 forward proxy on http://127.0.0.1:40675
+[claude-tap] CA cert: /tmp/phistory-home-j6o7whk4/.local/share/claude-tap/ca.pem
+[claude-tap] trace: /home/runner/work/phistory/phistory/captures/cowagent/e1c352e0a229a2e1a1b92bcda683691c0a94b4be/variants/bridge-api/.tap/2027-01-02/trace_100042.jsonl
+
+[claude-tap] launching python: python -c 
+import os
+os.chdir(os.environ["PHISTORY_SOURCE_ROOT"])
+from config import load_config
+load_config()
+from bridge.bridge import Bridge
+from bridge.context import Context, ContextType
+text = "Reply with one short sentence."
+context = Context(ContextType.TEXT, text, kwargs={"session_id": "phistory"})
+print(Bridge().fetch_agent_reply(text, context))
+
+[claude-tap] HTTPS_PROXY=http://127.0.0.1:40675
+[claude-tap] NODE_EXTRA_CA_CERTS=/tmp/phistory-home-j6o7whk4/.local/share/claude-tap/ca.pem
+[INFO][2027-01-02 10:00:42][config.py:703] -   ____                _                    _   
+[INFO][2027-01-02 10:00:42][config.py:704] -  / ___|_____      __ / \   __ _  ___ _ __ | |_ 
+[INFO][2027-01-02 10:00:42][config.py:705] - | |   / _ \ \ /\ / // _ \ / _` |/ _ \ '_ \| __|
+[INFO][2027-01-02 10:00:42][config.py:706] - | |__| (_) \ V  V // ___ \ (_| |  __/ | | | |_ 
+[INFO][2027-01-02 10:00:42][config.py:707] -  \____\___/ \_/\_//_/   \_\__, |\___|_| |_|\__|
+[INFO][2027-01-02 10:00:42][config.py:708] -                           |___/                 
+[INFO][2027-01-02 10:00:42][config.py:709] - 
+[INFO][2027-01-02 10:00:42][config.py:713] - [INIT] config file: /tmp/phistory-home-j6o7whk4/cowagent/config.json
+[INFO][2027-01-02 10:00:42][config.py:868] - [INIT] load config: {'cow_lang': 'auto', 'timezone': '', 'channel_type': 'web', 'model': 'deepseek-flash', 'chat_max_retries': 3, 'deepseek_api_key': 'phi*****key', 'deepseek_api_base': 'https://api.deepseek.com/v1', 'qianfan_api_key': '', 'qianfan_api_base': 'https://qianfan.baidubce.com/v2', 'minimax_api_key': '', 'zhipu_ai_api_key': '', 'ark_api_key': '', 'moonshot_api_key': '', 'dashscope_api_key': '', 'claude_api_key': '', 'claude_api_base': 'https://api.anthropic.com/v1', 'open_ai_api_key': '', 'open_ai_api_base': 'https://api.openai.com/v1', 'gemini_api_key': '', 'gemini_api_base': 'https://generativelanguage.googleapis.com', 'cowagent_api_key': '', 'cowagent_api_base': '', 'voice_to_text': '', 'text_to_voice': '', 'voice_reply_voice': False, 'speech_recognition': True, 'group_speech_recognition': False, 'use_linkai': False, 'linkai_api_key': '', 'linkai_app_code': '', 'feishu_app_id': '', 'feishu_app_secret': '', 'feishu_stream_reply': True, 'dingtalk_client_id': '', 'dingtalk_client_secret': '', 'wecom_bot_id': '', 'wecom_bot_secret': '', 'web_host': '', 'web_password': '', 'external_api_enabled': False, 'external_api_token': '', 'agent': True, 'agent_max_context_tokens': 200000, 'agent_max_context_turns': 30, 'agent_max_steps': 100, 'agent_permission_mode': 'workspace-write', 'subagent': {'enabled': True, 'max_concurrent': 3}, 'enable_thinking': False, 'reasoning_effort': 'high', 'knowledge': True, 'self_evolution_enabled': True, 'mcp_tool_retrieval_enabled': False}
+[INFO][2027-01-02 10:00:42][config.py:871] - [INIT] ========================================
+[INFO][2027-01-02 10:00:42][config.py:872] - [INIT] System Initialization
+[INFO][2027-01-02 10:00:42][config.py:873] - [INIT] ========================================
+[INFO][2027-01-02 10:00:42][config.py:874] - [INIT] Language: en
+[INFO][2027-01-02 10:00:42][config.py:875] - [INIT] Channel: web
+[INFO][2027-01-02 10:00:42][config.py:876] - [INIT] Model: deepseek-flash
+[INFO][2027-01-02 10:00:42][config.py:882] - [INIT] Mode: Agent (workspace: /tmp/phistory-home-j6o7whk4/cow)
+[INFO][2027-01-02 10:00:42][config.py:893] - [INIT] Debug: False
+[INFO][2027-01-02 10:00:42][config.py:894] - [INIT] ========================================
+[INFO][2027-01-02 10:00:42][config.py:918] - [INIT] Synced 6 config values to environment variables
+[INFO][2027-01-02 10:00:43][scheduler_service.py:119] - [Scheduler] Scheduler loop started
+[INFO][2027-01-02 10:00:43][integration.py:314] - [Scheduler] Global service initialized, store=/tmp/phistory-home-j6o7whk4/cow/scheduler/tasks.json
+[INFO][2027-01-02 10:00:43][trigger.py:106] - [Evolution] Idle trigger started
+[INFO][2027-01-02 10:00:43][runner.py:73] - [Task] Runner started
+[INFO][2027-01-02 10:00:43][config_sync.py:80] - [EnvSync] Synced API keys from config.json
+[INFO][2027-01-02 10:00:43][manager.py:187] - [MemoryManager] No embedding provider; memory will use keyword search only
+[INFO][2027-01-02 10:00:43][conversation_store.py:2875] - [ConversationStore] Migrated: added messages.run_id column
+[INFO][2027-01-02 10:00:43][agent_initializer.py:1298] - [DailyFlush] Next flush at 2027-01-02 23:50:35 (in 13.8h)
+[INFO][2027-01-02 10:00:44][agent_stream.py:1586] - 🤖 deepseek-flash | 👤 Reply with one short sentence.
+[INFO][2027-01-02 10:00:44][agent_stream.py:1603] - [Agent] Turn 1
+[INFO][2027-01-02 10:00:44][agent_stream.py:2309] - Sending 1 messages (1 turns) to LLM
+[INFO][2027-01-02 10:00:44][agent_stream.py:2859] - [Usage] model=deepseek-flash did NOT return token usage this turn — its streaming path needs stream_options.include_usage or a trailing usage chunk; context indicator falls back to the char estimate
+[INFO][2027-01-02 10:00:44][agent_stream.py:1683] - 💭 captured
+[INFO][2027-01-02 10:00:44][agent_stream.py:2016] - [Agent] 🏁 Done (1 turns)
+Reply(type=TEXT, content=captured)
+
+[claude-tap] python exited with code 0
+exported prompt snapshot to /home/runner/work/phistory/phistory/captures/cowagent/e1c352e0a229a2e1a1b92bcda683691c0a94b4be/variants/bridge-api/prompt.md
+
+[claude-tap] summary:
+  api_calls:    1
+  trace:        /home/runner/work/phistory/phistory/captures/cowagent/e1c352e0a229a2e1a1b92bcda683691c0a94b4be/variants/bridge-api/.tap/2027-01-02/trace_100042.jsonl
+  log:          /home/runner/work/phistory/phistory/captures/cowagent/e1c352e0a229a2e1a1b92bcda683691c0a94b4be/variants/bridge-api/.tap/2027-01-02/trace_100042.log
+  view:         /home/runner/work/phistory/phistory/captures/cowagent/e1c352e0a229a2e1a1b92bcda683691c0a94b4be/variants/bridge-api/.tap/2027-01-02/trace_100042.html
+  prompt:       /home/runner/work/phistory/phistory/captures/cowagent/e1c352e0a229a2e1a1b92bcda683691c0a94b4be/variants/bridge-api/prompt.md
+
+stderr:
+[claude-tap] warning: 
