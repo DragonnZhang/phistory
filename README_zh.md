@@ -10,7 +10,7 @@ Phistory 追踪 Claude Code、Codex、Qwen Code、Qoder CLI、DeepSeek Harness�
 
 [Harness 源码归档](sources.html)保存 95 项调研中新增项目的提示词模板、装配代码与工具声明，保留完整原文件和来源，单独展示，不与真实请求捕获混用。
 
-> 每天自动检查新版本，归档最近更新于 **2027-01-01 10:35 UTC**。
+> 每天自动检查新版本，归档最近更新于 **2027-01-02 03:08 UTC**。
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -92,7 +92,7 @@ uv run phistory render-site
 
 ## 抓取状态
 
-最近抓取更新：2027-01-01 10:35 UTC
+最近抓取更新：2027-01-02 03:08 UTC
 
 | Agent | 最新版本 | 版本数 | 快照数 | 最近抓取 |
 | --- | --- | ---: | ---: | --- |
@@ -106,8 +106,8 @@ uv run phistory render-site
 | Qwen Code | [0.36.0 - 2027-01-01](captures/qwen-code/0.36.0/variants/default/prompt.md) | 187 | 187 | 2027-01-01 10:07 UTC |
 | Qoder CLI | [1.2.9 - 2026-12-31](captures/qoder/1.2.9/variants/default/prompt.md) | 234 | 234 | 2027-01-01 10:35 UTC |
 | MiMo Code | [0.1.17 - 2026-11-13](captures/mimo/0.1.17/variants/default/prompt.md) | 17 | 17 | 2026-11-13 09:55 UTC |
-| OpenClaw | [2026.12.26 - 2027-01-01](captures/openclaw/2026.12.26/variants/default/prompt.md) | 128 | 128 | 2027-01-01 10:08 UTC |
-| Hermes Agent | [v1.1.2 - 2026-12-28](captures/hermes/v1.1.2/variants/default/prompt.md) | 63 | 63 | 2026-12-28 10:19 UTC |
+| OpenClaw | [2026.12.27 - 2027-01-01](captures/openclaw/2026.12.27/variants/default/prompt.md) | 129 | 129 | 2027-01-02 03:08 UTC |
+| Hermes Agent | [v1.1.3 - 2027-01-01](captures/hermes/v1.1.3/variants/default/prompt.md) | 64 | 64 | 2027-01-02 03:08 UTC |
 | Kimi CLI | [1.51.0 - 2026-09-21](captures/kimi/1.51.0/variants/default/prompt.md) | 23 | 23 | 2026-09-22 07:56 UTC |
 | opencode | [1.19.6 - 2026-11-17](captures/opencode/1.19.6/variants/default/prompt.md) | 125 | 125 | 2026-11-17 11:03 UTC |
 | Pi | [1.12.0 - 2026-12-25](captures/pi/1.12.0/variants/default/prompt.md) | 71 | 71 | 2026-12-26 09:00 UTC |
